@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T19:28:56-03:00",
+  "atualizado_em": "2026-12-02T13:35:51-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Varredura de toda Maringá-PR, com preferência aos imóveis mais próximos da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01). No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos apenas: Cidade Alta, Conjunto Requião e Jardim Alvorada. A lista do feed coloca os apartamentos primeiro e as casas por último; em cada grupo, vêm antes os imóveis com armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”) e, depois, a distância em linha reta até a ACIM. Imóveis entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -150,6 +150,56 @@
           "nome": "Ciclovia da Av. Brasil",
           "categoria": "ciclovia",
           "distancia_m": 940
+        }
+      ]
+    },
+    {
+      "id": "sub100-2820003053",
+      "titulo": "Apartamento na Avenida Humaitá, 760 — Zona 04",
+      "finalidade": "aluguel",
+      "tipo": "Apartamento",
+      "casa": false,
+      "preco": 1800,
+      "condominio": 490,
+      "iptu": null,
+      "bairro": "Zona 04",
+      "endereco": "Avenida Humaitá, 760, ap 44, Zona 04",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 156,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Avenida Humaitá, 760, ap 44, Zona 04. 156 m², 1 suíte. Apartamento de 156 m² perto do Maringá Country Club e do Bosque 2: sala 2 ambientes, cozinha planejada, 3 quartos (1 suíte com guarda-roupa embutido e sacada), banheiros com box e armário, área de serviço, 1 vaga. Total R$ 2.290: só no site (acima de R$ 2.200). Falta confirmar elevador.",
+      "nota_grokbot": "Imobiliária: Pedro Granado Imóveis. Elevador não informado. ~1,1 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,4 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.290. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). cozinha planejada com depurador; guarda-roupa embutido na suíte; armário nos banheiros. A confirmar: elevador.",
+      "tags": [
+        "Armários na cozinha e quartos",
+        "A 1,4 km da ACIM",
+        "Acima de R$ 2.200",
+        "Móveis planejados"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/2820003053/locacao/apartamento-em-maringa-pr/zona-04",
+      "portal": "Sub100 (Pedro Granado Imóveis, ref. 1235)",
+      "encontrado_em": "2026-12-02",
+      "moveis": true,
+      "lat": -23.4316639,
+      "lng": -51.9503244,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 1050
         }
       ]
     },
@@ -560,7 +610,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 62,
-      "nova": true,
+      "nova": false,
       "destaque": true,
       "descricao": "Rua Assunção (número não informado), Jardim Novo Horizonte. 62 m², 1 suíte. 62 m²: sala de 2 ambientes com sofá, 2 dormitórios (1 suíte com guarda-roupa), cozinha com armários e geladeira, área de serviço, banheiro social e suíte com box, 1 vaga coberta. Próximo à Policlínica Zona Sul, Super Muffato Cerro Azul e Av. Cerro Azul. Anúncio atualizado em 30/11. Localização aproximada (rua, sem número). A galeria do OLX não abre sem navegador: só a foto de capa. Elevador e térreo/andar não informados.",
       "nota_grokbot": "Imobiliária: OLX, cód. L4343. Elevador não informado. ~880 m da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 2,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.110. Com móveis, segundo o anúncio. cozinha com armários e geladeira; suíte com guarda-roupa.",
@@ -724,48 +774,6 @@
           "distancia_m": 180
         }
       ]
-    },
-    {
-      "id": "cnm-46624486",
-      "titulo": "Apartamento na Avenida Governador Parigot De Souza, 184 — Zona 01",
-      "finalidade": "aluguel",
-      "tipo": "Apartamento",
-      "casa": false,
-      "preco": 1800,
-      "condominio": 500,
-      "iptu": null,
-      "bairro": "Zona 01",
-      "endereco": "Avenida Governador Parigot De Souza, 184",
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 2,
-      "vagas": 1,
-      "area_m2": 99,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Avenida Governador Parigot De Souza, 184. 99 m², 1 suíte. 99 m². IPTU não informado. Centro, área médica: a cerca de 100 m do Centro Português, da Av. Tiradentes e do Hospital São Marcos. 3 dormitórios (1 suíte), 1 com sacada, sala de 2 ambientes, despensa. Prédio com elevador.",
-      "nota_grokbot": "Imobiliária: Favarão Imóveis. Com elevador. A 490 m da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. A confirmar: IPTU.",
-      "tags": [
-        "Elevador",
-        "Perto da ACIM",
-        "A 490 m da ACIM",
-        "Acima de R$ 2.200"
-      ],
-      "fotos": [
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/740150/46624486/pr-maringa-avenida-governador-parigot-de-souza-apartamento-para-alugar-3-quartos-6abbba4b-1.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/740150/46624486/pr-maringa-avenida-governador-parigot-de-souza-apartamento-para-alugar-3-quartos-6abbba4b-2.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/740150/46624486/pr-maringa-avenida-governador-parigot-de-souza-apartamento-para-alugar-3-quartos-6abbba4b-3.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/740150/46624486/pr-maringa-avenida-governador-parigot-de-souza-apartamento-para-alugar-3-quartos-6abbba4b-4.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/740150/46624486/pr-maringa-avenida-governador-parigot-de-souza-apartamento-para-alugar-3-quartos-6abbba4b-5.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/740150/46624486/pr-maringa-avenida-governador-parigot-de-souza-apartamento-para-alugar-3-quartos-6abbba4b-6.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/740150/46624486/pr-maringa-avenida-governador-parigot-de-souza-apartamento-para-alugar-3-quartos-6abbba4b-7.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/740150/46624486/pr-maringa-avenida-governador-parigot-de-souza-apartamento-para-alugar-3-quartos-6abbba4b-8.jpg"
-      ],
-      "link": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-pr-maringa-zona-01-99m2-RS1800/id-46624486/",
-      "portal": "Chaves na Mão (FAVARÃO IMÓVEIS)",
-      "encontrado_em": "2026-11-22",
-      "lat": -23.42484,
-      "lng": -51.94522
     },
     {
       "id": "olx-1549130242",
@@ -1130,7 +1138,7 @@
       "tipo": "Apartamento",
       "casa": false,
       "preco": 2000,
-      "condominio": 300,
+      "condominio": 304,
       "iptu": null,
       "bairro": "Zona 07",
       "endereco": "Residencial Perseve",
@@ -1139,10 +1147,10 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 59,
-      "nova": true,
+      "nova": false,
       "destaque": false,
-      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa.",
-      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados (não diz quais cômodos).",
+      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site).",
+      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.304. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados (não diz quais cômodos).",
       "tags": [
         "Elevador",
         "A 1,3 km da ACIM",
@@ -1317,7 +1325,7 @@
       "vagas": 1,
       "nova": false,
       "destaque": true,
-      "descricao": "Rua Mandaguari, 198. 1 suíte. Conferido de novo em 28/11 (navegador sem login): disponível, R$ 1.800/mês, 3 quartos (1 suíte), 2 banheiros, sala, cozinha e área de serviço, 1 vaga, elevador (\"Lift\"), bicicletário, aceita cães e gatos e seguro fiança. Título: \"3 quartos 2 banheiros Apartamento\". Endereço no anúncio: Rua Mandaguari, 198, CEP 87020, perto dos portões da UEM, do estádio e da Vila Olímpica. Condomínio NÃO informado: só serve se o condomínio for até R$ 400 (teto do e-mail R$ 2.200). Armários não mencionados. Ainda falta confirmar o valor do condomínio e se o anunciante é mesmo particular. Reconferido no Facebook em 01/12/2026 ~17h40: ainda disponível, R$ 1.800/mês, 3 quartos (1 suíte), 2 banheiros, elevador, 1 vaga; condomínio continua não informado; armários não mencionados. Anunciante: Karen Meireles. 01/12 19h: não apareceu na listagem de hoje e não foi possível abrir o anúncio (login); mantido como \"não confirmado nesta rodada\". As 8 fotos ainda abrem sem Referer (HTTP 200) e vencem entre 02/12 e 03/12.",
+      "descricao": "Rua Mandaguari, 198. 1 suíte. Conferido de novo em 28/11 (navegador sem login): disponível, R$ 1.800/mês, 3 quartos (1 suíte), 2 banheiros, sala, cozinha e área de serviço, 1 vaga, elevador (\"Lift\"), bicicletário, aceita cães e gatos e seguro fiança. Título: \"3 quartos 2 banheiros Apartamento\". Endereço no anúncio: Rua Mandaguari, 198, CEP 87020, perto dos portões da UEM, do estádio e da Vila Olímpica. Condomínio NÃO informado: só serve se o condomínio for até R$ 400 (teto do e-mail R$ 2.200). Armários não mencionados. Ainda falta confirmar o valor do condomínio e se o anunciante é mesmo particular. Reconferido no Facebook em 01/12/2026 ~17h40: ainda disponível, R$ 1.800/mês, 3 quartos (1 suíte), 2 banheiros, elevador, 1 vaga; condomínio continua não informado; armários não mencionados. Anunciante: Karen Meireles. 01/12 19h: não apareceu na listagem de hoje e não foi possível abrir o anúncio (login); mantido como \"não confirmado nesta rodada\". As 8 fotos ainda abrem sem Referer (HTTP 200) e vencem entre 02/12 e 03/12. 02/12 13h: de novo não apareceu na listagem do navegador; mantido como \"não confirmado nesta rodada\". As fotos vencem entre 02/12 e 03/12.",
       "nota_grokbot": "Particular: Karen Meireles, aparenta pessoa física. Elevador: sim (\"Lift\" no anúncio; tem bicicletário). ~1,2 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Condomínio não informado (aluguel R$ 1.800); só serve se o condomínio for até R$ 550 para caber no teto do site. A confirmar: condomínio, vagas, se o anunciante é mesmo particular.",
       "tags": [
         "Particular",
@@ -2223,6 +2231,52 @@
       ]
     },
     {
+      "id": "sub100-57120000441",
+      "titulo": "Apartamento no Residencial Alphaville I — Rua João Luiz Dias, 659, Parque Residencial Cidade Nova",
+      "finalidade": "aluguel",
+      "tipo": "Apartamento",
+      "casa": false,
+      "preco": 1750,
+      "condominio": 400,
+      "iptu": null,
+      "bairro": "Parque Residencial Cidade Nova",
+      "endereco": "Rua João Luiz Dias, 659, Parque Residencial Cidade Nova",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 80,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua João Luiz Dias, 659, Parque Residencial Cidade Nova. 80 m², 1 suíte. Apartamento reformado de 80 m², 3 quartos (1 suíte), sala com ar-condicionado, copa, cozinha, lavanderia, 1 vaga. Condomínio Residencial Alphaville I (prédio de 3 andares; elevador não informado). Falta confirmar elevador, armários e o 2º banheiro (a ficha diz 2).",
+      "nota_grokbot": "Imobiliária: Galanti Imóveis. Elevador não informado. ~3,0 km da ciclovia da Av. Brasil (linha reta, aproximado). A 3,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.150. A confirmar: elevador.",
+      "tags": [
+        "A 3,3 km da ACIM"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/571/57120000441/57120000441a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/571/57120000441/57120000441b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/571/57120000441/57120000441c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/571/57120000441/57120000441d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/571/57120000441/57120000441e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/571/57120000441/57120000441f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/571/57120000441/57120000441g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/571/57120000441/57120000441h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/57120000441/locacao/apartamento-em-maringa-pr/parque-residencial-cidade-nova",
+      "portal": "Sub100 (Galanti Imóveis)",
+      "encontrado_em": "2026-12-02",
+      "lat": -23.3942746,
+      "lng": -51.9295617,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 2980
+        }
+      ]
+    },
+    {
       "id": "fbmkt-1339721174585601",
       "titulo": "Apartamento na Avenida Senador Petrônio Portela, 300 m do Unicesumar — Zona 08",
       "finalidade": "aluguel",
@@ -2238,7 +2292,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 67,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Avenida Senador Petrônio Portela (número não informado), 300 m do Unicesumar. 67 m², 1 suíte. 5º andar, 67 m², sem mobília: 2 quartos (1 suíte), sala ampla, sacada com churrasqueira, cozinha, banheiro social, 1 vaga; condomínio com piscina e espaço de convivência; aceita cães e gatos. CONDOMÍNIO NÃO INFORMADO: já com R$ 2.300 de aluguel só cabe no teto do site (R$ 2.350) se o condomínio for até R$ 50; por isso fica só no site e não entra no e-mail. Falta confirmar condomínio e elevador (5º andar). Anúncio com mais de 1 semana. Localização aproximada (avenida, sem número). Fotos do Facebook com validade curta (parâmetro oe ~06/12; conferir).",
       "nota_grokbot": "Particular: Cassiano Ferreira da Silva. Elevador não informado. ~1,9 km da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 3,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. A confirmar: condomínio.",
@@ -2274,7 +2328,7 @@
       "finalidade": "aluguel",
       "tipo": "Apartamento",
       "casa": false,
-      "preco": 2000,
+      "preco": 1900,
       "condominio": null,
       "iptu": null,
       "bairro": "Parque das Grevíleas",
@@ -2285,8 +2339,8 @@
       "area_m2": 100,
       "nova": false,
       "destaque": false,
-      "descricao": "Avenida Kakogawa, 1047. 100 m², 1 suíte. 100,00 m² de área privativa. Condomínio não informado no anúncio (a confirmar). falta confirmar elevador. Anúncio aberto em 23/11/2026 (Sub100), sem aviso de indisponível. Apartamento na Av. Kakogawa; condomínio não informado.",
-      "nota_grokbot": "Imobiliária: Braghin Imóveis. Elevador não informado. ~4,0 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,2 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Condomínio não informado (aluguel R$ 2.000); só serve se o condomínio for até R$ 350 para caber no teto do site. A confirmar: condomínio, elevador.",
+      "descricao": "Avenida Kakogawa, 1047. 100 m², 1 suíte. 100,00 m² de área privativa. Condomínio não informado no anúncio (a confirmar). falta confirmar elevador. Anúncio aberto em 23/11/2026 (Sub100), sem aviso de indisponível. Apartamento na Av. Kakogawa; condomínio não informado. 02/12: aluguel baixou de R$ 2.000 para R$ 1.900 (Sub100). Condomínio segue não informado.",
+      "nota_grokbot": "Imobiliária: Braghin Imóveis. Elevador não informado. ~4,0 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,2 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Condomínio não informado (aluguel R$ 1.900); só serve se o condomínio for até R$ 450 para caber no teto do site. A confirmar: condomínio, elevador.",
       "tags": [
         "A 4,2 km da ACIM"
       ],
@@ -2497,7 +2551,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 53,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "53 m², 1 suíte. 53 m²: 2 dormitórios (1 suíte), sala, cozinha, banheiro social, sacada com churrasqueira, 1 vaga. Fácil acesso ao Parque do Japão. Anúncio atualizado em 30/11. Localização aproximada (centro do bairro; endereço não divulgado). Longe da ACIM. A galeria do OLX não abre sem navegador: só a foto de capa.",
       "nota_grokbot": "Imobiliária: OLX, cód. L00473. Elevador não informado. ~6,0 km da ciclovia da Av. Brasil (linha reta, aproximado). A 8,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.000.",
@@ -2561,54 +2615,6 @@
           "nome": "Ciclovia da Av. Brasil",
           "categoria": "ciclovia",
           "distancia_m": 2190
-        }
-      ]
-    },
-    {
-      "id": "sub100-80420000147",
-      "titulo": "Casa térrea no Viela Pioneira Heronita Vieira Barbosa, 149 — Parque Residencial Quebec",
-      "finalidade": "aluguel",
-      "tipo": "Casa térrea",
-      "casa": true,
-      "preco": 2300,
-      "condominio": null,
-      "iptu": null,
-      "bairro": "Parque Residencial Quebec",
-      "endereco": "Viela Pioneira Heronita Vieira Barbosa, 149",
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 2,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Viela Pioneira Heronita Vieira Barbosa, 149. 1 suíte. Anúncio aberto em 23/11/2026 (Sub100), sem aviso de indisponível.",
-      "nota_grokbot": "Imobiliária: HERA IMOBILIÁRIA. Sem elevador (não se aplica). ~3,5 km da ciclovia da Av. Brasil (linha reta, aproximado). A 3,7 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). Armários/planejados: cozinha, suíte.",
-      "tags": [
-        "Armários na cozinha e quartos",
-        "A 3,7 km da ACIM",
-        "Acima de R$ 2.200",
-        "Móveis planejados"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/804/80420000147/80420000147a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/804/80420000147/80420000147b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/804/80420000147/80420000147c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/804/80420000147/80420000147d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/804/80420000147/80420000147e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/804/80420000147/80420000147f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/804/80420000147/80420000147g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/804/80420000147/80420000147h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/80420000147/locacao/casa-em-maringa-pr/parque-residencial-quebec",
-      "portal": "Sub100 (HERA IMOBILIÁRIA)",
-      "encontrado_em": "2026-11-23",
-      "moveis": true,
-      "lat": -23.389008,
-      "lng": -51.936671,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 3540
         }
       ]
     },
@@ -2799,50 +2805,6 @@
       ]
     },
     {
-      "id": "sub100-2620001211",
-      "titulo": "Casa na Rua Pioneiro Alcides Araújo Vargas, 156 — Vila Esperança",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 1800,
-      "condominio": null,
-      "iptu": null,
-      "bairro": "Vila Esperança",
-      "endereco": "Rua Pioneiro Alcides Araújo Vargas, 156",
-      "quartos": 3,
-      "suites": 0,
-      "banheiros": 2,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Pioneiro Alcides Araújo Vargas, 156. Anúncio aberto em 23/11/2026 (Sub100), sem aviso de indisponível.",
-      "nota_grokbot": "Imobiliária: Paiaguás. Sem elevador (não se aplica). ~1,9 km da ciclovia da Av. Brasil (linha reta, aproximado). A 2,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.800. A confirmar: se a casa é térrea.",
-      "tags": [
-        "A 2,3 km da ACIM"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/26/2620001211/2620001211a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/26/2620001211/2620001211b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/26/2620001211/2620001211c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/26/2620001211/2620001211d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/26/2620001211/2620001211e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/26/2620001211/2620001211f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/26/2620001211/2620001211g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/26/2620001211/2620001211h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/2620001211/locacao/casa-em-maringa-pr/vila-esperanca",
-      "portal": "Sub100 (Imobiliária Paiaguás)",
-      "encontrado_em": "2026-11-23",
-      "lat": -23.404269,
-      "lng": -51.930471,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 1870
-        }
-      ]
-    },
-    {
       "id": "cnm-48952110",
       "titulo": "Casa na Rua Nair Vega Ferreira, 201 A — Residencial Moreschi",
       "finalidade": "aluguel",
@@ -3008,6 +2970,53 @@
       "encontrado_em": "2026-11-22",
       "lat": -23.40367,
       "lng": -51.96043
+    },
+    {
+      "id": "sub100-66220002727",
+      "titulo": "sobrado (térreo não se aplica) na Rua Pioneiro Mourvan Neves de Oliveira, 311 — Jardim Montreal",
+      "finalidade": "aluguel",
+      "tipo": "sobrado (térreo não se aplica)",
+      "casa": true,
+      "preco": 2300,
+      "condominio": 0,
+      "iptu": null,
+      "bairro": "Jardim Montreal",
+      "endereco": "Rua Pioneiro Mourvan Neves de Oliveira, 311, Jardim Montreal",
+      "quartos": 3,
+      "suites": 3,
+      "banheiros": 4,
+      "area_m2": 178,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Pioneiro Mourvan Neves de Oliveira, 311, Jardim Montreal. 178 m², terreno de 179 m², 3 suítes. Sobrado de 178 m² (terreno 179 m²): 3 suítes e 1 lavabo. R$ 2.300: só no site (acima de R$ 2.200). Falta confirmar vagas e armários.",
+      "nota_grokbot": "Imobiliária: Prado Imóveis. Elevador não informado. ~1,6 km da ciclovia da Av. Brasil (linha reta, aproximado). A 2,9 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. A confirmar: vagas.",
+      "tags": [
+        "A 2,9 km da ACIM",
+        "Acima de R$ 2.200"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/662/66220002727/66220002727a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/662/66220002727/66220002727b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/662/66220002727/66220002727c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/662/66220002727/66220002727d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/662/66220002727/66220002727e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/662/66220002727/66220002727f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/662/66220002727/66220002727g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/662/66220002727/66220002727h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/66220002727/locacao/casa-em-maringa-pr/jardim-montreal",
+      "portal": "Sub100 (Prado Imóveis)",
+      "encontrado_em": "2026-12-02",
+      "terreno_m2": 179,
+      "lat": -23.4123753,
+      "lng": -51.9673381,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 1550
+        }
+      ]
     },
     {
       "id": "sub100-80120001298",
@@ -3186,6 +3195,53 @@
           "nome": "Ciclovia da Av. Brasil",
           "categoria": "ciclovia",
           "distancia_m": 1620
+        }
+      ]
+    },
+    {
+      "id": "sub100-2820005692",
+      "titulo": "Casa na Rua Santa Guilhermina, 201, Jardim São Jorge",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 1690,
+      "condominio": 0,
+      "iptu": null,
+      "bairro": "Jardim São Jorge",
+      "endereco": "Rua Santa Guilhermina, 201, Jardim São Jorge (Jardim Tropical)",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 70,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Santa Guilhermina, 201, Jardim São Jorge (Jardim Tropical). 70 m², 1 suíte. Casa de 70 m²: sala, cozinha, 3 quartos (1 suíte), banheiro social, quintal nos fundos, 1 vaga coberta. Perto da Av. Mandacaru e do Hospital Universitário Regional. Condomínio: nenhum (casa de rua). Atualizada em 01/12. Falta confirmar se é térrea e armários.",
+      "nota_grokbot": "Imobiliária: Pedro Granado Imóveis. Elevador não informado. ~2,8 km da ciclovia da Av. Brasil (linha reta, aproximado). A 3,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.690. A confirmar: se a casa é térrea.",
+      "tags": [
+        "A 3,3 km da ACIM"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/2820005692/locacao/casa-em-maringa-pr/jardim-sao-jorge",
+      "portal": "Sub100 (Pedro Granado Imóveis, ref. L7394)",
+      "encontrado_em": "2026-12-02",
+      "quintal": true,
+      "lat": -23.3985595,
+      "lng": -51.9603917,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 2760
         }
       ]
     },
@@ -3593,6 +3649,53 @@
       ]
     },
     {
+      "id": "sub100-3620008587",
+      "titulo": "Casa na Rua Antônio Brambilla, 752, casa A — Jardim Paris",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 2200,
+      "condominio": 0,
+      "iptu": 0,
+      "bairro": "Jardim Paris",
+      "endereco": "Rua Antônio Brambilla, 752, casa A, Jardim Paris",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 100,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Antônio Brambilla, 752, casa A, Jardim Paris. 100 m², terreno de 150 m², 1 suíte. Casa A de 100 m² (terreno 150 m², meio de quadra): sala, banheiro com box e armário, 3 quartos (1 suíte), cozinha, área de serviço com churrasqueira, corredor lateral, garagem coberta, portão eletrônico. Isenta de IPTU. Próxima à Av. Colombo e à Av. Mandacaru. Aluguel R$ 2.200 (no teto do e-mail). Falta confirmar se é térrea e armários.",
+      "nota_grokbot": "Imobiliária: Silvio Iwata. Elevador não informado. ~4,0 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.200. A confirmar: se a casa é térrea.",
+      "tags": [
+        "A 4,3 km da ACIM"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/3620008587/locacao/casa-em-maringa-pr/jardim-paris",
+      "portal": "Sub100 (Silvio Iwata)",
+      "encontrado_em": "2026-12-02",
+      "terreno_m2": 150,
+      "lat": -23.3853425,
+      "lng": -51.9525532,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 3990
+        }
+      ]
+    },
+    {
       "id": "sub100-3420002307",
       "titulo": "Casa na Rua Dona Aziza Mariana Jorge, 248 — Parque das Grevíleas",
       "finalidade": "aluguel",
@@ -3676,6 +3779,55 @@
       "encontrado_em": "2026-11-22",
       "lat": -23.382725656585365,
       "lng": -51.93196353593372
+    },
+    {
+      "id": "sub100-2020003381",
+      "titulo": "Casa na Rua Adão Elói Trojan, 777 — Jardim Ipanema",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 1800,
+      "condominio": 0,
+      "iptu": null,
+      "bairro": "Jardim Ipanema",
+      "endereco": "Rua Adão Elói Trojan, 777, Jardim Ipanema",
+      "quartos": 2,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 70,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Adão Elói Trojan, 777, Jardim Ipanema. 70 m², 1 suíte. Casa de 70 m² com 2 quartos (1 suíte), cozinha planejada e quintal gramado nos fundos. O texto do anúncio parece copiado de um anúncio de venda (\"casa para venda\"), mas o Sub100 lista locação a R$ 1.800 (também no Viva Real, Rua Adão Elói Trojan, R$ 1.800, condomínio isento). Falta confirmar com a Lélo se está disponível para locação, se é térrea e os armários dos quartos.",
+      "nota_grokbot": "Imobiliária: Lélo Imóveis. Elevador não informado. ~2,8 km da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 4,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.800. Tem armários ou móveis planejados (conta como com móveis). cozinha planejada. A confirmar: se a casa é térrea.",
+      "tags": [
+        "A 4,5 km da ACIM",
+        "Móveis planejados"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020003381/2020003381a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020003381/2020003381b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020003381/2020003381c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020003381/2020003381d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020003381/2020003381e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020003381/2020003381f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020003381/2020003381g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020003381/2020003381h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/2020003381/locacao/casa-em-maringa-pr/jardim-ipanema",
+      "portal": "Sub100 (Lélo Imóveis)",
+      "encontrado_em": "2026-12-02",
+      "quintal": true,
+      "moveis": true,
+      "lat": -23.4583534,
+      "lng": -51.920759,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Cerro Azul",
+          "categoria": "ciclovia",
+          "distancia_m": 2760
+        }
+      ]
     },
     {
       "id": "sandalo-11100-6809",
@@ -4343,6 +4495,51 @@
           "nome": "Ciclovia da Av. Brasil",
           "categoria": "ciclovia",
           "distancia_m": 3310
+        }
+      ]
+    },
+    {
+      "id": "sub100-83820001084",
+      "titulo": "Casa na Rua Pioneiro José Francisco, 95, Conjunto João de Barro Porto Seguro II",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 1550,
+      "condominio": 0,
+      "iptu": 76,
+      "bairro": "Conjunto João de Barro Porto Seguro II",
+      "endereco": "Rua Pioneiro José Francisco, 95, Conjunto João de Barro Porto Seguro II",
+      "quartos": 2,
+      "suites": 1,
+      "banheiros": 2,
+      "area_m2": 90,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Pioneiro José Francisco, 95, Conjunto João de Barro Porto Seguro II. 90 m², 1 suíte. Casa de 90 m²: 1 suíte + 1 quarto, 2 banheiros, sala e cozinha; sem vaga de garagem informada. IPTU R$ 76 à parte (fora do total). Condomínio: rua pública (sem condomínio). Anúncio atualizado em 02/12 (Sub100 e OLX). Fica longe do centro (~5,4 km da ACIM). Falta confirmar se é térrea, armários e vaga.",
+      "nota_grokbot": "Imobiliária: Zanoni, CRECI J4898. Elevador não informado. ~2,4 km da ciclovia da Av. Brasil (linha reta, aproximado). A 5,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.550. A confirmar: vagas, se a casa é térrea.",
+      "tags": [
+        "A 5,3 km da ACIM"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001084/83820001084a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001084/83820001084b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001084/83820001084c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001084/83820001084d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001084/83820001084e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001084/83820001084f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001084/83820001084g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001084/83820001084h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/83820001084/locacao/casa-em-maringa-pr/conjunto-joao-de-barro-porto-seguro-ii",
+      "portal": "Sub100 / OLX 1557816677 (Imobiliária Zanoni, ref. 1064)",
+      "encontrado_em": "2026-12-02",
+      "lat": -23.4524621,
+      "lng": -51.9005973,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 2410
         }
       ]
     },
