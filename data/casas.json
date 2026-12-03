@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T13:30:23-03:00",
+  "atualizado_em": "2026-12-03T19:24:53-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Varredura de toda Maringá-PR, com preferência aos imóveis mais próximos da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01). No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos apenas: Cidade Alta, Conjunto Requião e Jardim Alvorada. A lista do feed coloca os apartamentos primeiro e as casas por último; em cada grupo, vêm antes os imóveis com armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”) e, depois, a distância em linha reta até a ACIM. Imóveis entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -20,7 +20,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 69,
-      "nova": true,
+      "nova": false,
       "destaque": true,
       "descricao": "Avenida Brasil (número não divulgado; entre 2731 e 4569), Zona 01. 69 m². Apartamento de 69 m² no Edifício Maison Sapphire, Av. Brasil (Zona 01), 2 quartos, 2 banheiros, 1 vaga. Locação direto com proprietário, \"mediante análise prévia\". Aluguel R$ 1.500 + condomínio R$ 600 = R$ 2.100; IPTU R$ 150 à parte (fora do total). A ficha da OLX lista: ar-condicionado, área de serviço, armários na cozinha e no quarto, mobiliado, varanda; condomínio com academia, elevador, portaria, salão de festas, segurança 24h, aceita pet. Número do prédio não divulgado: localização aproximada pela Av. Brasil (entre 2731 e 4569); a distância à ACIM e à ciclovia é estimada. Falta confirmar: endereço exato, o que os armários incluem, se a mobília está inclusa no preço.",
       "nota_grokbot": "Particular: direto com proprietário, OLX. Elevador: sim (OLX lista Elevador nas comodidades do condomínio). Perto da ciclovia da Av. Brasil (~100 m, linha reta). A 700 m da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.100. Tem armários ou móveis planejados (conta como com móveis). armários na cozinha e no quarto; mobiliado; varanda.",
@@ -1328,7 +1328,7 @@
       "vagas": 1,
       "nova": false,
       "destaque": true,
-      "descricao": "Rua Mandaguari, 198. 1 suíte. Conferido de novo em 28/11 (navegador sem login): disponível, R$ 1.800/mês, 3 quartos (1 suíte), 2 banheiros, sala, cozinha e área de serviço, 1 vaga, elevador (\"Lift\"), bicicletário, aceita cães e gatos e seguro fiança. Título: \"3 quartos 2 banheiros Apartamento\". Endereço no anúncio: Rua Mandaguari, 198, CEP 87020, perto dos portões da UEM, do estádio e da Vila Olímpica. Condomínio NÃO informado: só serve se o condomínio for até R$ 400 (teto do e-mail R$ 2.200). Armários não mencionados. Ainda falta confirmar o valor do condomínio e se o anunciante é mesmo particular. Reconferido no Facebook em 01/12/2026 ~17h40: ainda disponível, R$ 1.800/mês, 3 quartos (1 suíte), 2 banheiros, elevador, 1 vaga; condomínio continua não informado; armários não mencionados. Anunciante: Karen Meireles. 01/12 19h: não apareceu na listagem de hoje e não foi possível abrir o anúncio (login); mantido como \"não confirmado nesta rodada\". As 8 fotos ainda abrem sem Referer (HTTP 200) e vencem entre 02/12 e 03/12. 02/12 13h: de novo não apareceu na listagem do navegador; mantido como \"não confirmado nesta rodada\". As fotos vencem entre 02/12 e 03/12. 03/12 13h: de novo não apareceu na listagem do navegador; mantido como \"não confirmado nesta rodada\". As fotos já venceram ou vencem; o site faz fallback.",
+      "descricao": "Rua Mandaguari, 198. 1 suíte. Conferido de novo em 28/11 (navegador sem login): disponível, R$ 1.800/mês, 3 quartos (1 suíte), 2 banheiros, sala, cozinha e área de serviço, 1 vaga, elevador (\"Lift\"), bicicletário, aceita cães e gatos e seguro fiança. Título: \"3 quartos 2 banheiros Apartamento\". Endereço no anúncio: Rua Mandaguari, 198, CEP 87020, perto dos portões da UEM, do estádio e da Vila Olímpica. Condomínio NÃO informado: só serve se o condomínio for até R$ 400 (teto do e-mail R$ 2.200). Armários não mencionados. Ainda falta confirmar o valor do condomínio e se o anunciante é mesmo particular. Reconferido no Facebook em 01/12/2026 ~17h40: ainda disponível, R$ 1.800/mês, 3 quartos (1 suíte), 2 banheiros, elevador, 1 vaga; condomínio continua não informado; armários não mencionados. Anunciante: Karen Meireles. 01/12 19h: não apareceu na listagem de hoje e não foi possível abrir o anúncio (login); mantido como \"não confirmado nesta rodada\". As 8 fotos ainda abrem sem Referer (HTTP 200) e vencem entre 02/12 e 03/12. 02/12 13h: de novo não apareceu na listagem do navegador; mantido como \"não confirmado nesta rodada\". As fotos vencem entre 02/12 e 03/12. 03/12 13h: de novo não apareceu na listagem do navegador; mantido como \"não confirmado nesta rodada\". As fotos já venceram ou vencem; o site faz fallback. 03/12 19h: de novo não apareceu na listagem; 7 das 8 fotos fbcdn já vencidas (HTTP 403), só a 1ª abre; o site faz fallback.",
       "nota_grokbot": "Particular: Karen Meireles, aparenta pessoa física. Elevador: sim (\"Lift\" no anúncio; tem bicicletário). ~1,2 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Condomínio não informado (aluguel R$ 1.800); só serve se o condomínio for até R$ 550 para caber no teto do site. A confirmar: condomínio, vagas, se o anunciante é mesmo particular.",
       "tags": [
         "Particular",
@@ -3243,6 +3243,55 @@
       ]
     },
     {
+      "id": "sub100-4920002084",
+      "titulo": "Casa na Rua Citrino, 141, casa b — Jardim Brasil",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 2200,
+      "condominio": 0,
+      "iptu": null,
+      "bairro": "Jardim Brasil",
+      "endereco": "Rua Citrino, 141, casa b, Jardim Brasil",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 2,
+      "area_m2": 108,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Citrino, 141, casa b, Jardim Brasil. 108 m², terreno de 150 m², 1 suíte. Casa (casa b) de 108 m² em terreno de 150 m²: 3 quartos (1 suíte com ar-condicionado e ventilador), quartos com persianas, sala, cozinha planejada, churrasqueira, banheiro social, 2 vagas cobertas. R$ 2.200, sem condomínio informado (casa; total = aluguel, no limite do e-mail). Anúncio \"em breve\" atualizado hoje na Sub100 (Granado Imóveis). Falta confirmar: se é térrea e se há condomínio/taxa de vila.",
+      "nota_grokbot": "Imobiliária: Granado Imóveis. Elevador não informado. ~3,3 km da ciclovia da Av. Brasil (linha reta, aproximado). A 3,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.200. Tem armários ou móveis planejados (conta como com móveis). cozinha planejada (quartos não citados). A confirmar: se a casa é térrea.",
+      "tags": [
+        "A 3,5 km da ACIM",
+        "Móveis planejados"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/49/4920002084/4920002084a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/49/4920002084/4920002084b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/49/4920002084/4920002084c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/49/4920002084/4920002084d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/49/4920002084/4920002084e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/49/4920002084/4920002084f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/49/4920002084/4920002084g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/49/4920002084/4920002084h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/4920002084/locacao/casa-em-maringa-pr/jardim-brasil",
+      "portal": "Sub100 (Granado Imóveis)",
+      "encontrado_em": "2026-12-03",
+      "terreno_m2": 150,
+      "moveis": true,
+      "lat": -23.3911443,
+      "lng": -51.9485674,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 3300
+        }
+      ]
+    },
+    {
       "id": "marilene-352766",
       "titulo": "Casa na Rua Francisca Dina de Andrade, 879 — Jardim São Miguel",
       "finalidade": "aluguel",
@@ -3350,7 +3399,7 @@
       "banheiros": 2,
       "vagas": 2,
       "area_m2": 90,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Viela Pioneiro Romano Pulzatto, 63, Parque Residencial Quebec. 90 m², terreno de 150 m², 1 suíte. Casa de 90 m² (terreno 150 m²): suíte + 2 quartos, banheiro social, sala, copa, cozinha, lavanderia, varanda nos fundos e garagem. Sem condomínio (casa). Geo aproximado pelo bairro (rua não localizada no Nominatim). Falta confirmar armários.",
       "nota_grokbot": "Imobiliária: Kakogawa Imóveis. Elevador não informado. ~3,5 km da ciclovia da Av. Brasil (linha reta, aproximado). A 3,7 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.800.",
@@ -3488,7 +3537,7 @@
       "quartos": 3,
       "suites": 1,
       "banheiros": 2,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Falcão, 112, Jardim Olímpico. 1 suíte. Casa para locação no Jardim Olímpico (CEP 87070-460): sala, cozinha, 1 suíte, 2 quartos, 1 banheiro social, lavanderia e garagem (vagas não informadas). R$ 1.700/mês, sem condomínio (casa). Anúncio do Facebook aberto por URL direta (sem login) em 03/12 ~13h. Fotos: as 4 abertas são da casa (as legendas das fotos internas dizem \"Rua Falcão, 108\", a 1ª mostra o nº 112). Geo aproximado pela rua (Nominatim). Falta confirmar: se é térrea, vagas, área e armários.",
       "nota_grokbot": "Imobiliária: Mpc Imperial, CRECI J 05832. Elevador não informado. ~2,3 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,0 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.700. A confirmar: vagas, se a casa é térrea.",
@@ -3845,7 +3894,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 90,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Pioneiro José Leal, 152, Jardim Império do Sol. 90 m², terreno de 150 m², 1 suíte. Casa de 90 m² (terreno 150 m²): suíte + 2 quartos, banheiro social, sala, cozinha, lavanderia e garagem. Sem condomínio (casa). Falta confirmar armários.",
       "nota_grokbot": "Imobiliária: Kakogawa Imóveis. Elevador não informado. ~4,4 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.900.",
@@ -4719,6 +4768,54 @@
       ]
     },
     {
+      "id": "sub100-2020007718",
+      "titulo": "Casa na Rua Pioneiro José de Paula, 638 — Jardim Novo Alvorada",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 1900,
+      "condominio": 0,
+      "iptu": null,
+      "bairro": "Jardim Novo Alvorada",
+      "endereco": "Rua Pioneiro José de Paula, 638, Jardim Novo Alvorada",
+      "quartos": 2,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 3,
+      "area_m2": 109,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Pioneiro José de Paula, 638, Jardim Novo Alvorada. 109 m², terreno de 300 m², 1 suíte. Pendência de 02/12 reaberta em 03/12 19h. Casa de 109 m² (terreno de 300 m²) no Jardim Novo Alvorada (bairro oficial distinto do Jardim Alvorada excluído): 2 quartos (1 suíte), 2 banheiros, amplo quintal, garagem em gaveta para até 3 carros. R$ 1.900, sem condomínio (casa). Anúncio atualizado hoje na Sub100 (Lélo Imóveis, 44 3225-5858). Falta confirmar: se é térrea e se há armários.",
+      "nota_grokbot": "Imobiliária: Lélo Imóveis. Elevador não informado. ~4,6 km da ciclovia da Av. Brasil (linha reta, aproximado). A 5,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.900. A confirmar: se a casa é térrea.",
+      "tags": [
+        "A 5,6 km da ACIM"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007718/2020007718a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007718/2020007718b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007718/2020007718c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007718/2020007718d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007718/2020007718e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007718/2020007718f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007718/2020007718g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007718/2020007718h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/2020007718/locacao/casa-em-maringa-pr/jardim-novo-alvorada",
+      "portal": "Sub100 (Lélo Imóveis)",
+      "encontrado_em": "2026-12-03",
+      "terreno_m2": 300,
+      "quintal": true,
+      "lat": -23.3859777,
+      "lng": -51.9031146,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 4580
+        }
+      ]
+    },
+    {
       "id": "sub100-56220000160",
       "titulo": "Casa no Contorno Major Abelardo José da Cruz, 7311 — Jardim Andrade",
       "finalidade": "aluguel",
@@ -4916,7 +5013,7 @@
       "banheiros": 2,
       "vagas": 2,
       "area_m2": 100,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Pioneiro José Perego, 41, casa b, Jardim Colina Verde. 100 m², 1 suíte. Casa de 100 m²: sala, 3 quartos (1 suíte), 2 banheiros, cozinha com armários, área de serviço, 2 vagas. Valor já com bonificação, válido para pagamento pontual. Sem condomínio (casa). Ref. Sândalo 01427.001 (site da Sândalo não conferido).",
       "nota_grokbot": "Imobiliária: Sândalo Imóveis. Elevador não informado. ~4,5 km da ciclovia da Av. Brasil (linha reta, aproximado). A 6,4 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.100. Com móveis, segundo o anúncio. cozinha com armários (quartos não citados).",
