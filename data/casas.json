@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T19:24:53-03:00",
+  "atualizado_em": "2026-12-04T13:20:45-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Varredura de toda Maringá-PR, com preferência aos imóveis mais próximos da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01). No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos apenas: Cidade Alta, Conjunto Requião e Jardim Alvorada. A lista do feed coloca os apartamentos primeiro e as casas por último; em cada grupo, vêm antes os imóveis com armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”) e, depois, a distância em linha reta até a ACIM. Imóveis entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -1336,14 +1336,12 @@
         "A 1,5 km da ACIM"
       ],
       "fotos": [
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/790425289_28364619516502770_9190324961950182698_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s960x960&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_eui2=AeG4EEojGe2L7jxS9sSO769iGlh10ibHqNsaWHXSJseo21s6hO3lQuTYySvmBgtXGio6DxvwPO-KBN2Xo5mxw7oq&_nc_ohc=vBvTI08xcVQQ7kNvwF09ykx&_nc_oc=AdrHAZxE-2ZfPTde-R2diHLgHuHz8XiFTCpGdFt19y_XQoUSOfgyqeUqamZ44wZ7h9YR3U2tm4heZo0chOCW8eKT&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=e_DjNilxID8GfsnaOypDcg&_nc_ss=7b3a8&oh=00_AQUS69ZTkq_cdT6KNWdk3Fao5gnywNVGBoUIOTV56DlMGQ&oe=6B151A23",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/760997686_28004438359187556_4375590036594113155_n.jpg?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=s960x960&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeGuYlX3XX15InYPT0sMmjOcyYWx8Mh4O9XJhbHwyHg71SvvGJwal8_E07MwM-iP53U6QliuaFXm4lQIblG-BDkh&_nc_ohc=fwCVp7aazaEQ7kNvwFPG-kh&_nc_oc=AdrwhoCi0zEM_PoDwigKauu4DAcj_YgP_FIfwcbZhUBiTPLXbL-t84xkMcwcWRacB547Aghp4xr5qO5DgNIqKL0f&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=nlvyD_IrO4qWn_FjjiRwsA&_nc_ss=7b3a8&oh=00_AQWdvXPk3SATOyBkcgtlXxbWF8Ck6fUjEYIuUIJ7778Xzg&oe=6B111967",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/760895113_28004438432520882_1761165064672142806_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeFJsHVplpFsHpAeLwSegSkXZM2qPfukn_Vkzao9-6Sf9V7k6TsdOyfAQHEiWVB8MGW6YhJCP6NMu3lKJ-l_X5Pe&_nc_ohc=hqt7KGHSRBIQ7kNvwH0Dmbg&_nc_oc=Adp6I2MvCsK0S-UiK_hn6ZxXp7D-RaCqwkNLqYpSBN2P2G6X37tH6Oj2NrzWoohKbj-ocpfovXMiMhyftaojiXAW&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=nlvyD_IrO4qWn_FjjiRwsA&_nc_ss=7b3a8&oh=00_AQUugqNgipiULoVzauS7tjVr3CTNSVcbm1ve9bsFkI5zVg&oe=6B111681",
-        "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/761180672_28004438435854215_8700999118161582685_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1600&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeGgU5MlAlXG30lAZBJixhl-Klc9cJwkG1sqVz1wnCQbW4YYjDbyQzpA0MOiOFH9xMeEa2qPfqZghJpN71xQU4V1&_nc_ohc=gDAnBf719qkQ7kNvwFv09iF&_nc_oc=AdqUJLi6_VSJbNFZNheEnrYqOID_elDCdEdNeOffNzSNYYmHEuD1mTEp4bIYlR9DZAWFFYlmHLFC49zIoYRHQlib&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=nlvyD_IrO4qWn_FjjiRwsA&_nc_ss=7b3a8&oh=00_AQWZ7e3s3DzSfr51wUv9DrBgxDo6eQJgyMfGXTotNCM13A&oe=6B11167D",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/760915619_28004438442520881_2187327014611055757_n.jpg?stp=dst-jpg_tt6&cstp=mx899x1599&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeE9NTQob3xogpGpS921NbLie9yHhoWIjxB73IeGhYiPEDS8cA6eaFihRuVHMMce5GqI1Hxpkg_Tsuou_kCoM6QO&_nc_ohc=tFhZ5fvtL-wQ7kNvwGHBhl9&_nc_oc=AdpyVESRxwDjf_BVaoIROpHYYzU4-96D3fMR6Dle8A8XzR_caJHU0zWxBXXdExuvB7dRvE7rsfrXWq20nBtar8WY&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=nlvyD_IrO4qWn_FjjiRwsA&_nc_ss=7b3a8&oh=00_AQUfEetjA2yRWfve51Oj1LgkdeGF2uo8Wt_9jZKF7B6axA&oe=6B112585",
-        "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/761168919_28004438465854212_2925979141543864406_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1600&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeE5GWTyrvM6BC774qLdR6i97jLBL2aKQj3uMsEvZopCPcE25XNqj8NYC_ZqGmnXIsnTzWaFK4_n5_rC20NaHtlm&_nc_ohc=_aVm_cGGl-8Q7kNvwF51R20&_nc_oc=AdpRRL-J0ZrlhYtyh_OOs_gXGGxwE5kPtVnsEH6bF8V5NnV6nNyBN9cGU8u06emy1088zaqO2cxSvphtgbd4ecdH&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=nlvyD_IrO4qWn_FjjiRwsA&_nc_ss=7b3a8&oh=00_AQWhQ4ch9cd3dhlNNa25a0ssPJAwPkSsVWUXOsWEqDqzaQ&oe=6B114117",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/760403184_28004438475854211_783629454605091397_n.jpg?stp=dst-jpg_tt6&cstp=mx899x1599&ctp=s960x960&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeHfWMIFfeov9h6UkFbayGzQa4VPOHhqMT1rhU84eGoxPUsceyObvpdIgciIAkd9RR4pQ3ph1D0yZ0ylDg2-DkCj&_nc_ohc=SI3EP7fmzUsQ7kNvwEE3ikW&_nc_oc=Adromx7nLDy5xvFcYZmr3QL1ihZMuhUAweCL7cnv5TcTZNzMPLBLKDSf3nlxjocfquItnZQfHDsSrOycHq0Icyd5&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=nlvyD_IrO4qWn_FjjiRwsA&_nc_ss=7b3a8&oh=00_AQWlLPNlLSLYK1pWM5Gkz6DQOVJ4DjNVmCaVNHbIj0C3LQ&oe=6B1134B5",
-        "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/761280859_28004438499187542_1923323968100337613_n.jpg?stp=dst-jpg_tt6&cstp=mx899x1599&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeG10FZdRonjRPnZiHBMuwiy9kfv84fM15X2R-_zh8zXlQXfUgH5e8omPukZxasqnxgAitXF5S38t4jSEWGcC1s5&_nc_ohc=ZxMjWd5NoJsQ7kNvwE8rmUd&_nc_oc=AdqEVWF2dX0SiaHso4w2_K6ICkjBCu9mnpKQACVLOB0YWyedgbfTRCuShfRPUQpfl2yB-9Tve7m96zjcRcnz9KPR&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=nlvyD_IrO4qWn_FjjiRwsA&_nc_ss=7b3a8&oh=00_AQUC7QQHMvUlHZMedy4jUQkLxs5qKz-6JcwnYAKl5aeJMg&oe=6B112413"
+        "https://scontent-gru3-1.xx.fbcdn.net/v/t39.30808-6/790425289_28364619516502770_9190324961950182698_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s960x960&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_eui2=AeG4EEojGe2L7jxS9sSO769iGlh10ibHqNsaWHXSJseo21s6hO3lQuTYySvmBgtXGio6DxvwPO-KBN2Xo5mxw7oq&_nc_ohc=4btlgEB0GHsQ7kNvwE5NRJ7&_nc_oc=Adrh4SxgHgxcbDDDRsR2XH-Kb-BaxQ8mf0psoj3RnCqIR9KexRvLR_Yt-toSTMlgJiCZemKw1JYEFjgKUfNimknh&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&_nc_gid=_0kFkDeR3UhgWjM1NvvEaw&_nc_ss=7b3a8&oh=00_AQU-_PN4kb_bGT3IE_QaMlotsztq3BF7fvGfM1TxdKQ-Cg&oe=6B189E23",
+        "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/760997686_28004438359187556_4375590036594113155_n.jpg?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=s960x960&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeGuYlX3XX15InYPT0sMmjOcyYWx8Mh4O9XJhbHwyHg71SvvGJwal8_E07MwM-iP53U6QliuaFXm4lQIblG-BDkh&_nc_ohc=z_jAqjhL3rsQ7kNvwECk6ne&_nc_oc=AdpqZkR8RaaEBf0LIHoq6fj0E1etj_8jUfNt9WUwUv44Tm0mx-sWCyNQxmt4vFflzdFrq5JP9elUBnCHu-abcUKo&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=_0kFkDeR3UhgWjM1NvvEaw&_nc_ss=7b3a8&oh=00_AQVRa1e25ZyZTu8-XPSZ520BUxDNrLVWafiX7ts8CR7pgA&oe=6B18CA27",
+        "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/760895113_28004438432520882_1761165064672142806_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x1200&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeFJsHVplpFsHpAeLwSegSkXZM2qPfukn_Vkzao9-6Sf9V7k6TsdOyfAQHEiWVB8MGW6YhJCP6NMu3lKJ-l_X5Pe&_nc_ohc=3ss6l80N288Q7kNvwF92Kll&_nc_oc=AdqQHoSiUroHw23-DFfpI6qdfrX-ponFOEx29BH7PcHyxXDM0K9PoX1OGWAqp4VbEjFLZGKHKJBz4SOg50tHr-ae&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&_nc_gid=_0kFkDeR3UhgWjM1NvvEaw&_nc_ss=7b3a8&oh=00_AQVxN_pxN-ViPTLq3QNpRBHSjRepjHpNrwOZZSvdxch1_w&oe=6B18C741",
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t39.30808-6/761180672_28004438435854215_8700999118161582685_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1600&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeGgU5MlAlXG30lAZBJixhl-Klc9cJwkG1sqVz1wnCQbW4YYjDbyQzpA0MOiOFH9xMeEa2qPfqZghJpN71xQU4V1&_nc_ohc=_9X0qpjTbT8Q7kNvwHvXzWC&_nc_oc=AdoXUgnZ6zVGHCY5i-VrswDKDWo4hcKeOAs30x_8Zbs8XoxCxPP03ZnQ2Ms2genvBLDYkG7IOp9JXUA7bpVXWktc&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=_0kFkDeR3UhgWjM1NvvEaw&_nc_ss=7b3a8&oh=00_AQVu8pFWO5Msf36VS2fMHhQv2wihlqtbPkoHcgRJjoKpLQ&oe=6B18C73D",
+        "https://scontent-gru1-1.xx.fbcdn.net/v/t39.30808-6/760915619_28004438442520881_2187327014611055757_n.jpg?stp=dst-jpg_tt6&cstp=mx899x1599&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeE9NTQob3xogpGpS921NbLie9yHhoWIjxB73IeGhYiPEDS8cA6eaFihRuVHMMce5GqI1Hxpkg_Tsuou_kCoM6QO&_nc_ohc=TabuxNbCytUQ7kNvwEwg0w-&_nc_oc=AdqyzoIHFJYkB0VvMbAubmtj6xpHykNJr3O-doEjvaAkDLXZhF0Z27G8dinb4dXW_-OORGmnxmmpVua9lpDtb27i&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&_nc_gid=_0kFkDeR3UhgWjM1NvvEaw&_nc_ss=7b3a8&oh=00_AQXFrNbM9FJlkTSh9Xs9YNVy2niwGXsF7IpUlFZgLSWFtg&oe=6B189E05",
+        "https://scontent-gru2-1.xx.fbcdn.net/v/t39.30808-6/761168919_28004438465854212_2925979141543864406_n.jpg?stp=dst-jpg_tt6&cstp=mx1200x1600&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_eui2=AeE5GWTyrvM6BC774qLdR6i97jLBL2aKQj3uMsEvZopCPcE25XNqj8NYC_ZqGmnXIsnTzWaFK4_n5_rC20NaHtlm&_nc_ohc=TWA06mBorXEQ7kNvwGpJORS&_nc_oc=AdrgoI1qU4mjy-fhXCMBuBxEO8xuEmBFA6JXeAxOUXK4YV4ZUTw9o2dQbjYVf6YgevHVEHrTTf3vAD1a1QPH6bCt&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=_0kFkDeR3UhgWjM1NvvEaw&_nc_ss=7b3a8&oh=00_AQVG7t6k5SeMsk-6Ktx3A1ydHIhWilJQXO0yB5LJKUn65Q&oe=6B18B997"
       ],
       "link": "https://www.facebook.com/marketplace/item/1530761892142736/",
       "portal": "Facebook Marketplace",
@@ -1396,52 +1394,6 @@
       "encontrado_em": "2026-11-28",
       "lat": -23.4075016,
       "lng": -51.9412883,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 1490
-        }
-      ]
-    },
-    {
-      "id": "sub100-40720005196",
-      "titulo": "Apartamento na Rua Paranaguá, 346 — Zona 07",
-      "finalidade": "aluguel",
-      "tipo": "Apartamento",
-      "casa": false,
-      "preco": 1650,
-      "condominio": 600,
-      "iptu": null,
-      "bairro": "Zona 07",
-      "endereco": "Rua Paranaguá, 346",
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 2,
-      "area_m2": 85,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Paranaguá, 346. 85 m², 1 suíte. 85 m². 1 suíte + 2 dormitórios, sala, cozinha, área de serviço, 1 banheiro social. Salão de festas no condomínio. Total R$ 2.250 (só no site). Anúncio aberto em 28/11/2026 (Sub100).",
-      "nota_grokbot": "Imobiliária: Ideal Maringá Imóveis. Elevador não informado. ~1,5 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,7 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.250. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350.",
-      "tags": [
-        "A 1,7 km da ACIM",
-        "Acima de R$ 2.200"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005196/40720005196a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005196/40720005196b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005196/40720005196c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005196/40720005196d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005196/40720005196e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005196/40720005196f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005196/40720005196g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005196/40720005196h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/40720005196/locacao/apartamento-em-maringa-pr/zona-07",
-      "portal": "Sub100 (Ideal Maringá Imóveis, ref. 00001428)",
-      "encontrado_em": "2026-11-28",
-      "lat": -23.4073833,
-      "lng": -51.9438297,
       "proximidades": [
         {
           "nome": "Ciclovia da Av. Brasil",
@@ -1540,6 +1492,54 @@
           "nome": "Ciclovia da Av. Brasil",
           "categoria": "ciclovia",
           "distancia_m": 1510
+        }
+      ]
+    },
+    {
+      "id": "sub100-2020007975",
+      "titulo": "Apartamento no Edifício Maravilha — Rua das Dálias, 279 — Jardim Maravilha",
+      "finalidade": "aluguel",
+      "tipo": "Apartamento",
+      "casa": false,
+      "preco": 1700,
+      "condominio": 430,
+      "iptu": null,
+      "bairro": "Jardim Maravilha",
+      "endereco": "Rua das Dálias, 279, ap 202, Jardim Maravilha",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 3,
+      "vagas": 1,
+      "area_m2": 98,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua das Dálias, 279, ap 202, Jardim Maravilha. 98 m², 1 suíte. 98 m² úteis, 3 quartos (1 suíte), banheiro social e banheiro adicional na área de serviço (com quarto de apoio), sala para dois ambientes, cozinha com armários, 1 vaga coberta; 3º andar (ap 202). Condomínio R$ 430 (churrasqueira, salão de festas, central de gás). Anúncio atualizado hoje na Sub100 (Lélo Imóveis). Falta confirmar: se o prédio tem elevador.",
+      "nota_grokbot": "Imobiliária: Lélo Imóveis. Elevador não informado. ~1,3 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,9 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.130. Tem armários ou móveis planejados (conta como com móveis). cozinha com armários (quartos não citados).",
+      "tags": [
+        "A 1,9 km da ACIM",
+        "Móveis planejados"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007975/2020007975a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007975/2020007975b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007975/2020007975c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007975/2020007975d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007975/2020007975e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007975/2020007975f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007975/2020007975g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007975/2020007975h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/2020007975/locacao/apartamento-em-maringa-pr/jardim-maravilha",
+      "portal": "Sub100 (Lélo Imóveis)",
+      "encontrado_em": "2026-12-04",
+      "moveis": true,
+      "lat": -23.4113746,
+      "lng": -51.9563945,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 1280
         }
       ]
     },
@@ -2259,12 +2259,12 @@
         "Acima de R$ 2.200"
       ],
       "fotos": [
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t45.5328-4/638480755_1553128545803355_4869868113547797628_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFWzruU_4_2prjkk3poGCqQurLEoABD2vO6ssSgAEPa8w5sWXIQ1zwKxwhRAteKon4NmkaQseQ_iARP2ef6Ifu1&_nc_ohc=ZQ1DKvm-klIQ7kNvwGxcTmX&_nc_oc=AdpYIHjTi6X_tZEMFl1e6siDw_fMXexH90TSW7zJaCgqkDz57b1Icd1uRDuS3OJ9hb18ExlOHpD-qriJETS2KclQ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=M9ymh3WrGmZK85R_Rgi_vQ&_nc_ss=7b3a8&oh=00_AQWSZGC-0NbJssQcafpcy5A6ABGbBVwilefgMkvl212JCw&oe=6B150D54",
-        "https://scontent-sea5-2.xx.fbcdn.net/v/t45.5328-4/638495200_1556875135421727_3394407711399630354_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeGOq3p9XxYQh44lghA9Yv8yfC__RSVFNR98L_9FJUU1H3EGTZKbEpru6GrOH89-Ys03eleQIP4yvPc4-_wOCUDl&_nc_ohc=cTWlCZpZJqcQ7kNvwFkj03x&_nc_oc=Ado6pFyq55RAMgNdb8ROQQP6GWj2ZBVwIBeMtA12NeA_X0DWw6EowFpcxImcGZ29_WmACe8zxktokpOgSrHeCpO5&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=M9ymh3WrGmZK85R_Rgi_vQ&_nc_ss=7b3a8&oh=00_AQVvIp63tuY2gixTO3Ah4JyDFp_2oj8Bk22XLzBkgr5DkA&oe=6B151204",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t45.5328-4/637444523_1915388729070826_8001915783844129917_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeG4272NRfqotFp-jgeD_8FCd0WNh9o-s9t3RY2H2j6z28AwwzugYrK3i23kMbs9g6R7IeYhNEMfng4xU0JK2pH8&_nc_ohc=zUcx8XnaeYQQ7kNvwGYlkCM&_nc_oc=AdoaPK93FtyE5O_zwvflxCgyxdVPDdhB7jf0XsqS8hyN9w8lwB390YoF6tBL2ilQ3TsPndfFSHHEXeZlHEyG6xp2&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=M9ymh3WrGmZK85R_Rgi_vQ&_nc_ss=7b3a8&oh=00_AQX7Iqpc3eBjA9etVCeZezAbQ2rwNMiNxDwoxEIlnirgTQ&oe=6B1509E0",
-        "https://scontent-sea5-2.xx.fbcdn.net/v/t45.5328-4/637579824_1406975137563053_6146534159751419847_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeHOezFhNnpjg5SW-btkWNRJsem1BhkZbzKx6bUGGRlvMjxoW3hac4kVSIVijz6e8bXrB9ydGjxOclJrnxzgR0m0&_nc_ohc=gTjvbTG20-4Q7kNvwF8WxSj&_nc_oc=Adok-xsljb-7Nd2rhjzgt9LSNzwek4CFeKronywq03eoufzf7YbBtA1aiuFIqadLTq3485p46LY6Y5XyZz6bAr6t&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&_nc_gid=M9ymh3WrGmZK85R_Rgi_vQ&_nc_ss=7b3a8&oh=00_AQX40ht4TZLhJRNN4AyQaS10emRA2QvluHW-JiBI4JO65Q&oe=6B152DD3",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t45.5328-4/637452547_1620062045841995_7530383577011548550_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeH4EpHPcz_lA_LLKavAArQnyslyhzn_nI3KyXKHOf-cjWokf4tLwmNpmyHCKjaOSrqfkykPgF8FiGrzOg0oLXvz&_nc_ohc=xm0wCH8wxisQ7kNvwGjR1rE&_nc_oc=AdoyJyTANugC-Ho-f9BdcB6CTCLrNCH8M9nwEhzviHykXBA3Gctw7IDF6pGNy_ip9rnldQGQ87kY1dP-T-0tEe1j&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=M9ymh3WrGmZK85R_Rgi_vQ&_nc_ss=7b3a8&oh=00_AQU7upNHS7AMV-3nvU33MbBwVdbepd243On-5o7q27V8dw&oe=6B1502B0",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t45.5328-4/628810753_1963814977504154_643121090431742637_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeG97mMiMMttsscVkgF-A5v5zmqreAqWc0jOaqt4CpZzSFW_7Ti8kPDmPGvoOSAtLGYY5ogjul3y3iygo-s8EdGp&_nc_ohc=fV65yH7S3uIQ7kNvwEyWlo-&_nc_oc=Adplts2xOmgRplTGHJoaQ5DqgLLxymQSAKnaEp0UYWmah7_af89sAcfAhkASBJoP7pwUxKWm5SU8Th-UxZuCgl4t&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=M9ymh3WrGmZK85R_Rgi_vQ&_nc_ss=7b3a8&oh=00_AQU4k4Ef4mXQFClDMJ2jVd8llj9Fes_vPA_jnjeQ4Nue4w&oe=6B1512FA"
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t39.84726-6/628814622_1394941945760588_367776891579151201_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_eui2=AeH5qlrmbPeUuV_29hFPl0CiV3otfartXRhXei19qu1dGOgBLptQ4sNb-rzea0O-eQBrpJZROGGx1nwmVF6kzXig&_nc_ohc=hJRhXDcqUoAQ7kNvwGbsuJP&_nc_oc=AdpG9TUvQ8_LJYrdjr9QUTkGnuyLkPKs1D8NY01OHygiSxuRRzxQs1qKKqqEul1tICH4utn_tyAm1OrGb9dsfjbo&_nc_zt=14&_nc_ht=scontent-gru1-2.xx&_nc_gid=ei1X3jSMiPNLhjQ5TDljjQ&_nc_ss=7b3a8&oh=00_AQUxbVFA6-lk1kWNwUE3F4TWbYkyVyH9WsDrVM-r48yiig&oe=6B18BD9E",
+        "https://scontent-gru2-1.xx.fbcdn.net/v/t45.5328-4/638511708_2163197111174566_3848601869882025069_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeHa5GhvpN8WM1Ct05g0nl6db4CiK8VdIstvgKIrxV0iy4fUSJhim3nDTjLg0eEX6U3VxilFrJbsZWdkNzBQOsqj&_nc_ohc=bX5uCI7HCQkQ7kNvwEZvzlk&_nc_oc=AdqviyQHhrWH2fIlwNpMSD_cFokzlawIR1VVa1qTZmno_sAqHhU-rEob5X1eyU7p4kQZhnQRmaCAEb6ncpWXy85j&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=ei1X3jSMiPNLhjQ5TDljjQ&_nc_ss=7b3a8&oh=00_AQWFFgk2x02M9TR-x2pCNXoAKzP1fl-OqlCVtyq_5gLKtw&oe=6B18B388",
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/638500772_1290756183103920_4561687445040587170_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeH3n_YeM6rUP9S3r8m87LC1519hOZtQvuDnX2E5m1C-4F8hpcjQwWcPGJxci2wMA1mU3dpXo8Jm347kcCm1IdRR&_nc_ohc=-lGB2BJoMNoQ7kNvwELgRXr&_nc_oc=Adqc3vbE1_x9hI0I3VK059eY9oInOuoweEhUxPXUOeXDJxCLhXKZO3WNxVpjmb3HWUNBRl3ZJLb31leyaR04SBxA&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=ei1X3jSMiPNLhjQ5TDljjQ&_nc_ss=7b3a8&oh=00_AQVXETJ4RQ3Q2LIERv6_9V0GLKfN1Vk3SpMSAoCx7ALRgw&oe=6B18C01F",
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/638480755_1553128545803355_4869868113547797628_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFWzruU_4_2prjkk3poGCqQurLEoABD2vO6ssSgAEPa8w5sWXIQ1zwKxwhRAteKon4NmkaQseQ_iARP2ef6Ifu1&_nc_ohc=ZYsBOnwDWCgQ7kNvwEAbbyo&_nc_oc=AdpIhzG-mc50a-pQdHM7tnxpJv7pFKuDCr4Xnfl6RrQE0WcHJIFSbd_7vIxIitT5ZpqW7Z6HfT8mFyjRGaCezqMG&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=ei1X3jSMiPNLhjQ5TDljjQ&_nc_ss=7b3a8&oh=00_AQUNfcci4DhHtyUEaDxhPW0XXl0wtKpq9FyL5EprMs-UZw&oe=6B18C994",
+        "https://scontent-gru2-2.xx.fbcdn.net/v/t45.5328-4/638495200_1556875135421727_3394407711399630354_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeGOq3p9XxYQh44lghA9Yv8yfC__RSVFNR98L_9FJUU1H3EGTZKbEpru6GrOH89-Ys03eleQIP4yvPc4-_wOCUDl&_nc_ohc=Sc_6OmxytcgQ7kNvwHtKJXA&_nc_oc=AdqX8rliCh21_TxB8Ce5heVQEAtNyqp7W9lUO3rKKENjKKM5LLcZl4xEznMJU7wPnY-GggStaioTQKTmDfIAH0Io&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&_nc_gid=ei1X3jSMiPNLhjQ5TDljjQ&_nc_ss=7b3a8&oh=00_AQUxNCG8W7sd9h9-PkQBDsTPZt4r_KiV1GU5-n_dqJys2g&oe=6B18CE44",
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/637444523_1915388729070826_8001915783844129917_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeG4272NRfqotFp-jgeD_8FCd0WNh9o-s9t3RY2H2j6z28AwwzugYrK3i23kMbs9g6R7IeYhNEMfng4xU0JK2pH8&_nc_ohc=ETCKIsSmf-YQ7kNvwHehrFm&_nc_oc=AdoCnGy67s1RgttGrj4YyVJ1xM2GpV05nS2rSLbv96eiwR0RSPTSZ3rknb3ZjFZJQ7dV6yzwr4eQlFSMQf5jjonk&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=ei1X3jSMiPNLhjQ5TDljjQ&_nc_ss=7b3a8&oh=00_AQUmrUzJFqQD-GlUNspFew4wdruMJKqGhDLcxuKcm002kw&oe=6B18C620"
       ],
       "link": "https://www.facebook.com/marketplace/item/1339721174585601/",
       "portal": "Facebook Marketplace",
@@ -2762,46 +2762,6 @@
       ]
     },
     {
-      "id": "cnm-48952110",
-      "titulo": "Casa na Rua Nair Vega Ferreira, 201 A — Residencial Moreschi",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 2300,
-      "condominio": null,
-      "iptu": 0,
-      "bairro": "Residencial Moreschi",
-      "endereco": "Rua Nair Vega Ferreira, 201 A",
-      "quartos": 3,
-      "suites": 0,
-      "banheiros": 2,
-      "vagas": 1,
-      "area_m2": 95,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Nair Vega Ferreira, 201 A. 95 m². 95 m². Isento de IPTU. O anúncio não diz se a casa é térrea.",
-      "nota_grokbot": "Imobiliária: Casa Nova. Elevador não informado. A 2,4 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350.",
-      "tags": [
-        "A 2,4 km da ACIM",
-        "Acima de R$ 2.200"
-      ],
-      "fotos": [
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/382435/48952110/pr-maringa-residencial-moreschi-rua-nair-vega-ferreira-casa-sobrado-para-alugar-3-quartos-6afc3552-1.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/382435/48952110/pr-maringa-residencial-moreschi-rua-nair-vega-ferreira-casa-sobrado-para-alugar-3-quartos-6afc3552-2.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/382435/48952110/pr-maringa-residencial-moreschi-rua-nair-vega-ferreira-casa-sobrado-para-alugar-3-quartos-6afc3552-3.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/382435/48952110/pr-maringa-residencial-moreschi-rua-nair-vega-ferreira-casa-sobrado-para-alugar-3-quartos-6afc3552-4.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/382435/48952110/pr-maringa-residencial-moreschi-rua-nair-vega-ferreira-casa-sobrado-para-alugar-3-quartos-6afc3552-5.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/382435/48952110/pr-maringa-residencial-moreschi-rua-nair-vega-ferreira-casa-sobrado-para-alugar-3-quartos-6afc3552-6.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/382435/48952110/pr-maringa-residencial-moreschi-rua-nair-vega-ferreira-casa-sobrado-para-alugar-3-quartos-6afc3552-7.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/382435/48952110/pr-maringa-residencial-moreschi-rua-nair-vega-ferreira-casa-sobrado-para-alugar-3-quartos-6afc3552-8.jpg"
-      ],
-      "link": "https://www.chavesnamao.com.br/imovel/casa-para-alugar-3-quartos-com-garagem-pr-maringa-residencial-moreschi-150m2-RS2300/id-48952110/",
-      "portal": "Chaves na Mão (IMOBILIÁRIA CASA NOVA)",
-      "encontrado_em": "2026-11-22",
-      "lat": -23.4099451,
-      "lng": -51.9603314
-    },
-    {
       "id": "sub100-3220000739",
       "titulo": "Casa na Rua Caxambu, 577 — Vila Santo Antônio",
       "finalidade": "aluguel",
@@ -3156,53 +3116,6 @@
       ]
     },
     {
-      "id": "sub100-2820005692",
-      "titulo": "Casa na Rua Santa Guilhermina, 201, Jardim São Jorge",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 1690,
-      "condominio": 0,
-      "iptu": null,
-      "bairro": "Jardim São Jorge",
-      "endereco": "Rua Santa Guilhermina, 201, Jardim São Jorge (Jardim Tropical)",
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 2,
-      "vagas": 1,
-      "area_m2": 70,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Santa Guilhermina, 201, Jardim São Jorge (Jardim Tropical). 70 m², 1 suíte. Casa de 70 m²: sala, cozinha, 3 quartos (1 suíte), banheiro social, quintal nos fundos, 1 vaga coberta. Perto da Av. Mandacaru e do Hospital Universitário Regional. Condomínio: nenhum (casa de rua). Atualizada em 01/12. Falta confirmar se é térrea e armários.",
-      "nota_grokbot": "Imobiliária: Pedro Granado Imóveis. Elevador não informado. ~2,8 km da ciclovia da Av. Brasil (linha reta, aproximado). A 3,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.690. A confirmar: se a casa é térrea.",
-      "tags": [
-        "A 3,3 km da ACIM"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820005692/2820005692h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/2820005692/locacao/casa-em-maringa-pr/jardim-sao-jorge",
-      "portal": "Sub100 (Pedro Granado Imóveis, ref. L7394)",
-      "encontrado_em": "2026-12-02",
-      "quintal": true,
-      "lat": -23.3985595,
-      "lng": -51.9603917,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 2760
-        }
-      ]
-    },
-    {
       "id": "sub100-94620001370",
       "titulo": "Casa na Rua Bogotá, 2264 — Vila Morangueira",
       "finalidade": "aluguel",
@@ -3258,7 +3171,7 @@
       "banheiros": 2,
       "vagas": 2,
       "area_m2": 108,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Citrino, 141, casa b, Jardim Brasil. 108 m², terreno de 150 m², 1 suíte. Casa (casa b) de 108 m² em terreno de 150 m²: 3 quartos (1 suíte com ar-condicionado e ventilador), quartos com persianas, sala, cozinha planejada, churrasqueira, banheiro social, 2 vagas cobertas. R$ 2.200, sem condomínio informado (casa; total = aluguel, no limite do e-mail). Anúncio \"em breve\" atualizado hoje na Sub100 (Granado Imóveis). Falta confirmar: se é térrea e se há condomínio/taxa de vila.",
       "nota_grokbot": "Imobiliária: Granado Imóveis. Elevador não informado. ~3,3 km da ciclovia da Av. Brasil (linha reta, aproximado). A 3,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.200. Tem armários ou móveis planejados (conta como com móveis). cozinha planejada (quartos não citados). A confirmar: se a casa é térrea.",
@@ -3336,6 +3249,53 @@
           "nome": "Ciclovia da Av. Brasil",
           "categoria": "ciclovia",
           "distancia_m": 2070
+        }
+      ]
+    },
+    {
+      "id": "sub100-3620008597",
+      "titulo": "Casa na Rua Pioneiro Múcio Rodrigues, 379 — Jardim Brasil",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 2000,
+      "condominio": 0,
+      "iptu": null,
+      "bairro": "Jardim Brasil",
+      "endereco": "Rua Pioneiro Múcio Rodrigues, 379, Jardim Brasil",
+      "quartos": 2,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 129,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Pioneiro Múcio Rodrigues, 379, Jardim Brasil. 129 m², terreno de 300 m², 1 suíte. Casa de 129 m² (terreno de 300 m²), sala ampla, cozinha, 2 quartos (1 suíte), banheiro social, lavanderia, 1 vaga; isenta de IPTU; R$ 2.000 sem condomínio. Anúncio atualizado hoje na Sub100 e na OLX (1558379695). Falta confirmar: se é térrea e armários.",
+      "nota_grokbot": "Imobiliária: Silvio Iwata. Elevador não informado. ~3,3 km da ciclovia da Av. Brasil (linha reta, aproximado). A 3,7 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.000. A confirmar: se a casa é térrea.",
+      "tags": [
+        "A 3,7 km da ACIM"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008597/3620008597a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008597/3620008597b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008597/3620008597c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008597/3620008597d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008597/3620008597e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008597/3620008597f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008597/3620008597g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008597/3620008597h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/3620008597/locacao/casa-em-maringa-pr/jardim-brasil",
+      "portal": "Sub100 (Silvio Iwata); também na OLX",
+      "encontrado_em": "2026-12-04",
+      "terreno_m2": 300,
+      "lat": -23.3917291,
+      "lng": -51.9548478,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 3330
         }
       ]
     },
@@ -3545,10 +3505,12 @@
         "A 4,0 km da ACIM"
       ],
       "fotos": [
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t39.84726-6/886608421_1060383960390850_3233961678531831821_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_eui2=AeFbSflUbXEcAXLDhj5AFz1hSSbZb8OHiblJJtlvw4eJuQv3GwBRmCpc-tfgLQawNA7ni5TRzXvQM60_S_pXlwC9&_nc_ohc=-9SP_C4VNcUQ7kNvwH0aBDU&_nc_oc=AdrRZmumjDHsK6K_VbmQt5nSRwznKZjdUHb8sDhtiHwQLYBxb3aZGM-PaDU2mpJ1n-ATwXSX08TfxCoqNZn6YQD5&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=Y4QXO74D4RwqV_E07zYoIw&_nc_ss=7b3a8&oh=00_AQU1smFaPGw1I297bybhBA5mA8h29PsCgansULuAlWB-3g&oe=6B176F82",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t45.5328-4/882139177_29229858506665931_4113139911740272168_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFDxZHqkP1P39frLGBS2WcMVVyGpxKsZtpVXIanEqxm2ndmCnYc3ACD-WTNutgGnKLkDiM8SyskcRk8jBuRg630&_nc_ohc=vMR3R0LsSXMQ7kNvwGCQUFF&_nc_oc=Adpl0Tz-3E_HOyHD3BqD5Bh5U9guzOxAJEugpWMI8aiV64uXed21QiahcDCzSJLPZ-hPb5_MTMSX7DROtm3tMajg&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=Y4QXO74D4RwqV_E07zYoIw&_nc_ss=7b3a8&oh=00_AQWFRMxi8AYUEXA-BwWWNJAWG9_aZDf8qW2jznB31GA83w&oe=6B177701",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t45.5328-4/876961259_2160035031298173_1264329920391459272_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFlxQCkahvXmQuWQKAAaW8UQWemnBNI7E9BZ6acE0jsT9qwn24Sw1hIVBSHGOuZD5jUxs0yid9oy1fYw-GplR16&_nc_ohc=4iluqL56vKYQ7kNvwGk-oO-&_nc_oc=AdrB3WZdJE5kbicj1VhWMrWhb_OwZ3J03p0eWyZwEYfpNqjGyveKD9mZYWVs1UZ8HBJVLYigK1sSSlustBdujPJ3&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=Y4QXO74D4RwqV_E07zYoIw&_nc_ss=7b3a8&oh=00_AQWW8qx_2Rki_1DN0QrlRj0TK-lJGsAJt1FZqJIqa31yJQ&oe=6B177281",
-        "https://scontent-sea5-1.xx.fbcdn.net/v/t45.5328-4/875870415_1117854427526296_2733130699894718087_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeEJnqrvUUvwIMJ7WCLxM4SV_bcBmHnwKuP9twGYefAq43Ryf9BubZo7IcxzV-vs0Gl5mo1uwQU-N-M-I_MkwFGb&_nc_ohc=mZ6qDyQ8HH4Q7kNvwE3Seuv&_nc_oc=Adp28-Uj4fsz9Xujjd9YVqUxYgKyt7nenv-_Npn_dT3XScIuk4vp2Iqg4etjo0gepvrSeQ3Tnp3_4aaybpObQWsC&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=Y4QXO74D4RwqV_E07zYoIw&_nc_ss=7b3a8&oh=00_AQUbg6KDx7wkCa7xBYa5kUK-Su7AJJrEP9H2vvMlnqxjAw&oe=6B1775E6"
+        "https://scontent-gru2-2.xx.fbcdn.net/v/t39.84726-6/886608421_1060383960390850_3233961678531831821_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_eui2=AeFbSflUbXEcAXLDhj5AFz1hSSbZb8OHiblJJtlvw4eJuQv3GwBRmCpc-tfgLQawNA7ni5TRzXvQM60_S_pXlwC9&_nc_ohc=EYIcmuZY77oQ7kNvwG3dePd&_nc_oc=Ado0XTIJofmNVtfAzDaXoPkVbz8JLMeexas8Zln0HLlu9wA2gkUq0G_XgXi_WyykXh27qBBBhIW-r_yfNUbU3TDe&_nc_zt=14&_nc_ht=scontent-gru2-2.xx&_nc_gid=Kyciy0_wyU-jEqvCjXkvsw&_nc_ss=7b3a8&oh=00_AQVUcEDMIpXC5ur7iXgw_-BQvWSUFCX-RgHZyHF1O85xGQ&oe=6B18C102",
+        "https://scontent-gru2-1.xx.fbcdn.net/v/t45.5328-4/882139177_29229858506665931_4113139911740272168_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFDxZHqkP1P39frLGBS2WcMVVyGpxKsZtpVXIanEqxm2ndmCnYc3ACD-WTNutgGnKLkDiM8SyskcRk8jBuRg630&_nc_ohc=vMR3R0LsSXMQ7kNvwFS9-WT&_nc_oc=AdqtZ_KmWuA_qYOYZWw8xGkMM0uMWXnWA31f-92cBcEnLBeLoX5LJiIDyPiSDeU8iFfoy916mU82DxriElf5fzja&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=Kyciy0_wyU-jEqvCjXkvsw&_nc_ss=7b3a8&oh=00_AQUjqZpMqf6FkQLZAUuV_wO1SzpL8GBmGYkrG4SqQb-MKQ&oe=6B18C881",
+        "https://scontent-gru2-2.xx.fbcdn.net/v/t45.5328-4/876961259_2160035031298173_1264329920391459272_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFlxQCkahvXmQuWQKAAaW8UQWemnBNI7E9BZ6acE0jsT9qwn24Sw1hIVBSHGOuZD5jUxs0yid9oy1fYw-GplR16&_nc_ohc=4iluqL56vKYQ7kNvwHcrFfK&_nc_oc=AdpvwE726CxBIr-80UNpWhegoio5HNUZCIOqDBVxdQ5JktLJMQIT-8NeNZtkSJ6RTRG2BVeq26Id7-5wdTJTVDpv&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&_nc_gid=Kyciy0_wyU-jEqvCjXkvsw&_nc_ss=7b3a8&oh=00_AQVYzPzN47QoX8Tre7w54vqvKrqtf3eAKvBmMHZ-JBQsZA&oe=6B18C401",
+        "https://scontent-gru1-1.xx.fbcdn.net/v/t45.5328-4/877028496_1677249634102602_7666769786296465777_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeGpR7q9BXG4f44yMQEGJiX5fpbcjyVcxqV-ltyPJVzGpQGq58qPQlriulU6l5MOjh0rdY_6IyxugDB_Dx7WD-BM&_nc_ohc=4DyHXeu0WFwQ7kNvwHSth7l&_nc_oc=Adq-ZeSCcgVnhYZw7tOLkvnAKJQX6tBxPZu8JtcmOunxyJgYr3I9FpLIE4s6vd_axPnhwnIbWp89loooiaWvA992&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&_nc_gid=Kyciy0_wyU-jEqvCjXkvsw&_nc_ss=7b3a8&oh=00_AQWI_3TPbhTu-4d875SrOgQ7Hvyu7VH86D52QTd5HzlcXA&oe=6B18AFC3",
+        "https://scontent-gru2-1.xx.fbcdn.net/v/t45.5328-4/875870415_1117854427526296_2733130699894718087_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeEJnqrvUUvwIMJ7WCLxM4SV_bcBmHnwKuP9twGYefAq43Ryf9BubZo7IcxzV-vs0Gl5mo1uwQU-N-M-I_MkwFGb&_nc_ohc=mZ6qDyQ8HH4Q7kNvwHgh3a9&_nc_oc=AdroM39rFUAusM4diql6T-lF1GVJj6RTpP-cIVb0fePCYprWVd2-df6AME6BvzqQuS0xWn5nyaKtZPnBIGeISbRZ&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=Kyciy0_wyU-jEqvCjXkvsw&_nc_ss=7b3a8&oh=00_AQXBCAMb26LQtJQQet-z0Da7heJq7ypDRx0X6ybixZetNQ&oe=6B18C766",
+        "https://scontent-gru1-1.xx.fbcdn.net/v/t45.5328-4/879746569_2150434345861145_2731237393519793367_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeG46lJSHvoy8YdbK15nA0CY6q7s0ngGaCbqruzSeAZoJqvVEAJ66MzhEiarfMZrmbqhsn_6sknzGUR794M0u9Mg&_nc_ohc=hUBfuQA3GRwQ7kNvwGQX_2S&_nc_oc=AdqQBEZGbK0I0Hl_XMhfBdgC9aooyOSTEF6GDud8lsbjf7X4i1jkGRo2IjEBqYS7E5jRjfwr_Ck9dvL4phjNpBUb&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&_nc_gid=Kyciy0_wyU-jEqvCjXkvsw&_nc_ss=7b3a8&oh=00_AQXgLIKmFRaZ4lnHXq86L2NDwuwBwyKREfCxmgvWOigZxA&oe=6B18B73D"
       ],
       "link": "https://www.facebook.com/marketplace/item/1824589082121562/",
       "portal": "Facebook Marketplace (Mpc Imperial)",
@@ -4061,51 +4023,6 @@
       ]
     },
     {
-      "id": "sub100-70420000058",
-      "titulo": "Casa na Rua Valeriana, 476, casa a — Jardim Pinheiros",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 2300,
-      "condominio": null,
-      "iptu": null,
-      "bairro": "Jardim Pinheiros",
-      "endereco": "Rua Valeriana, 476, casa a",
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 2,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Valeriana, 476, casa a. 1 suíte. Anúncio aberto em 23/11/2026 (Sub100), sem aviso de indisponível.",
-      "nota_grokbot": "Imobiliária: Portal das Locações. Sem elevador (não se aplica). ~2,4 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,7 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. A confirmar: se a casa é térrea.",
-      "tags": [
-        "A 4,7 km da ACIM",
-        "Acima de R$ 2.200"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/704/70420000058/70420000058a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/704/70420000058/70420000058b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/704/70420000058/70420000058c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/704/70420000058/70420000058d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/704/70420000058/70420000058e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/704/70420000058/70420000058f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/704/70420000058/70420000058g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/704/70420000058/70420000058h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/70420000058/locacao/casa-em-maringa-pr/jardim-pinheiros",
-      "portal": "Sub100 (Portal das Locações)",
-      "encontrado_em": "2026-11-23",
-      "lat": -23.409491,
-      "lng": -51.89726,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 2370
-        }
-      ]
-    },
-    {
       "id": "cnm-48699962",
       "titulo": "Casa na Rua Pioneiro Geraldo José Jorge, 274 — Parque Hortência",
       "finalidade": "aluguel",
@@ -4366,6 +4283,52 @@
       "moveis": true,
       "lat": -23.4406522,
       "lng": -51.8950969
+    },
+    {
+      "id": "sub100-83820001087",
+      "titulo": "Casa na Rua Professor Valter Biazin, 118, casa a — Jardim Novo Oásis",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 2100,
+      "condominio": 0,
+      "iptu": null,
+      "bairro": "Jardim Novo Oásis",
+      "endereco": "Rua Professor Valter Biazin, 118, casa a, Jardim Novo Oásis",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 85,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Professor Valter Biazin, 118, casa a, Jardim Novo Oásis. 85 m², 1 suíte. Casa de 85 m² construídos: 3 dormitórios (1 suíte), 2 banheiros, sala, cozinha, lavanderia, 1 vaga. R$ 2.100, sem condomínio (casa). Anúncio atualizado hoje na Sub100 (Zanoni). Descrição curta. Falta confirmar: se é térrea e armários.",
+      "nota_grokbot": "Imobiliária: Zanoni. Elevador não informado. ~2,7 km da ciclovia da Av. Brasil (linha reta, aproximado). A 5,2 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.100. A confirmar: se a casa é térrea.",
+      "tags": [
+        "A 5,2 km da ACIM"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001087/83820001087a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001087/83820001087b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001087/83820001087c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001087/83820001087d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001087/83820001087e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001087/83820001087f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001087/83820001087g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/838/83820001087/83820001087h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/83820001087/locacao/casa-em-maringa-pr/jardim-novo-oasis",
+      "portal": "Sub100 (Imobiliária Zanoni)",
+      "encontrado_em": "2026-12-04",
+      "lat": -23.4089247,
+      "lng": -51.8925552,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 2660
+        }
+      ]
     },
     {
       "id": "sub100-92820000208",
@@ -4783,7 +4746,7 @@
       "banheiros": 2,
       "vagas": 3,
       "area_m2": 109,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Pioneiro José de Paula, 638, Jardim Novo Alvorada. 109 m², terreno de 300 m², 1 suíte. Pendência de 02/12 reaberta em 03/12 19h. Casa de 109 m² (terreno de 300 m²) no Jardim Novo Alvorada (bairro oficial distinto do Jardim Alvorada excluído): 2 quartos (1 suíte), 2 banheiros, amplo quintal, garagem em gaveta para até 3 carros. R$ 1.900, sem condomínio (casa). Anúncio atualizado hoje na Sub100 (Lélo Imóveis, 44 3225-5858). Falta confirmar: se é térrea e se há armários.",
       "nota_grokbot": "Imobiliária: Lélo Imóveis. Elevador não informado. ~4,6 km da ciclovia da Av. Brasil (linha reta, aproximado). A 5,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.900. A confirmar: se a casa é térrea.",
@@ -4998,6 +4961,53 @@
       ]
     },
     {
+      "id": "sub100-6420000100",
+      "titulo": "Casa na Rua Rodolfo Cremm — Conjunto Habitacional João de Barro Thaís",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 2100,
+      "condominio": 0,
+      "iptu": 29,
+      "bairro": "Conjunto Habitacional João de Barro Thaís",
+      "endereco": "Rua Rodolfo Cremm",
+      "quartos": 2,
+      "suites": 0,
+      "banheiros": 2,
+      "vagas": 2,
+      "area_m2": 90,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Rodolfo Cremm. 90 m², terreno de 300 m². Casa de 90 m² (terreno de 300 m²), 2 dormitórios, 2 banheiros, 2 vagas, sem mobília, boa conservação. R$ 2.100 + IPTU R$ 29,35 (sem condomínio). O número da rua no anúncio (20330) parece errado: localização aproximada pela rua/bairro (zona leste, longe do centro). Anúncio atualizado hoje. Falta confirmar: se é térrea, endereço exato.",
+      "nota_grokbot": "Imobiliária: Seb Imóveis. Elevador não informado. ~3,3 km da ciclovia da Av. Brasil (linha reta, aproximado). A 6,4 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.100. A confirmar: se a casa é térrea.",
+      "tags": [
+        "A 6,4 km da ACIM"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/64/6420000100/6420000100a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/64/6420000100/6420000100b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/64/6420000100/6420000100c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/64/6420000100/6420000100d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/64/6420000100/6420000100e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/64/6420000100/6420000100f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/64/6420000100/6420000100g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/64/6420000100/6420000100h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/6420000100/locacao/casa-em-maringa-pr/conjunto-habitacional-joao-de-barro-thais",
+      "portal": "Sub100 (Seb Imóveis); também Chaves na Mão 49524214",
+      "encontrado_em": "2026-12-04",
+      "terreno_m2": 300,
+      "lat": -23.4117422,
+      "lng": -51.8799794,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 3340
+        }
+      ]
+    },
+    {
       "id": "sub100-3320001786",
       "titulo": "Casa na Rua Pioneiro José Perego, 41, casa b — Jardim Colina Verde",
       "finalidade": "aluguel",
@@ -5094,45 +5104,6 @@
           "distancia_m": 4360
         }
       ]
-    },
-    {
-      "id": "cnm-47533502",
-      "titulo": "Casa na Rua Pioneira Ângela Bulla Calvi, 165 — Jardim Novo Paulista",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 1700,
-      "condominio": null,
-      "iptu": null,
-      "bairro": "Jardim Novo Paulista",
-      "endereco": "Rua Pioneira Ângela Bulla Calvi, 165",
-      "quartos": 3,
-      "suites": 0,
-      "banheiros": 2,
-      "vagas": 1,
-      "area_m2": 70,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Pioneira Ângela Bulla Calvi, 165. 70 m². 70 m². IPTU não informado. É sobrado (térrea não se aplica).",
-      "nota_grokbot": "Imobiliária: Morada Do Sol. Elevador não informado. A 7,8 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.700. A confirmar: se a casa é térrea, IPTU.",
-      "tags": [
-        "A 7,8 km da ACIM"
-      ],
-      "fotos": [
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/329592/47533502/pr-maringa-jardim-novo-paulista-rua-pioneira-angela-bulla-calvi-casa-sobrado-para-alugar-3-quartos-6ac77d59-1.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/329592/47533502/pr-maringa-jardim-novo-paulista-rua-pioneira-angela-bulla-calvi-casa-sobrado-para-alugar-3-quartos-6ac77d59-2.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/329592/47533502/pr-maringa-jardim-novo-paulista-rua-pioneira-angela-bulla-calvi-casa-sobrado-para-alugar-3-quartos-6ac77d59-3.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/329592/47533502/pr-maringa-jardim-novo-paulista-rua-pioneira-angela-bulla-calvi-casa-sobrado-para-alugar-3-quartos-6ac77d59-4.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/329592/47533502/pr-maringa-jardim-novo-paulista-rua-pioneira-angela-bulla-calvi-casa-sobrado-para-alugar-3-quartos-6ac77d59-5.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/329592/47533502/pr-maringa-jardim-novo-paulista-rua-pioneira-angela-bulla-calvi-casa-sobrado-para-alugar-3-quartos-6ac77d59-6.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/329592/47533502/pr-maringa-jardim-novo-paulista-rua-pioneira-angela-bulla-calvi-casa-sobrado-para-alugar-3-quartos-6ac77d59-7.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/329592/47533502/pr-maringa-jardim-novo-paulista-rua-pioneira-angela-bulla-calvi-casa-sobrado-para-alugar-3-quartos-6ac77d59-8.jpg"
-      ],
-      "link": "https://www.chavesnamao.com.br/imovel/casa-para-alugar-3-quartos-com-garagem-pr-maringa-jardim-novo-paulista-90m2-RS1700/id-47533502/",
-      "portal": "Chaves na Mão (IMOBILIÁRIA MORADA DO SOL)",
-      "encontrado_em": "2026-11-22",
-      "lat": -23.40845,
-      "lng": -51.86605
     },
     {
       "id": "cnm-48951899",
