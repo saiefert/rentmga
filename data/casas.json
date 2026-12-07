@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T13:31:53-03:00",
+  "atualizado_em": "2026-12-07T19:49:22-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Varredura de toda Maringá-PR, com preferência aos imóveis mais próximos da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01). No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos apenas: Cidade Alta, Conjunto Requião e Jardim Alvorada. A lista do feed coloca os apartamentos primeiro e as casas por último; em cada grupo, vêm antes os imóveis com armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”) e, depois, a distância em linha reta até a ACIM. Imóveis entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -213,7 +213,7 @@
       "tipo": "Apartamento",
       "casa": false,
       "preco": 1800,
-      "condominio": 490,
+      "condominio": 500,
       "iptu": null,
       "bairro": "Zona 04",
       "endereco": "Avenida Humaitá, 760, ap 44, Zona 04",
@@ -224,8 +224,8 @@
       "area_m2": 156,
       "nova": false,
       "destaque": false,
-      "descricao": "Avenida Humaitá, 760, ap 44, Zona 04. 156 m², 1 suíte. Apartamento de 156 m² perto do Maringá Country Club e do Bosque 2: sala 2 ambientes, cozinha planejada, 3 quartos (1 suíte com guarda-roupa embutido e sacada), banheiros com box e armário, área de serviço, 1 vaga. Total R$ 2.290: só no site (acima de R$ 2.200). Falta confirmar elevador.",
-      "nota_grokbot": "Imobiliária: Pedro Granado Imóveis. Elevador não informado. ~1,1 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,4 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.290. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). cozinha planejada com depurador; guarda-roupa embutido na suíte; armário nos banheiros. A confirmar: elevador.",
+      "descricao": "Avenida Humaitá, 760, ap 44, Zona 04. 156 m², 1 suíte. Apartamento de 156 m² perto do Maringá Country Club e do Bosque 2: sala 2 ambientes, cozinha planejada, 3 quartos (1 suíte com guarda-roupa embutido e sacada), banheiros com box e armário, área de serviço, 1 vaga. Total R$ 2.290: só no site (acima de R$ 2.200). Falta confirmar elevador. Em 07/12/2026 ~19h o condomínio no Sub100 passou de R$ 490 para R$ 500 (total R$ 2.290 → R$ 2.300); continua só no site.",
+      "nota_grokbot": "Imobiliária: Pedro Granado Imóveis. Elevador não informado. ~1,1 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,4 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). cozinha planejada com depurador; guarda-roupa embutido na suíte; armário nos banheiros. A confirmar: elevador.",
       "tags": [
         "Armários na cozinha e quartos",
         "A 1,4 km da ACIM",
@@ -1376,7 +1376,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 85.7,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Clementina Basseto, 184, ap 202. 85,7 m², 1 suíte. 85,7 m² privativos, 3º andar, fundos; 3 dormitórios (1 suíte com sacada), banheiro social, sala com sacada, cozinha, área de serviço, aquecimento elétrico, 1 vaga individual. Prédio com elevador, salão de festas, central de gás; 4 aptos por andar. Perto da UEM. Condomínio R$ 490 publicado no Sub100 em 07/12/2026 (antes não informado; estava pendente desde 04/12). Site da Lélo aberto em 07/12/2026 ~13h, sem selo Reservado, aluguel R$ 1.700.",
       "nota_grokbot": "Imobiliária: Lélo Imóveis. Elevador: sim (ficha da Lélo: Elevador: Sim; descrição: o Edifício Juruá possui elevador). ~1,2 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.190. Com móveis, segundo o anúncio. na cozinha; nos quartos, não; não mobiliado.",
@@ -4785,6 +4785,50 @@
       ]
     },
     {
+      "id": "fbmkt-1635773341568903",
+      "titulo": "Casa na Rua Rio das Várzeas, 1316 — Jardim Tuiuti",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 2200,
+      "condominio": 0,
+      "iptu": null,
+      "bairro": "Jardim Tuiuti",
+      "endereco": "Rua Rio das Várzeas, 1316",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 3,
+      "area_m2": 150,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Rio das Várzeas, 1316. 150 m², 1 suíte. Casa de 150 m², 3 dormitórios (1 suíte), sala de estar e jantar, cozinha, garagem para 3 carros, área com churrasqueira, sem IPTU, disponível para mudança imediata. Anunciada no Facebook há cerca de 1 dia (aberta em 07/12/2026 ~19h, Available now, sem selo Rented). As fotos mostram casa térrea, área gourmet com churrasqueira e ambientes internos; não aparecem armários planejados. Anunciante não identificado. Bairro do anúncio: Jardim Tuiuti (CEP 87043-180 é Parque Residencial Tuiuti).",
+      "nota_grokbot": "Imobiliária: não informado (Facebook Marketplace). Sem elevador (não se aplica). ~3,2 km da ciclovia da Av. Brasil (linha reta, aproximado). A 5,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.200. A confirmar: se a casa é térrea.",
+      "tags": [
+        "A 5,6 km da ACIM"
+      ],
+      "fotos": [
+        "https://scontent-gru2-1.xx.fbcdn.net/v/t39.84726-6/923601697_1160829113586617_3097702554016013821_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_eui2=AeE9YWVjU25GgfxPBA9CUxHIVGA1QWdVPxBUYDVBZ1U_EEMcBVR59MAbUzVHyBpsuKnIODPM_fqfAM2NBNB-7djL&_nc_ohc=C38y60fbEwMQ7kNvwE5Prq0&_nc_oc=Adpp0Py7XOGHnBprokGDW5XHJi3vmjhIc_AbaT7FkBd7p23ZwIpG96ZTV9eKukdWadfQG_hkOW3SJ4qr-qXzqncx&_nc_zt=14&_nc_ht=scontent-gru2-1.xx&_nc_gid=9pSqPhxJSHVZy52trg8tVw&_nc_ss=7b3a8&oh=00_AQVsOTEd5vimWv4RajDf0Y4yVNE5xDr_6JWqPLgqXQTp_A&oe=6B1D139C",
+        "https://scontent-gru1-1.xx.fbcdn.net/v/t45.5328-4/940635340_1173481151864161_5006092654318483821_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFggnui6BvhnFhrr4Z4rVOxE9BH8CeQ20IT0EfwJ5DbQiyDJO-_bTE11LYBM7epNrZu2ytHvXKvfz1fXfGf_4YI&_nc_ohc=-RkE4uhB7bIQ7kNvwEYP1kM&_nc_oc=AdoPVPJSOAWjAeFuMC1kLw91B0P24as_0c0kGrJsgzYIKtnMGGOt4Q4U8u9wFX7L7GcuefFzaHwdpxXABUMwWyjH&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&_nc_gid=9pSqPhxJSHVZy52trg8tVw&_nc_ss=7b3a8&oh=00_AQXv0sF3I5p7kc3IYdT8A7848dhal4NJ4DNUw4L2dbTg0A&oe=6B1D08F7",
+        "https://scontent-gru3-1.xx.fbcdn.net/v/t45.5328-4/941592699_1138352879083653_5513598343582839884_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeF8nVKkFNEE4umBSptZfcpRaAl0ZaSTzx9oCXRlpJPPH0sBacf1ZMDRuLtjxSW7ADloJzVaMYoKkGnRKE4Ddrzc&_nc_ohc=p-6m7EIADDsQ7kNvwFojn6L&_nc_oc=Adqw8Q9sPSAzK8BuYNkjRJ__Maj_nNoekJFXYPQOBG6s9537hYwvC5QcwmjXFKNVzwzLl1oTVgw1BtbaJXDoZ7LX&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&_nc_gid=9pSqPhxJSHVZy52trg8tVw&_nc_ss=7b3a8&oh=00_AQXWImxrqTPEIyc05uc4Oh2yjSPxmJA9GoXmG5jMasVwCQ&oe=6B1CED40",
+        "https://scontent-gru2-2.xx.fbcdn.net/v/t45.5328-4/942233318_2318033048779925_739023222045767240_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeGyTMjV70DLAuYG0A-503K57xvojVmJvuTvG-iNWYm-5LmmxhbP03Fy81QUOkBIgSCMJRXDOW1rWiRh9oFC0a4z&_nc_ohc=m42eXEA0iHsQ7kNvwHnGQyO&_nc_oc=Adq4h69D7Jcvw6RMNYtPCegX2FIeQ5pwCpdsGvgickpbnbSj_qw3EUooJtaiVA7LVtJ3G4uYqDYbaToZGtid9Aub&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&_nc_gid=9pSqPhxJSHVZy52trg8tVw&_nc_ss=7b3a8&oh=00_AQWZeiijXmvnCRIRid8aw6jX4ULISxz25p8vEYSO3A8msw&oe=6B1D008C",
+        "https://scontent-gru2-1.xx.fbcdn.net/v/t45.5328-4/941813889_2082283492467513_471867966032027728_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeH65GyaFFwiWSdixKZs0BJJZWodoLDKq5Flah2gsMqrkROjDyz4XTSIeke-ZjKJdc-4_G3fV2vXGL3Zk9NUQkhe&_nc_ohc=JVo28PKd1tQQ7kNvwEUCLwz&_nc_oc=AdpH5ZiQ0VSg6eF2V0pBILoZBJ0ZF45G-IJmTZwUyBx1_Ew97x1VOqxeQhCYBhojt7WmtpuBjhTV6rCzQa-ljwYO&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=9pSqPhxJSHVZy52trg8tVw&_nc_ss=7b3a8&oh=00_AQVY23Y5-bl-Socjw3Z4ctrlMbtrdFDpDmPuir15FvrNZQ&oe=6B1CF7FC",
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/941693201_3640543576093012_215646118894526269_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeHR6Ofi0VfcC06yxXlzuHcA2Rba30s72XHZFtrfSzvZcfzJy6ul8DqiRwkTQY9GVZPCnXCjtL1Ga8dWab4irTCW&_nc_ohc=0cqlB2vWdfYQ7kNvwGOnXSC&_nc_oc=AdpRrYhjqK6T_gBuJKOssQ-js9i-1CKvOprNMEfphDgVYMRjm-h3WyCbRPT8g7E0fFWZuZ5kQcNTw1YzmLOtB6Fk&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=0irNapIkhed9I9Nj7IoHxw&_nc_ss=7b3a8&oh=00_AQU0wajvJCp48UBRz9MR13rn3vxu2w0Zyjn5qL3aQgV0VA&oe=6B1D11C2"
+      ],
+      "link": "https://www.facebook.com/marketplace/item/1635773341568903/",
+      "portal": "Facebook Marketplace",
+      "encontrado_em": "2026-12-07",
+      "lat": -23.4047852,
+      "lng": -51.8899738,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 3190
+        }
+      ]
+    },
+    {
       "id": "sub100-2020007718",
       "titulo": "Casa na Rua Pioneiro José de Paula, 638 — Jardim Novo Alvorada",
       "finalidade": "aluguel",
@@ -5181,12 +5225,12 @@
         "Móveis planejados"
       ],
       "fotos": [
-        "https://scontent-gru2-1.xx.fbcdn.net/v/t39.84726-6/859306073_1663076215410831_4468249603916449658_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_eui2=AeHBryzlSR7EXeO3mAU6mYQbi6qM3Wv3OpSLqozda_c6lIqlHamOHPCNr6u7Vymd0mAZn6sDKRnmNqgoNC410aYe&_nc_ohc=XMuJ3S2Nys8Q7kNvwHRn_FG&_nc_oc=AdpxCeWBG0CgFDuGpAAiUDtM1fVokcZ3mbM4tFcsPZHyQua-RdZ-0eW0p6iQRGkKYdcbhPGsJkb2GOfRH3QVMZZH&_nc_zt=14&_nc_ht=scontent-gru2-1.xx&_nc_gid=DKPxGwipb1i7ey2hBGjrPA&_nc_ss=7b3a8&oh=00_AQWfouORqbWmltPTbuFtbn6vfKEp1ESD5xi7VCBekKHkYA&oe=6B1C9B67",
-        "https://scontent-gru2-1.xx.fbcdn.net/v/t45.5328-4/864759268_1678969080500328_1476172259554247110_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFIFyAb3t_H5JXTfe4ZQ8hAu3zSDJUoBpO7fNIMlSgGky6XPJTMchvIqNrgDTVCwEPUax1BBX7-rIcIkFdLLrG_&_nc_ohc=Kl6gSO1-LpoQ7kNvwHkaXzt&_nc_oc=AdrUQT2EnXzZzOI1t05DFvKuxQKPSh566xiq8ffI1ChH1eXIgyNqYaIu3SIbBaxNB2s5nqkCddIkEYNtWRrQPUZT&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=DKPxGwipb1i7ey2hBGjrPA&_nc_ss=7b3a8&oh=00_AQUw60jZKC-w4pFb2yPVs9jQCSlz3_ujV3FtwwiN4obp0A&oe=6B1CCC72",
-        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/863197464_1410170151095913_32603441365130660_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeGVjdT-p2l5t4d85m5W7SGxEtXD2VR6ITAS1cPZVHohMD7TBtRBMd57lvRchCl08rAaQ8Wxnk-cJWMZGtZ8Fm_m&_nc_ohc=PJTrrnEwbQwQ7kNvwEIF09P&_nc_oc=Adpkd0ss5ILqucxnkKlo9_aBdm40L2XVCewDDKvvINoxku7nbvO3lSduqA_GJlPg8vSknYTH00jINPj7E0XDyI9c&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=DKPxGwipb1i7ey2hBGjrPA&_nc_ss=7b3a8&oh=00_AQXi8XBhCYsbtkDwfzWW7i60AWLCv_jblJ5yMs5YL4R0PA&oe=6B1CC6E2",
-        "https://scontent-gru2-2.xx.fbcdn.net/v/t45.5328-4/858093765_3446701715537989_2933533327249022497_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeHJ-83q3Vhn0IPCj35_faTyiRDidtBfC16JEOJ20F8LXkzb9xTWwml8F5XF8NlkuovPFIa3rM_VC98lJXqLw2Lt&_nc_ohc=wONikaj0YlAQ7kNvwEOgedE&_nc_oc=Adrvg_iT2wvw5BAlcLaZCsIJB1KNCrmewsHfmIkmjq_t1SBzBK0B04DUEl5Ulx89EARSWUOBrjBcKB1YPTmuvbs4&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&_nc_gid=DKPxGwipb1i7ey2hBGjrPA&_nc_ss=7b3a8&oh=00_AQVQCA1cCfdnknuk-TRHDqZd3TQkSfO3YtHwQNVYoW12mg&oe=6B1C9DCE",
-        "https://scontent-gru1-1.xx.fbcdn.net/v/t45.5328-4/861906825_1417514573747754_5847832944164134375_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFlFHAn9ypST1hFkvp0lK7MHEqIaEWBZ4QcSohoRYFnhA7VyLGaB_VofRIFQFkIxnzua9gpEFajUCDpSCsF_FC0&_nc_ohc=2tWvjA54uDEQ7kNvwFXAvm5&_nc_oc=AdqM5Z41s-CGcCH1d72aDduC8pjj2zKFkJiH6rKbK5dnRgp04u__JU8_JwR8gNYtcm18lJUh3kQfuBby7yJDL9TZ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&_nc_gid=DKPxGwipb1i7ey2hBGjrPA&_nc_ss=7b3a8&oh=00_AQWwAQGh5xntT4zBA5IoE6SB41A5X7tLSpvwXnr18gApCg&oe=6B1C96B6",
-        "https://scontent-gru3-1.xx.fbcdn.net/v/t45.5328-4/857158586_2256353804908741_4428990750453299894_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeH5mzLRErYgKI-yI4DStpT8vjgUTYGZxEO-OBRNgZnEQ8asKXZJJzPWTZ7cLGNyEeTyASR4e7mr_0PpYW3HNNmw&_nc_ohc=P8U-jpmxFKkQ7kNvwGZw3DA&_nc_oc=AdokhTUvnofsv--VgJTvTfbKtQStksVMhqCg_YKSq76Ig9vdnO0GYv4BCmRi_syVN--nnd4DNqEoXrbs2PDE1O1n&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&_nc_gid=DKPxGwipb1i7ey2hBGjrPA&_nc_ss=7b3a8&oh=00_AQWcsOBNx5Iie9OF1Vl0pkH-fiDcJpj5NZzOQ4kHdIhDaw&oe=6B1C9D44"
+        "https://scontent-gru2-1.xx.fbcdn.net/v/t39.84726-6/859306073_1663076215410831_4468249603916449658_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_eui2=AeHBryzlSR7EXeO3mAU6mYQbi6qM3Wv3OpSLqozda_c6lIqlHamOHPCNr6u7Vymd0mAZn6sDKRnmNqgoNC410aYe&_nc_ohc=XMuJ3S2Nys8Q7kNvwEjINko&_nc_oc=AdrT459jkLJBiJp-h8zVtpCEoMuacWH8Xq5p8-_wJuDohrrkHV1qzDOz5lE5tLkpm7uK68xeBPF1qKXJsNLLqwDx&_nc_zt=14&_nc_ht=scontent-gru2-1.xx&_nc_gid=2HvhxW_0Wtblg5RhMVXzWg&_nc_ss=7b3a8&oh=00_AQUyCP317iU_JM3mkn8YpnTo40OilcstjHuQVbveqVJfaQ&oe=6B1D0BE7",
+        "https://scontent-gru2-1.xx.fbcdn.net/v/t45.5328-4/864759268_1678969080500328_1476172259554247110_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFIFyAb3t_H5JXTfe4ZQ8hAu3zSDJUoBpO7fNIMlSgGky6XPJTMchvIqNrgDTVCwEPUax1BBX7-rIcIkFdLLrG_&_nc_ohc=Kl6gSO1-LpoQ7kNvwHBRlw6&_nc_oc=AdrwTyvbMtFhj4tKZEc3uFcdtHOYq03xXxvhzfmGX2S484cvzPbnL16ovYp2O4OoEfABQxARyI9kwxqRCZqJlGL2&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=Tu9XrrPQdp81rG9d5NDYwg&_nc_ss=7b3a8&oh=00_AQUxEL3b8btvxc_f1U1Wp8_bYb9PKGEBdGkIDn4cjpUKfQ&oe=6B1D04B2",
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/863197464_1410170151095913_32603441365130660_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeGVjdT-p2l5t4d85m5W7SGxEtXD2VR6ITAS1cPZVHohMD7TBtRBMd57lvRchCl08rAaQ8Wxnk-cJWMZGtZ8Fm_m&_nc_ohc=PJTrrnEwbQwQ7kNvwH7VP06&_nc_oc=AdoLIUAHWDqRakHne67C-fzMw4tqU8D-wJVL_6yIHN25kcG0yrzQRKkuBJj6RY1viPV58P8dCfG68OAXMvH8tpEf&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=Tu9XrrPQdp81rG9d5NDYwg&_nc_ss=7b3a8&oh=00_AQUWDgWBd9MCopK1dROWaL1niUbt0CaG7YYgvwf6thiTWg&oe=6B1CFF22",
+        "https://scontent-gru2-2.xx.fbcdn.net/v/t45.5328-4/858093765_3446701715537989_2933533327249022497_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeHJ-83q3Vhn0IPCj35_faTyiRDidtBfC16JEOJ20F8LXkzb9xTWwml8F5XF8NlkuovPFIa3rM_VC98lJXqLw2Lt&_nc_ohc=wONikaj0YlAQ7kNvwH9TGYZ&_nc_oc=AdqXGZvsv0_8gufnr9tqiprehfvAqInJ92yZezPfRQxWlN0pZrgQg6eygI090qbOWlK7H2EOWPOeucvufT6ZjFAV&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&_nc_gid=Tu9XrrPQdp81rG9d5NDYwg&_nc_ss=7b3a8&oh=00_AQUHrZ3fFjA4iKhiOvUNlq0BJ0ib1uC7VcOdiu_klivoYA&oe=6B1D0E4E",
+        "https://scontent-gru1-1.xx.fbcdn.net/v/t45.5328-4/861906825_1417514573747754_5847832944164134375_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFlFHAn9ypST1hFkvp0lK7MHEqIaEWBZ4QcSohoRYFnhA7VyLGaB_VofRIFQFkIxnzua9gpEFajUCDpSCsF_FC0&_nc_ohc=2tWvjA54uDEQ7kNvwGrNbz_&_nc_oc=Adq9_ozvaLGA56sP1BnCH6oD5UJfTEBg5ecr98_0wxRzxzef3NFOsmRSj5o1WzJgZmraAZVVjynG_I6MsIQ59Gef&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&_nc_gid=Tu9XrrPQdp81rG9d5NDYwg&_nc_ss=7b3a8&oh=00_AQUvil7dolKXslPP76iofVqYz59xmh-NFd6pDtvO_bWdaw&oe=6B1D0736",
+        "https://scontent-gru3-1.xx.fbcdn.net/v/t45.5328-4/857158586_2256353804908741_4428990750453299894_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeH5mzLRErYgKI-yI4DStpT8vjgUTYGZxEO-OBRNgZnEQ8asKXZJJzPWTZ7cLGNyEeTyASR4e7mr_0PpYW3HNNmw&_nc_ohc=P8U-jpmxFKkQ7kNvwFPGqEr&_nc_oc=Adrvpmb3_LbkjA9pi1PiiO1JIxqjpDOUrJDOIwlXE1xOHHX01QpAFaWZ6rYqvxyY-cxJvkVBFF6YO9K18Adb-Rzj&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&_nc_gid=Tu9XrrPQdp81rG9d5NDYwg&_nc_ss=7b3a8&oh=00_AQUna1TycYNYL_0vzcfpJT1AnflOa-GHCn3iuGGma1b-Cg&oe=6B1D0DC4"
       ],
       "link": "https://www.facebook.com/marketplace/item/29322923610638797/",
       "portal": "Facebook Marketplace (Juliana Veiga – Bella Ingá Imóveis)",
@@ -5201,77 +5245,6 @@
           "distancia_m": 7040
         }
       ]
-    },
-    {
-      "id": "cnm-48951899",
-      "titulo": "Casa na Vila Esperança",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 2000,
-      "condominio": null,
-      "iptu": null,
-      "bairro": "Vila Esperança",
-      "quartos": 3,
-      "suites": 0,
-      "banheiros": 2,
-      "vagas": 1,
-      "area_m2": 137,
-      "nova": false,
-      "destaque": false,
-      "descricao": "137 m². 137 m². IPTU não informado. O anúncio não diz se a casa é térrea.",
-      "nota_grokbot": "Imobiliária: Locar Fácil - Maringá. Elevador não informado. Total aluguel + condomínio: R$ 2.000. Tem armários ou móveis planejados (conta como com móveis). Armário no banheiro social. A confirmar: IPTU.",
-      "tags": [
-        "Móveis planejados"
-      ],
-      "fotos": [
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/48951899/pr-maringa-vila-esperanca-casa-sobrado-para-alugar-3-quartos-6afc332d-1.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/48951899/pr-maringa-vila-esperanca-casa-sobrado-para-alugar-3-quartos-6afc332d-2.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/48951899/pr-maringa-vila-esperanca-casa-sobrado-para-alugar-3-quartos-6afc332d-3.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/48951899/pr-maringa-vila-esperanca-casa-sobrado-para-alugar-3-quartos-6afc332d-4.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/48951899/pr-maringa-vila-esperanca-casa-sobrado-para-alugar-3-quartos-6afc332d-5.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/48951899/pr-maringa-vila-esperanca-casa-sobrado-para-alugar-3-quartos-6afc332d-6.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/48951899/pr-maringa-vila-esperanca-casa-sobrado-para-alugar-3-quartos-6afc332d-7.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/48951899/pr-maringa-vila-esperanca-casa-sobrado-para-alugar-3-quartos-6afc332d-8.jpg"
-      ],
-      "link": "https://www.chavesnamao.com.br/imovel/casa-para-alugar-3-quartos-com-garagem-pr-maringa-vila-esperanca-137m2-RS2000/id-48951899/",
-      "portal": "Chaves na Mão (LOCAR FÁCIL - MARINGÁ)",
-      "encontrado_em": "2026-11-22",
-      "moveis": true
-    },
-    {
-      "id": "cnm-43415969",
-      "titulo": "Casa no Jardim Novo Oásis",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 2200,
-      "condominio": null,
-      "iptu": null,
-      "bairro": "Jardim Novo Oásis",
-      "quartos": 3,
-      "suites": 0,
-      "banheiros": 2,
-      "vagas": 2,
-      "area_m2": 120,
-      "nova": false,
-      "destaque": false,
-      "descricao": "120 m². 120 m². IPTU não informado. O anúncio não diz se a casa é térrea.",
-      "nota_grokbot": "Imobiliária: Locar Fácil - Maringá. Elevador não informado. Total aluguel + condomínio: R$ 2.200. A confirmar: IPTU.",
-      "tags": [],
-      "fotos": [
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/43415969/pr-maringa-jardim-novo-oasis-casa-sobrado-para-alugar-3-quartos-6af381b0-1.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/43415969/pr-maringa-jardim-novo-oasis-casa-sobrado-para-alugar-3-quartos-6af381b0-2.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/43415969/pr-maringa-jardim-novo-oasis-casa-sobrado-para-alugar-3-quartos-6af381b0-3.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/43415969/pr-maringa-jardim-novo-oasis-casa-sobrado-para-alugar-3-quartos-6af381b0-4.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/43415969/pr-maringa-jardim-novo-oasis-casa-sobrado-para-alugar-3-quartos-6af381b0-5.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/43415969/pr-maringa-jardim-novo-oasis-casa-sobrado-para-alugar-3-quartos-6af381b0-6.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/43415969/pr-maringa-jardim-novo-oasis-casa-sobrado-para-alugar-3-quartos-6af381b0-7.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/347727/43415969/pr-maringa-jardim-novo-oasis-casa-sobrado-para-alugar-3-quartos-6af381b0-8.jpg"
-      ],
-      "link": "https://www.chavesnamao.com.br/imovel/casa-para-alugar-3-quartos-com-garagem-pr-maringa-jardim-novo-oasis-150m2-RS2200/id-43415969/",
-      "portal": "Chaves na Mão (LOCAR FÁCIL - MARINGÁ)",
-      "encontrado_em": "2026-11-22"
     }
   ]
 }
