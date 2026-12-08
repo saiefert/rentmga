@@ -1,62 +1,9 @@
 {
-  "atualizado_em": "2026-12-08T13:36:09-03:00",
+  "atualizado_em": "2026-12-08T19:24:33-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Varredura de toda Maringá-PR, com preferência aos imóveis mais próximos da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01). No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos apenas: Cidade Alta, Conjunto Requião e Jardim Alvorada. A lista do feed coloca os apartamentos primeiro e as casas por último; em cada grupo, vêm antes os imóveis com armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”) e, depois, a distância em linha reta até a ACIM. Imóveis entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
   "casas": [
-    {
-      "id": "olx-1558131507",
-      "titulo": "Apartamento no Maison Sapphire — Avenida Brasil — Zona 01",
-      "finalidade": "aluguel",
-      "tipo": "Apartamento",
-      "casa": false,
-      "preco": 1500,
-      "condominio": 600,
-      "iptu": 150,
-      "bairro": "Zona 01",
-      "endereco": "Avenida Brasil (número não divulgado; entre 2731 e 4569), Zona 01",
-      "quartos": 2,
-      "suites": 0,
-      "banheiros": 2,
-      "vagas": 1,
-      "area_m2": 69,
-      "nova": false,
-      "destaque": true,
-      "descricao": "Avenida Brasil (número não divulgado; entre 2731 e 4569), Zona 01. 69 m². Apartamento de 69 m² no Edifício Maison Sapphire, Av. Brasil (Zona 01), 2 quartos, 2 banheiros, 1 vaga. Locação direto com proprietário, \"mediante análise prévia\". Aluguel R$ 1.500 + condomínio R$ 600 = R$ 2.100; IPTU R$ 150 à parte (fora do total). A ficha da OLX lista: ar-condicionado, área de serviço, armários na cozinha e no quarto, mobiliado, varanda; condomínio com academia, elevador, portaria, salão de festas, segurança 24h, aceita pet. Número do prédio não divulgado: localização aproximada pela Av. Brasil (entre 2731 e 4569); a distância à ACIM e à ciclovia é estimada. Falta confirmar: endereço exato, o que os armários incluem, se a mobília está inclusa no preço.",
-      "nota_grokbot": "Particular: direto com proprietário, OLX. Elevador: sim (OLX lista Elevador nas comodidades do condomínio). Perto da ciclovia da Av. Brasil (~100 m, linha reta). A 700 m da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.100. Tem armários ou móveis planejados (conta como com móveis). armários na cozinha e no quarto; mobiliado; varanda.",
-      "tags": [
-        "Armários na cozinha e quartos",
-        "Particular",
-        "Elevador",
-        "Perto da ACIM",
-        "A 700 m da ACIM",
-        "Perto da ciclovia",
-        "Móveis planejados"
-      ],
-      "fotos": [
-        "https://img.olx.com.br/images/26/269662355079614.jpg",
-        "https://img.olx.com.br/images/27/272688352635508.jpg",
-        "https://img.olx.com.br/images/29/290606238994691.jpg",
-        "https://img.olx.com.br/images/29/295635352935331.jpg",
-        "https://img.olx.com.br/images/30/302645352965489.jpg",
-        "https://img.olx.com.br/images/32/325687476086717.jpg",
-        "https://img.olx.com.br/images/33/331680834792362.jpg",
-        "https://img.olx.com.br/images/34/340659359982520.jpg"
-      ],
-      "link": "https://pr.olx.com.br/regiao-de-maringa/imoveis/locacao-apto-maison-sapphire-1558131507",
-      "portal": "OLX 1558131507 (direto com proprietário)",
-      "encontrado_em": "2026-12-03",
-      "moveis": true,
-      "lat": -23.4208642,
-      "lng": -51.9346604,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 100
-        }
-      ]
-    },
     {
       "id": "amazonas-maua1308",
       "titulo": "Apartamento no Edifício Amazonas — Av. Mauá, 1308 — Zona 03",
@@ -1101,7 +1048,7 @@
       "tipo": "Apartamento",
       "casa": false,
       "preco": 2000,
-      "condominio": 304,
+      "condominio": 308,
       "iptu": null,
       "bairro": "Zona 07",
       "endereco": "Residencial Perseve",
@@ -1112,8 +1059,8 @@
       "area_m2": 59,
       "nova": false,
       "destaque": false,
-      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site).",
-      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.304. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados (não diz quais cômodos).",
+      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site).",
+      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.308. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados (não diz quais cômodos).",
       "tags": [
         "Elevador",
         "A 1,3 km da ACIM",
@@ -1964,6 +1911,51 @@
       ]
     },
     {
+      "id": "olx-1559526382",
+      "titulo": "Apartamento no Edifício Spazio Muscat — Rua Nardina Rodrigues Johansen, 405 Loteamento Malbec",
+      "finalidade": "aluguel",
+      "tipo": "Apartamento",
+      "casa": false,
+      "preco": 1700,
+      "condominio": 400,
+      "iptu": null,
+      "bairro": "Loteamento Malbec",
+      "endereco": "Rua Nardina Rodrigues Johansen, 405, ap 606, Loteamento Malbec (Ed. Spazio Muscat)",
+      "quartos": 2,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 52,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Nardina Rodrigues Johansen, 405, ap 606, Loteamento Malbec (Ed. Spazio Muscat). 52 m², 1 suíte. Apto 606, 6º andar, 52 m² (50 m² privativos): 2 quartos (1 suíte), sala, cozinha, lavanderia, 1 vaga. Condomínio com piscina, playground, área gourmet, salão de festas e elevador. Publicado no OLX em 08/12/2026 às 17h41. O endereço (Rua Nardina Rodrigues Johansen, 405) vem de outros anúncios do Ed. Spazio Muscat no Sub100 (Peron 81720000411, Silvio Iwata 3620008208); outra unidade no térreo (Peron, R$ 1.700 + 380) informa só 1 banheiro, então falta confirmar o 2º banheiro desta unidade. As fotos do OLX não mostram cozinha nem quartos.",
+      "nota_grokbot": "Imobiliária: Khouri Imóveis, cód. AP0765. Com elevador. ~940 m da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 2,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.100.",
+      "tags": [
+        "Elevador",
+        "A 2,6 km da ACIM"
+      ],
+      "fotos": [
+        "https://img.olx.com.br/images/96/964644716238991.jpg",
+        "https://img.olx.com.br/images/96/961618596028913.jpg",
+        "https://img.olx.com.br/images/96/961699711235678.jpg",
+        "https://img.olx.com.br/images/96/960698358865759.jpg",
+        "https://img.olx.com.br/images/96/960662471979270.jpg",
+        "https://img.olx.com.br/images/96/961662599246216.jpg"
+      ],
+      "link": "https://pr.olx.com.br/regiao-de-maringa/imoveis/apartamento-para-alugar-em-maringa-loteamento-malbec-com-2-quartos-com-52-m-1559526382",
+      "portal": "OLX 1559526382 (Khouri Imóveis, cód. AP0765)",
+      "encontrado_em": "2026-12-08",
+      "lat": -23.4399158,
+      "lng": -51.9250374,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Cerro Azul",
+          "categoria": "ciclovia",
+          "distancia_m": 940
+        }
+      ]
+    },
+    {
       "id": "sub100-2820000018",
       "titulo": "Apartamento no Spazio Merlot — Rua Nardina Rodrigues Johansen, 392, 804 — Loteamento Malbec",
       "finalidade": "aluguel",
@@ -2737,7 +2729,7 @@
       "banheiros": 2,
       "vagas": 2,
       "area_m2": 67,
-      "nova": true,
+      "nova": false,
       "destaque": true,
       "descricao": "Rua Francisco Dias de Aro, 1828. 67 m², terreno de 150 m², 1 suíte. Casa de 67 m² construídos em terreno de 150 m², 2 quartos (1 suíte), banheiro social e suíte, sala de TV com rack, cozinha planejada, área de serviço, 2 vagas. O número 1828 vem do Sub100 (mesmo anúncio, mesma ref. do anunciante 00001363, mesma descrição/fotos); o OLX não informa o número. Perto do Centro Esportivo e da Av. Franklin D. Roosevelt. IPTU R$ 0 no OLX. Anúncio aberto em 08/12/2026 ~13h no OLX (Chrome headless) e no Sub100. Falta confirmar: se é térrea (as fotos da fachada indicam casa térrea).",
       "nota_grokbot": "Imobiliária: Massaru Imóveis, CRECI J03974, ref. 00001363. Sem elevador (não se aplica). ~4,4 km da ciclovia da Av. Brasil (linha reta, aproximado). A 7,2 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.000. Com móveis, segundo o anúncio. armários nos 2 quartos e cozinha planejada (texto do anúncio e fotos).",
@@ -4139,7 +4131,7 @@
       "banheiros": 2,
       "vagas": 2,
       "area_m2": 88,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Rio Barreiro, 1958. 88 m², terreno de 150 m², 1 suíte. Casa nova de 88 m² em terreno de 150 m², 3 quartos (1 suíte), sala de 2 ambientes, cozinha planejada, 2 vagas paralelas. A ficha do Sub100 informa 2 banheiros; a descrição não cita banheiros e as fotos mostram um banheiro. Entre R$ 2.200 e R$ 2.350: só no site. Anúncio aberto em 08/12/2026. Falta confirmar: 2º banheiro; se é térrea.",
       "nota_grokbot": "Imobiliária: Z3, CRECI J07269, ref. 00000574. Sem elevador (não se aplica). ~3,4 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,9 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Com móveis, segundo o anúncio. cozinha planejada (texto); fotos não mostram armários nos quartos.",
