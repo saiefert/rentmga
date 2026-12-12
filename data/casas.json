@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12T13:35:53-03:00",
+  "atualizado_em": "2026-12-12T19:17:09-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Varredura de toda Maringá-PR, com preferência aos imóveis mais próximos da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01). No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos apenas: Cidade Alta, Conjunto Requião e Jardim Alvorada. A lista do feed coloca os apartamentos primeiro e as casas por último; em cada grupo, vêm antes os imóveis com armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”) e, depois, a distância em linha reta até a ACIM. Imóveis entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -419,7 +419,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 52,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Nardina Rodrigues Johansen, 392, ap 505 (Spazio Merlot). 52 m², 1 suíte. 52 m², 5º andar, sacada com churrasqueira, piso vinílico, rede de proteção; condomínio com piscina, academia e salão. Total R$ 2.330 (acima do teto de e-mail de R$ 2.200; entra só no site). O Sub100 lista o bairro como Vila Bosque, mas o endereço é o do Spazio Merlot (Loteamento Malbec). Anúncio atualizado em 12/12/2026. Também anunciado na OLX (olx-1560412378, publicado 12/12), duplicata unificada: condomínio R$ 383 na OLX (total R$ 2.333), R$ 380 no Sub100.",
       "nota_grokbot": "Imobiliária: Toro Imóveis. Elevador: sim (torres de 11 andares do Spazio Merlot; também indicado na varredura do navegador). ~1,1 km da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 2,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.330. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). cozinha com móveis planejados; banheiros com armários; guarda-roupa com espelho.",
