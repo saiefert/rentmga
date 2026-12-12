@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T19:24:33-03:00",
+  "atualizado_em": "2026-12-12T13:33:35-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Varredura de toda Maringá-PR, com preferência aos imóveis mais próximos da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01). No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos apenas: Cidade Alta, Conjunto Requião e Jardim Alvorada. A lista do feed coloca os apartamentos primeiro e as casas por último; em cada grupo, vêm antes os imóveis com armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”) e, depois, a distância em linha reta até a ACIM. Imóveis entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -154,56 +154,6 @@
       ]
     },
     {
-      "id": "sub100-2820003053",
-      "titulo": "Apartamento na Avenida Humaitá, 760 — Zona 04",
-      "finalidade": "aluguel",
-      "tipo": "Apartamento",
-      "casa": false,
-      "preco": 1800,
-      "condominio": 500,
-      "iptu": null,
-      "bairro": "Zona 04",
-      "endereco": "Avenida Humaitá, 760, ap 44, Zona 04",
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 2,
-      "vagas": 1,
-      "area_m2": 156,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Avenida Humaitá, 760, ap 44, Zona 04. 156 m², 1 suíte. Apartamento de 156 m² perto do Maringá Country Club e do Bosque 2: sala 2 ambientes, cozinha planejada, 3 quartos (1 suíte com guarda-roupa embutido e sacada), banheiros com box e armário, área de serviço, 1 vaga. Total R$ 2.290: só no site (acima de R$ 2.200). Falta confirmar elevador. Em 07/12/2026 ~19h o condomínio no Sub100 passou de R$ 490 para R$ 500 (total R$ 2.290 → R$ 2.300); continua só no site.",
-      "nota_grokbot": "Imobiliária: Pedro Granado Imóveis. Elevador não informado. ~1,1 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,4 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). cozinha planejada com depurador; guarda-roupa embutido na suíte; armário nos banheiros. A confirmar: elevador.",
-      "tags": [
-        "Armários na cozinha e quartos",
-        "A 1,4 km da ACIM",
-        "Acima de R$ 2.200",
-        "Móveis planejados"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820003053/2820003053h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/2820003053/locacao/apartamento-em-maringa-pr/zona-04",
-      "portal": "Sub100 (Pedro Granado Imóveis, ref. 1235)",
-      "encontrado_em": "2026-12-02",
-      "moveis": true,
-      "lat": -23.4316639,
-      "lng": -51.9503244,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 1050
-        }
-      ]
-    },
-    {
       "id": "sub100-70420000066",
       "titulo": "Apartamento na Rua Mandaguari, 354 — Zona 07",
       "finalidade": "aluguel",
@@ -244,55 +194,6 @@
       "moveis": true,
       "lat": -23.4095145,
       "lng": -51.9463481,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 1250
-        }
-      ]
-    },
-    {
-      "id": "sub100-1420001338",
-      "titulo": "Apartamento no Residencial University — Rua Mandaguari, 122 — Zona 07",
-      "finalidade": "aluguel",
-      "tipo": "Apartamento",
-      "casa": false,
-      "preco": 1800,
-      "condominio": 450,
-      "iptu": 181,
-      "bairro": "Zona 07",
-      "endereco": "Rua Mandaguari, 122",
-      "quartos": 2,
-      "suites": 1,
-      "banheiros": 2,
-      "area_m2": 73,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Mandaguari, 122. 73 m², 1 suíte. 73,00 m² de área privativa. falta confirmar elevador. Anúncio aberto em 23/11/2026 (Sub100), sem aviso de indisponível.",
-      "nota_grokbot": "Imobiliária: Cidade Verde. Elevador não informado. ~1,2 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.250. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). Armários/planejados: cozinha, banheiro, suíte, sala. A confirmar: elevador.",
-      "tags": [
-        "Armários na cozinha e quartos",
-        "A 1,5 km da ACIM",
-        "Acima de R$ 2.200",
-        "Móveis planejados"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/14/1420001338/1420001338a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/14/1420001338/1420001338b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/14/1420001338/1420001338c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/14/1420001338/1420001338d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/14/1420001338/1420001338e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/14/1420001338/1420001338f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/14/1420001338/1420001338g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/14/1420001338/1420001338h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/1420001338/locacao/apartamento-em-maringa-pr/zona-07",
-      "portal": "Sub100 (Imobiliária Cidade Verde)",
-      "encontrado_em": "2026-11-23",
-      "moveis": true,
-      "lat": -23.409515,
-      "lng": -51.946348,
       "proximidades": [
         {
           "nome": "Ciclovia da Av. Brasil",
@@ -494,6 +395,57 @@
       "moveis": true,
       "lat": -23.438439,
       "lng": -51.922834,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Cerro Azul",
+          "categoria": "ciclovia",
+          "distancia_m": 1110
+        }
+      ]
+    },
+    {
+      "id": "sub100-80120001311",
+      "titulo": "Apartamento no Edifício Spazio Merlot — Rua Nardina Rodrigues Johansen, 392 — Loteamento Malbec",
+      "finalidade": "aluguel",
+      "tipo": "Apartamento",
+      "casa": false,
+      "preco": 1950,
+      "condominio": 380,
+      "iptu": null,
+      "bairro": "Loteamento Malbec",
+      "endereco": "Rua Nardina Rodrigues Johansen, 392, ap 505 (Spazio Merlot)",
+      "quartos": 2,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 52,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Nardina Rodrigues Johansen, 392, ap 505 (Spazio Merlot). 52 m², 1 suíte. 52 m², 5º andar, sacada com churrasqueira, piso vinílico, rede de proteção; condomínio com piscina, academia e salão. Total R$ 2.330 (acima do teto de e-mail de R$ 2.200; entra só no site). O Sub100 lista o bairro como Vila Bosque, mas o endereço é o do Spazio Merlot (Loteamento Malbec). Anúncio atualizado em 12/12/2026.",
+      "nota_grokbot": "Imobiliária: Toro Imóveis. Elevador: sim (torres de 11 andares do Spazio Merlot; também indicado na varredura do navegador). ~1,1 km da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 2,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.330. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). cozinha com móveis planejados; banheiros com armários; guarda-roupa com espelho.",
+      "tags": [
+        "Armários na cozinha e quartos",
+        "Elevador",
+        "A 2,6 km da ACIM",
+        "Acima de R$ 2.200",
+        "Móveis planejados"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001311/80120001311a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001311/80120001311b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001311/80120001311c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001311/80120001311d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001311/80120001311e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001311/80120001311f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001311/80120001311g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001311/80120001311h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/80120001311/locacao/apartamento-em-maringa-pr/vila-bosque",
+      "portal": "Sub100 80120001311 (Toro Imóveis)",
+      "encontrado_em": "2026-12-12",
+      "moveis": true,
+      "lat": -23.43865,
+      "lng": -51.92305,
       "proximidades": [
         {
           "nome": "Ciclovia da Av. Cerro Azul",
@@ -1235,7 +1187,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 66,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Mandaguari, 668, ap 604. 66 m², 1 suíte. 66 m² úteis, 6º andar, 1 suíte + 1 quarto, cozinha com armários, área de serviço, 1 vaga coberta, piso cerâmico; condomínio com elevador, interfone e portão eletrônico. Condomínio R$ 516 (Sub100/CNM; OLX R$ 517) → total R$ 2.216-2.217: entre R$ 2.200 e R$ 2.350, só no site. Anúncio aberto em 11/12/2026 (Sub100, OLX, CNM; atualizado 10/12).",
       "nota_grokbot": "Imobiliária: Opção Imóveis, CRECI J3273. Com elevador. ~1,2 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.216. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Com móveis, segundo o anúncio. cozinha com armários (texto); quartos não informados.",
@@ -1797,7 +1749,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 125,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Distrito Federal, 273. 125 m². Apartamento de 125 m² no Edifício Costa do Sol, 3 quartos, sala ampla, cozinha com armários, área de serviço, 2 banheiros, 1 vaga coberta. Aluguel de R$ 1.650 em promoção (\"de R$ 1.750 por R$ 1.650\"); condomínio R$ 500 é previsão (confirmar com a administradora). Fiança: Loft, seguro-fiança ou fiador com 2 imóveis quitados. Anúncio aberto em 11/12/2026 (Sub100 atualizado hoje; CNM atualizado 10/12). Falta confirmar: elevador, suíte, condomínio real, até quando vale o preço promocional.",
       "nota_grokbot": "Imobiliária: Ingamax Imóveis, CRECI J10841. Elevador não informado. ~650 m da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 2,4 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.150. Com móveis, segundo o anúncio. cozinha com armários (texto); quartos não informados. A confirmar: elevador.",
@@ -1881,7 +1833,7 @@
       "tipo": "Apartamento",
       "casa": false,
       "preco": 1700,
-      "condominio": 409,
+      "condominio": 406,
       "iptu": null,
       "bairro": "Loteamento Malbec",
       "endereco": "Rua Nardina Rodrigues Johansen, 405, ap 606, Loteamento Malbec (Ed. Spazio Muscat)",
@@ -1892,8 +1844,8 @@
       "area_m2": 52,
       "nova": false,
       "destaque": false,
-      "descricao": "Rua Nardina Rodrigues Johansen, 405, ap 606, Loteamento Malbec (Ed. Spazio Muscat). 52 m², 1 suíte. Apto 606, 6º andar, 52 m² (50 m² privativos): 2 quartos (1 suíte), sala, cozinha, lavanderia, 1 vaga. Condomínio com piscina, playground, área gourmet, salão de festas e elevador. Publicado no OLX em 08/12/2026 às 17h41. O endereço (Rua Nardina Rodrigues Johansen, 405) vem de outros anúncios do Ed. Spazio Muscat no Sub100 (Peron 81720000411, Silvio Iwata 3620008208); outra unidade no térreo (Peron, R$ 1.700 + 380) informa só 1 banheiro, então falta confirmar o 2º banheiro desta unidade. As fotos do OLX não mostram cozinha nem quartos. Condomínio atualizado de R$ 400 para R$ 409 (OLX/Viva Real, 11/12/2026).",
-      "nota_grokbot": "Imobiliária: Khouri Imóveis, cód. AP0765. Com elevador. ~940 m da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 2,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.109.",
+      "descricao": "Rua Nardina Rodrigues Johansen, 405, ap 606, Loteamento Malbec (Ed. Spazio Muscat). 52 m², 1 suíte. Apto 606, 6º andar, 52 m² (50 m² privativos): 2 quartos (1 suíte), sala, cozinha, lavanderia, 1 vaga. Condomínio com piscina, playground, área gourmet, salão de festas e elevador. Publicado no OLX em 08/12/2026 às 17h41. O endereço (Rua Nardina Rodrigues Johansen, 405) vem de outros anúncios do Ed. Spazio Muscat no Sub100 (Peron 81720000411, Silvio Iwata 3620008208); outra unidade no térreo (Peron, R$ 1.700 + 380) informa só 1 banheiro, então falta confirmar o 2º banheiro desta unidade. As fotos do OLX não mostram cozinha nem quartos. Condomínio atualizado de R$ 400 para R$ 409 (OLX/Viva Real, 11/12/2026). Condomínio atualizado de R$ 409 para R$ 406 (OLX, 12/12/2026).",
+      "nota_grokbot": "Imobiliária: Khouri Imóveis, cód. AP0765. Com elevador. ~940 m da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 2,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.106.",
       "tags": [
         "Elevador",
         "A 2,6 km da ACIM"
@@ -1916,52 +1868,6 @@
           "nome": "Ciclovia da Av. Cerro Azul",
           "categoria": "ciclovia",
           "distancia_m": 940
-        }
-      ]
-    },
-    {
-      "id": "sub100-2820000018",
-      "titulo": "Apartamento no Spazio Merlot — Rua Nardina Rodrigues Johansen, 392, 804 — Loteamento Malbec",
-      "finalidade": "aluguel",
-      "tipo": "Apartamento",
-      "casa": false,
-      "preco": 1900,
-      "condominio": 340,
-      "iptu": null,
-      "bairro": "Loteamento Malbec",
-      "endereco": "Rua Nardina Rodrigues Johansen, 392, 804",
-      "quartos": 2,
-      "suites": 1,
-      "banheiros": 2,
-      "area_m2": 50,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Nardina Rodrigues Johansen, 392, 804. 50 m², 1 suíte. 50,00 m² de área privativa. falta confirmar elevador. Anúncio aberto em 23/11/2026 (Sub100), sem aviso de indisponível.",
-      "nota_grokbot": "Imobiliária: Pedro Granado Imóveis. Elevador não informado. ~1,1 km da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 2,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.240. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. A confirmar: elevador.",
-      "tags": [
-        "A 2,6 km da ACIM",
-        "Acima de R$ 2.200"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820000018/2820000018a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820000018/2820000018b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820000018/2820000018c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820000018/2820000018d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820000018/2820000018e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820000018/2820000018f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820000018/2820000018g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/28/2820000018/2820000018h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/2820000018/locacao/apartamento-em-maringa-pr/loteamento-malbec",
-      "portal": "Sub100 (Pedro Granado Imóveis)",
-      "encontrado_em": "2026-11-23",
-      "lat": -23.438439,
-      "lng": -51.922834,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Cerro Azul",
-          "categoria": "ciclovia",
-          "distancia_m": 1110
         }
       ]
     },
@@ -2647,7 +2553,7 @@
       "banheiros": 2,
       "vagas": 3,
       "area_m2": 150,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Campos Sales (número não divulgado; endereço do Viva Real/ZAP). 150 m², 1 suíte. Térrea de 150 m² construídos, 2 quartos (1 suíte), 2 banheiros, 3 vagas, aceita pet; condomínio R$ 0 e IPTU R$ 0 (OLX). Anúncio de 10/12 às 10h54, aberto em 11/12/2026 ~19h (OLX via WebFetch). Só 5 fotos obtidas (galeria do OLX bloqueada por Cloudflare no box). Falta confirmar: número da casa, armários, anunciante.",
       "nota_grokbot": "Imobiliária: /corretora (Adriana Uliana, segundo Viva Real/ZAP). Sem elevador (não se aplica). ~760 m da ciclovia da Av. Brasil (linha reta, aproximado). A 910 m da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.000. O anúncio diz que o imóvel não tem móveis nem armários. armários não informados.",
@@ -3169,54 +3075,6 @@
       ]
     },
     {
-      "id": "marilene-352766",
-      "titulo": "Casa na Rua Francisca Dina de Andrade, 879 — Jardim São Miguel",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 1800,
-      "condominio": 0,
-      "iptu": null,
-      "bairro": "Jardim São Miguel",
-      "endereco": "Rua Francisca Dina de Andrade, 879, Jardim São Miguel",
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 2,
-      "vagas": 2,
-      "area_m2": 100,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Francisca Dina de Andrade, 879, Jardim São Miguel. 100 m², 1 suíte. Casa térrea (foto da fachada) 100 m²: sala de estar/jantar conjugadas, 3 quartos (1 suíte), banheiro social, cozinha planejada, jardim de inverno, área gourmet com churrasqueira, área de serviço, 2 vagas cobertas, cerca elétrica e portão eletrônico. Sem condomínio (casa de rua). IPTU não informado. Perto do Shopping Catuaí (texto do anúncio).",
-      "nota_grokbot": "Imobiliária: Marilene Insaurralde Imóveis, CRECI F-11007. Sem elevador (não se aplica). ~2,1 km da ciclovia da Av. Brasil (linha reta, aproximado). A 3,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.800. Com móveis, segundo o anúncio. Armários/planejados: cozinha planejada, item \"Cozinha Planejada\" no site e armários visíveis na foto da cozinha. A confirmar: IPTU.",
-      "tags": [
-        "A 3,5 km da ACIM",
-        "Móveis planejados"
-      ],
-      "fotos": [
-        "https://cdn.imoblist.com/v2/accounts/228/realestates/352766/0169496001789681907.jpg",
-        "https://cdn.imoblist.com/v2/accounts/228/realestates/352766/0176672001789681908.jpg",
-        "https://cdn.imoblist.com/v2/accounts/228/realestates/352766/0764038001789681908.jpg",
-        "https://cdn.imoblist.com/v2/accounts/228/realestates/352766/0741276001789681909.jpg",
-        "https://cdn.imoblist.com/v2/accounts/228/realestates/352766/0479001001789681910.jpg",
-        "https://cdn.imoblist.com/v2/accounts/228/realestates/352766/0305396001789681911.jpg",
-        "https://cdn.imoblist.com/v2/accounts/228/realestates/352766/0393668001789681912.jpg",
-        "https://cdn.imoblist.com/v2/accounts/228/realestates/352766/0882432001789681912.jpg"
-      ],
-      "link": "https://www.marileneimoveis.com.br/imovel/352766",
-      "portal": "Marilene Insaurralde Imóveis (site oficial, ref. 352766; achado via Imovelweb)",
-      "encontrado_em": "2026-11-24",
-      "moveis": true,
-      "lat": -23.4097998,
-      "lng": -51.973455,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 2070
-        }
-      ]
-    },
-    {
       "id": "sub100-3620008597",
       "titulo": "Casa na Rua Pioneiro Múcio Rodrigues, 379 — Jardim Brasil",
       "finalidade": "aluguel",
@@ -3373,7 +3231,7 @@
       "banheiros": 2,
       "vagas": 2,
       "area_m2": 100,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Ágata, 374, casa A. 100 m², terreno de 150 m², 1 suíte. Casa de 100 m² em terreno de 150 m², suíte + 2 quartos, banheiro social, sala, cozinha, lavanderia e garagem; perto da Av. Mandacaru e da Av. das Palmeiras. ATENÇÃO: R$ 1.900 é o valor \"para pgto em dia\" (valor cheio R$ 2.000, ainda dentro do teto). Anúncio aberto em 11/12/2026 (atualizado hoje). Falta confirmar: se é térrea, armários, condomínio (casa, provavelmente isento).",
       "nota_grokbot": "Imobiliária: Kakogawa Imóveis, CRECI J5282. Sem elevador (não se aplica). ~3,7 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,0 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.900. O anúncio diz que o imóvel não tem móveis nem armários. armários não informados. A confirmar: se a casa é térrea.",
@@ -3540,53 +3398,6 @@
       ]
     },
     {
-      "id": "sub100-3620008587",
-      "titulo": "Casa na Rua Antônio Brambilla, 752, casa A — Jardim Paris",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 2200,
-      "condominio": 0,
-      "iptu": 0,
-      "bairro": "Jardim Paris",
-      "endereco": "Rua Antônio Brambilla, 752, casa A, Jardim Paris",
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 2,
-      "vagas": 1,
-      "area_m2": 100,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Antônio Brambilla, 752, casa A, Jardim Paris. 100 m², terreno de 150 m², 1 suíte. Casa A de 100 m² (terreno 150 m², meio de quadra): sala, banheiro com box e armário, 3 quartos (1 suíte), cozinha, área de serviço com churrasqueira, corredor lateral, garagem coberta, portão eletrônico. Isenta de IPTU. Próxima à Av. Colombo e à Av. Mandacaru. Aluguel R$ 2.200 (no teto do e-mail). Falta confirmar se é térrea e armários.",
-      "nota_grokbot": "Imobiliária: Silvio Iwata. Elevador não informado. ~4,0 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.200. A confirmar: se a casa é térrea.",
-      "tags": [
-        "A 4,3 km da ACIM"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/36/3620008587/3620008587h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/3620008587/locacao/casa-em-maringa-pr/jardim-paris",
-      "portal": "Sub100 (Silvio Iwata)",
-      "encontrado_em": "2026-12-02",
-      "terreno_m2": 150,
-      "lat": -23.3853425,
-      "lng": -51.9525532,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 3990
-        }
-      ]
-    },
-    {
       "id": "sub100-3420002307",
       "titulo": "Casa na Rua Dona Aziza Mariana Jorge, 248 — Parque das Grevíleas",
       "finalidade": "aluguel",
@@ -3736,7 +3547,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 99,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Pioneiro Aníbal Borin, 580. 99 m², terreno de 150 m², 1 suíte. Casa de 99 m² em terreno de 150 m²: sala para 2 ambientes com jardim de inverno, 3 dormitórios (1 suíte), banheiros com bancada de granito e box, cozinha planejada com cooktop, área de serviço, varanda com churrasqueira e edícula, 1 vaga coberta, cerca elétrica e portão eletrônico. Aluguel R$ 2.200 (no limite do teto do e-mail). Anúncio aberto em 11/12/2026 (atualizado 10/12). Falta confirmar: se é térrea, armários nos quartos, condomínio (casa, provavelmente isento).",
       "nota_grokbot": "Imobiliária: Pedro Granado Imóveis, CRECI J03632. Sem elevador (não se aplica). ~4,3 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.200. Com móveis, segundo o anúncio. cozinha planejada (texto); quartos não informados. A confirmar: se a casa é térrea.",
@@ -3876,7 +3687,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 100,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Jardim Monte Rei (rua não informada). 100 m², terreno de 150 m², 1 suíte. Casa de 100 m² em terreno de 150 m²: sala ampla com jardim de inverno, 3 quartos (1 suíte), banheiros social e da suíte com bancada de granito e box temperado, área de serviço, garagem ampla, porcelanato, cerca elétrica; perto da Av. Mandacaru. Aluguel R$ 2.200 (no limite do teto do e-mail). Rua não divulgada: localização aproximada pelo bairro. Anúncio aberto em 11/12/2026 (atualizado hoje). Falta confirmar: rua/número, se é térrea, condomínio (casa, provavelmente isento).",
       "nota_grokbot": "Imobiliária: Casa Nova, CRECI J03685. Sem elevador (não se aplica). ~4,3 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.200. O anúncio diz que o imóvel não tem móveis nem armários. cozinha com pia e gabinete; armários não informados. A confirmar: se a casa é térrea.",
