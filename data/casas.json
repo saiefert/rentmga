@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12T19:17:09-03:00",
+  "atualizado_em": "2026-12-14T13:21:38-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Varredura de toda Maringá-PR, com preferência aos imóveis mais próximos da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01). No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos apenas: Cidade Alta, Conjunto Requião e Jardim Alvorada. A lista do feed coloca os apartamentos primeiro e as casas por último; em cada grupo, vêm antes os imóveis com armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”) e, depois, a distância em linha reta até a ACIM. Imóveis entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -1268,6 +1268,54 @@
       ]
     },
     {
+      "id": "sub100-40720005228",
+      "titulo": "Apartamento no Edifício Wall Street — Rua Professor Oberon Floriano Dittert, 56 — Zona 07",
+      "finalidade": "aluguel",
+      "tipo": "Apartamento",
+      "casa": false,
+      "preco": 1600,
+      "condominio": 450,
+      "iptu": null,
+      "bairro": "Zona 07",
+      "endereco": "Rua Professor Oberon Floriano Dittert, 56, ap 302",
+      "quartos": 2,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 67.88,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Professor Oberon Floriano Dittert, 56, ap 302. 67,88 m², 1 suíte. 67,88 m² privativos, 1 torre, vaga 1; sala, cozinha com armários e granito, área de serviço. Anúncio atualizado em 14/12/2026 (16 fotos; usadas 8). Falta confirmar elevador e o 2º banheiro (a ficha informa 2 banheiros, mas o texto só fala em 1 suíte + 1 quarto).",
+      "nota_grokbot": "Imobiliária: Ideal Maringá Imóveis. Elevador não informado. ~1,5 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,7 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.050. Tem armários ou móveis planejados (conta como com móveis). armários na cozinha (fotos); quartos sem armários nas fotos. A confirmar: elevador.",
+      "tags": [
+        "A 1,7 km da ACIM",
+        "Móveis planejados"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228h.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228i.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228k.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228m.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/40720005228/locacao/apartamento-em-maringa-pr/zona-07",
+      "portal": "Sub100 40720005228 (Ideal Maringá Imóveis, ref. 00001456)",
+      "encontrado_em": "2026-12-14",
+      "moveis": true,
+      "lat": -23.4073951,
+      "lng": -51.9432128,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 1490
+        }
+      ]
+    },
+    {
       "id": "sub100-2020006141",
       "titulo": "Apartamento no Vale do Sol — Rua Quintino Bocaiúva, 935 — Zona 07",
       "finalidade": "aluguel",
@@ -1833,7 +1881,7 @@
       "tipo": "Apartamento",
       "casa": false,
       "preco": 1700,
-      "condominio": 406,
+      "condominio": 402,
       "iptu": null,
       "bairro": "Loteamento Malbec",
       "endereco": "Rua Nardina Rodrigues Johansen, 405, ap 606, Loteamento Malbec (Ed. Spazio Muscat)",
@@ -1844,8 +1892,8 @@
       "area_m2": 52,
       "nova": false,
       "destaque": false,
-      "descricao": "Rua Nardina Rodrigues Johansen, 405, ap 606, Loteamento Malbec (Ed. Spazio Muscat). 52 m², 1 suíte. Apto 606, 6º andar, 52 m² (50 m² privativos): 2 quartos (1 suíte), sala, cozinha, lavanderia, 1 vaga. Condomínio com piscina, playground, área gourmet, salão de festas e elevador. Publicado no OLX em 08/12/2026 às 17h41. O endereço (Rua Nardina Rodrigues Johansen, 405) vem de outros anúncios do Ed. Spazio Muscat no Sub100 (Peron 81720000411, Silvio Iwata 3620008208); outra unidade no térreo (Peron, R$ 1.700 + 380) informa só 1 banheiro, então falta confirmar o 2º banheiro desta unidade. As fotos do OLX não mostram cozinha nem quartos. Condomínio atualizado de R$ 400 para R$ 409 (OLX/Viva Real, 11/12/2026). Condomínio atualizado de R$ 409 para R$ 406 (OLX, 12/12/2026).",
-      "nota_grokbot": "Imobiliária: Khouri Imóveis, cód. AP0765. Com elevador. ~940 m da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 2,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.106.",
+      "descricao": "Rua Nardina Rodrigues Johansen, 405, ap 606, Loteamento Malbec (Ed. Spazio Muscat). 52 m², 1 suíte. Apto 606, 6º andar, 52 m² (50 m² privativos): 2 quartos (1 suíte), sala, cozinha, lavanderia, 1 vaga. Condomínio com piscina, playground, área gourmet, salão de festas e elevador. Publicado no OLX em 08/12/2026 às 17h41. O endereço (Rua Nardina Rodrigues Johansen, 405) vem de outros anúncios do Ed. Spazio Muscat no Sub100 (Peron 81720000411, Silvio Iwata 3620008208); outra unidade no térreo (Peron, R$ 1.700 + 380) informa só 1 banheiro, então falta confirmar o 2º banheiro desta unidade. As fotos do OLX não mostram cozinha nem quartos. Condomínio atualizado de R$ 400 para R$ 409 (OLX/Viva Real, 11/12/2026). Condomínio atualizado de R$ 409 para R$ 406 (OLX, 12/12/2026). Condomínio atualizado de R$ 406 para R$ 402 (OLX, 14/12/2026).",
+      "nota_grokbot": "Imobiliária: Khouri Imóveis, cód. AP0765. Com elevador. ~940 m da ciclovia da Av. Cerro Azul (linha reta, aproximado). A 2,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.102.",
       "tags": [
         "Elevador",
         "A 2,6 km da ACIM"
@@ -2219,13 +2267,13 @@
         "Acima de R$ 2.200"
       ],
       "fotos": [
-        "https://scontent-gru1-2.xx.fbcdn.net/v/t39.84726-6/628814622_1394941945760588_367776891579151201_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_eui2=AeH5qlrmbPeUuV_29hFPl0CiV3otfartXRhXei19qu1dGOgBLptQ4sNb-rzea0O-eQBrpJZROGGx1nwmVF6kzXig&_nc_ohc=gilLA_C9q3QQ7kNvwFrrY1n&_nc_oc=AdoM40pvyNLmu8kzjjZb6IfOuptTgO62TzS5QX1byHfEqNnNOvQgZIEuxusEtQI-PECh5PwaC4g1NZbwPjIdT-Ov&_nc_zt=14&_nc_ht=scontent-gru1-2.xx&_nc_gid=m-y98lr7cAacfyGA2n1NEQ&_nc_ss=7b3a8&oh=00_AQX05aueYUnwdCavq6fHGhZsfmD8Hj2-dXL0XrBunu3adQ&oe=6B23499E",
-        "https://scontent-gru3-1.xx.fbcdn.net/v/t45.5328-4/638511708_2163197111174566_3848601869882025069_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeHa5GhvpN8WM1Ct05g0nl6db4CiK8VdIstvgKIrxV0iy4fUSJhim3nDTjLg0eEX6U3VxilFrJbsZWdkNzBQOsqj&_nc_ohc=nJpDIMHBag8Q7kNvwFa805O&_nc_oc=AdoUf7qlNtbH_1AeSylQSYdN90lfMHiD0xC8j_1WkS5q186PzfCUKopC522n0x9uCX_5O4o7-lBFwVE8guhdFZMt&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&_nc_gid=m-y98lr7cAacfyGA2n1NEQ&_nc_ss=7b3a8&oh=00_AQWFcrXsAlrlGqq3-Dtysy-PKr5YHB5PObMsQsSFNJc4DA&oe=6B233F88",
-        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/638500772_1290756183103920_4561687445040587170_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeH3n_YeM6rUP9S3r8m87LC1519hOZtQvuDnX2E5m1C-4F8hpcjQwWcPGJxci2wMA1mU3dpXo8Jm347kcCm1IdRR&_nc_ohc=sy1WVuP3srQQ7kNvwF-EqCe&_nc_oc=Adq7eXnfPvAL-NNz5okkNf-K0tVJlfzhU_cF82PkUKFw2JN9LuRHkln7w_LJ3ADY1MOzhI3I9bogIe18YvAOHbhr&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=m-y98lr7cAacfyGA2n1NEQ&_nc_ss=7b3a8&oh=00_AQUueT5sO7-HtNkPlKsF32dcBPu-zPkmq1sPeKlK8qsEow&oe=6B234C1F",
-        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/638480755_1553128545803355_4869868113547797628_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFWzruU_4_2prjkk3poGCqQurLEoABD2vO6ssSgAEPa8w5sWXIQ1zwKxwhRAteKon4NmkaQseQ_iARP2ef6Ifu1&_nc_ohc=1hnAPkrdvj0Q7kNvwG5cI0i&_nc_oc=Adqujm3eXXi7jQsI5LkY6ZAZY95kvHABfX1mLehHSl2-b6IieUTZKDUG6WNvimNL4UPSpRCluMhdzmZsg-F_L2g7&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=m-y98lr7cAacfyGA2n1NEQ&_nc_ss=7b3a8&oh=00_AQWITPzHJSdsSQpwmvW9CjvwUpPXCEmGIOuQSwkaNX41RQ&oe=6B235594",
-        "https://scontent-gru2-2.xx.fbcdn.net/v/t45.5328-4/638495200_1556875135421727_3394407711399630354_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeGOq3p9XxYQh44lghA9Yv8yfC__RSVFNR98L_9FJUU1H3EGTZKbEpru6GrOH89-Ys03eleQIP4yvPc4-_wOCUDl&_nc_ohc=EY7uE7n97CcQ7kNvwH2LnZL&_nc_oc=AdrbhIxIMg5d_5aTvSnIowLM45LrjqqZyMarzkhvWuJdPBRmBY7TrzYjpOohUubmkl6ist_Dli56AN-MjV41uzOf&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&_nc_gid=m-y98lr7cAacfyGA2n1NEQ&_nc_ss=7b3a8&oh=00_AQVlOEx6JbTM9KcwRNERZZ3LXbxPC4bl4zuZ5Xuh4PJaRw&oe=6B235A44",
-        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/637444523_1915388729070826_8001915783844129917_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeG4272NRfqotFp-jgeD_8FCd0WNh9o-s9t3RY2H2j6z28AwwzugYrK3i23kMbs9g6R7IeYhNEMfng4xU0JK2pH8&_nc_ohc=6_dHTvRCCnIQ7kNvwFOnXhz&_nc_oc=Adrs60C-Es-qPsYiXqplRtBNf9toAIFDoJK-tk-p5OwXKIuVP1YJP5TR9UMAkhp9wK9bMptLpTW311mBDSjxQzCS&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=m-y98lr7cAacfyGA2n1NEQ&_nc_ss=7b3a8&oh=00_AQVU5QIs-XJ_8M8VOO3rgS1V6aiTdVCeu24A4ZY8rSJtZw&oe=6B235220",
-        "https://scontent-gru2-1.xx.fbcdn.net/v/t45.5328-4/637579824_1406975137563053_6146534159751419847_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeHOezFhNnpjg5SW-btkWNRJsem1BhkZbzKx6bUGGRlvMjxoW3hac4kVSIVijz6e8bXrB9ydGjxOclJrnxzgR0m0&_nc_ohc=g23yHVyoz5MQ7kNvwErHAVW&_nc_oc=AdrdmJCu_Vd8DjLZipxdhWuLSXERAMgWoFjimmh_Awo8LMO8zf8bUwqtjGuubMeEffiumd25ISrIjfJ8QZwR1s_9&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=m-y98lr7cAacfyGA2n1NEQ&_nc_ss=7b3a8&oh=00_AQXV71Nf8xV2O7jd535WX0Y3ixRXQR7fqeqCytuIdJATjg&oe=6B233DD3"
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t39.84726-6/628814622_1394941945760588_367776891579151201_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_eui2=AeH5qlrmbPeUuV_29hFPl0CiV3otfartXRhXei19qu1dGOgBLptQ4sNb-rzea0O-eQBrpJZROGGx1nwmVF6kzXig&_nc_ohc=ybogqGfjBSsQ7kNvwEFuA9m&_nc_oc=AdppsCOjUOZ4EFMRBap5oXwZx5DwxhVyLFsI5ol2Vqv-N8qgC_Rxe094EqdzOLg96xm84Csi2bWpid75SA8s6b2x&_nc_zt=14&_nc_ht=scontent-gru1-2.xx&_nc_gid=hQam5IC5Piu0YE0NOXQ9Ig&_nc_ss=7b3a8&oh=00_AQXROHLrmjapSw4cSQHryxmuE9zR6W-I4pYn-Z-PeApOhg&oe=6B25EC9E",
+        "https://scontent-gru3-1.xx.fbcdn.net/v/t45.5328-4/638511708_2163197111174566_3848601869882025069_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeHa5GhvpN8WM1Ct05g0nl6db4CiK8VdIstvgKIrxV0iy4fUSJhim3nDTjLg0eEX6U3VxilFrJbsZWdkNzBQOsqj&_nc_ohc=nJpDIMHBag8Q7kNvwFybbOQ&_nc_oc=Adr0OB1F0H6pqJ_53l-JgD0EvThsYXcVj7gWHycpIgD2p1bASFIcQoBNYWedGKojEu2ut7mZ7zsdfuB7ikhEbKYq&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&_nc_gid=hQam5IC5Piu0YE0NOXQ9Ig&_nc_ss=7b3a8&oh=00_AQX8su5mJWw7znCLDdNKVbb3AKXycPTY2C3QxP4uOH0MBQ&oe=6B25E288",
+        "https://scontent-gru2-2.xx.fbcdn.net/v/t45.5328-4/638495200_1556875135421727_3394407711399630354_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeGOq3p9XxYQh44lghA9Yv8yfC__RSVFNR98L_9FJUU1H3EGTZKbEpru6GrOH89-Ys03eleQIP4yvPc4-_wOCUDl&_nc_ohc=q6FK7wVVogwQ7kNvwFBn3rF&_nc_oc=Adqg8bWaaJygVD-4J-qpStrH1126jQGdoZBh90fYa-qWsjoFxlaph2NBIsRot-Wv9NpoPlRlNqm8vqWwiOF8Oqix&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&_nc_gid=hQam5IC5Piu0YE0NOXQ9Ig&_nc_ss=7b3a8&oh=00_AQWNyjgxeQV1J7up67P3mqX5RPdMOTMnN9ffoP_L3iA9yw&oe=6B25FD44",
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/638480755_1553128545803355_4869868113547797628_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeFWzruU_4_2prjkk3poGCqQurLEoABD2vO6ssSgAEPa8w5sWXIQ1zwKxwhRAteKon4NmkaQseQ_iARP2ef6Ifu1&_nc_ohc=mkX983NAmmcQ7kNvwHF-EiK&_nc_oc=AdoIBGoN-1LraCXpovAKAarm6Cr_HZsIcnmOh0KzEKxG7c9m_IWXmIGGebCyv16rDmjjjlevFPF-i4oTx07sUGyX&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=hQam5IC5Piu0YE0NOXQ9Ig&_nc_ss=7b3a8&oh=00_AQXv3vXXlgSuDF2Cxzfopv3yjErqEWBXIlhfvcPv9m7G2A&oe=6B25F894",
+        "https://scontent-gru2-1.xx.fbcdn.net/v/t45.5328-4/637579824_1406975137563053_6146534159751419847_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeHOezFhNnpjg5SW-btkWNRJsem1BhkZbzKx6bUGGRlvMjxoW3hac4kVSIVijz6e8bXrB9ydGjxOclJrnxzgR0m0&_nc_ohc=g23yHVyoz5MQ7kNvwG1huMU&_nc_oc=AdpDLD6k07iF87dpVOd_fMvEYvadDGgV5YIiM47zQudBYLtT-dmCfe0Av0hOvkegTW0_H5HEUeSFjGLKJgseM7xS&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&_nc_gid=hQam5IC5Piu0YE0NOXQ9Ig&_nc_ss=7b3a8&oh=00_AQWhJ3uP65B_1XynZmp9E52gnztmWACMHonEmKqD2rCZ2A&oe=6B25E0D3",
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/637444523_1915388729070826_8001915783844129917_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeG4272NRfqotFp-jgeD_8FCd0WNh9o-s9t3RY2H2j6z28AwwzugYrK3i23kMbs9g6R7IeYhNEMfng4xU0JK2pH8&_nc_ohc=6_dHTvRCCnIQ7kNvwErsQTr&_nc_oc=AdqwQcld4_CCt7tFW27nPaZ2xbVtnw__GSniD-cMgj-HVI3xL_MKCJ8h1iW5qP6w1BiuRpRAOy8Q0DvQ3Dfy1hGs&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=hQam5IC5Piu0YE0NOXQ9Ig&_nc_ss=7b3a8&oh=00_AQUzEnk0N-ysT5rbrmPvX8DLiVZsHfYw1A3VN6ET9NAAiQ&oe=6B25F520",
+        "https://scontent-gru1-2.xx.fbcdn.net/v/t45.5328-4/638500772_1290756183103920_4561687445040587170_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_eui2=AeH3n_YeM6rUP9S3r8m87LC1519hOZtQvuDnX2E5m1C-4F8hpcjQwWcPGJxci2wMA1mU3dpXo8Jm347kcCm1IdRR&_nc_ohc=xk2IdYiwW4MQ7kNvwFqtrI1&_nc_oc=AdpeXgO6yGo1ipGxZ9pV8g8LiQFlAn_w0lZTM7z63ziuEkQXpMVncshXx7gQ-nxpjz0FfSkkt59maqpQpoKh7R1I&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&_nc_gid=hQam5IC5Piu0YE0NOXQ9Ig&_nc_ss=7b3a8&oh=00_AQVbdEQ6ft1pVchkbDhqH_J85oWMcONX9vzMHQd_bebX4g&oe=6B25EF1F"
       ],
       "link": "https://www.facebook.com/marketplace/item/1339721174585601/",
       "portal": "Facebook Marketplace",
