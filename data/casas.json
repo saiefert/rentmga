@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T19:22:27-03:00",
+  "atualizado_em": "2026-12-15T13:27:13-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Varredura de toda Maringá-PR, com preferência aos imóveis mais próximos da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01). No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos apenas: Cidade Alta, Conjunto Requião e Jardim Alvorada. A lista do feed coloca os apartamentos primeiro e as casas por último; em cada grupo, vêm antes os imóveis com armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”) e, depois, a distância em linha reta até a ACIM. Imóveis entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -1001,7 +1001,7 @@
       "tipo": "Apartamento",
       "casa": false,
       "preco": 2000,
-      "condominio": 302,
+      "condominio": 300,
       "iptu": null,
       "bairro": "Zona 07",
       "endereco": "Residencial Perseve",
@@ -1012,8 +1012,8 @@
       "area_m2": 59,
       "nova": false,
       "destaque": false,
-      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site). Condomínio atualizado de R$ 308 para R$ 300 (OLX, 11/12/2026). Condomínio atualizado de R$ 300 para R$ 302 (OLX, 14/12/2026 19h).",
-      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.302. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados (não diz quais cômodos).",
+      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site). Condomínio atualizado de R$ 308 para R$ 300 (OLX, 11/12/2026). Condomínio atualizado de R$ 300 para R$ 302 (OLX, 14/12/2026 19h). Condomínio atualizado de R$ 302 para R$ 300 (OLX, 15/12/2026).",
+      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados (não diz quais cômodos).",
       "tags": [
         "Elevador",
         "A 1,3 km da ACIM",
@@ -2897,50 +2897,6 @@
       ]
     },
     {
-      "id": "sub100-80120001298",
-      "titulo": "Casa na Rua Xanadu, 347, 347 — Jardim Imperial II",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 2000,
-      "condominio": null,
-      "iptu": null,
-      "bairro": "Jardim Imperial II",
-      "endereco": "Rua Xanadu, 347, 347",
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 2,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Xanadu, 347, 347. 1 suíte. Anúncio aberto em 23/11/2026 (Sub100), sem aviso de indisponível.",
-      "nota_grokbot": "Imobiliária: Toro Imóveis. Sem elevador (não se aplica). ~2,7 km da ciclovia da Av. Brasil (linha reta, aproximado). A 2,9 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.000. A confirmar: se a casa é térrea.",
-      "tags": [
-        "A 2,9 km da ACIM"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001298/80120001298a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001298/80120001298b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001298/80120001298c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001298/80120001298d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001298/80120001298e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001298/80120001298f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001298/80120001298g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/801/80120001298/80120001298h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/80120001298/locacao/casa-em-maringa-pr/jardim-imperial-ii",
-      "portal": "Sub100 (Toro Imóveis)",
-      "encontrado_em": "2026-11-23",
-      "lat": -23.396792,
-      "lng": -51.934121,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 2680
-        }
-      ]
-    },
-    {
       "id": "sub100-3620008554",
       "titulo": "Casa na Rua João Luiz Dias, 139 — Parque Residencial Cidade Nova",
       "finalidade": "aluguel",
@@ -3446,6 +3402,46 @@
       ]
     },
     {
+      "id": "sub100-2020008006",
+      "titulo": "Casa térrea na Rua Caviúna, 214-2, Parque Palmeiras",
+      "finalidade": "aluguel",
+      "tipo": "Casa térrea",
+      "casa": true,
+      "preco": 2000,
+      "condominio": null,
+      "iptu": null,
+      "bairro": "Parque Palmeiras",
+      "endereco": "Rua Caviúna, 214-2, Parque Palmeiras",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 85,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Caviúna, 214-2, Parque Palmeiras. 85 m², terreno de 85 m², 1 suíte. Casa de 85 m² (terreno 85 m²), 1 suíte + 2 quartos, 2 banheiros, 1 vaga. O anúncio não tem descrição; a foto da fachada mostra casa de um pavimento com portão. Anúncio atualizado em 15/12/2026. Só 1 das 10 fotos carregou no servidor do Sub100 (as demais dão 404 por enquanto). Falta confirmar armários, se é térrea e o condomínio/IPTU.",
+      "nota_grokbot": "Imobiliária: Lélo Imóveis. Sem elevador (não se aplica). ~4,2 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.000.",
+      "tags": [
+        "A 4,3 km da ACIM"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020008006/2020008006a.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/2020008006/locacao/casa-em-maringa-pr/parque-palmeiras",
+      "portal": "Sub100 2020008006 (Lélo Imóveis, ref. 00546.001)",
+      "encontrado_em": "2026-12-15",
+      "terreno_m2": 85,
+      "lat": -23.3834463,
+      "lng": -51.9363461,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 4160
+        }
+      ]
+    },
+    {
       "id": "sub100-3420002307",
       "titulo": "Casa na Rua Dona Aziza Mariana Jorge, 248 — Parque das Grevíleas",
       "finalidade": "aluguel",
@@ -3676,6 +3672,54 @@
       ]
     },
     {
+      "id": "sub100-2020007766",
+      "titulo": "Casa na Rua Esmeralda, 2600, a — Jardim Monte Rei",
+      "finalidade": "aluguel",
+      "tipo": "Casa",
+      "casa": true,
+      "preco": 2000,
+      "condominio": null,
+      "iptu": null,
+      "bairro": "Jardim Monte Rei",
+      "endereco": "Rua Esmeralda, 2600, a",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "area_m2": 100,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Esmeralda, 2600, a. 100 m², terreno de 158.4 m², 1 suíte. Casa 100 m² (99,92 m² úteis, terreno 158,40 m²), 1 suíte + 2 quartos (3 quartos), 2 banheiros, sala, cozinha com armários, área de serviço, garagem coberta. Aluguel baixou de R$ 2.300 para R$ 2.000 em 15/12/2026 (Sub100, Lélo Imóveis). Condomínio não informado (casa); IPTU não informado. Não diz se é térrea.",
+      "nota_grokbot": "Imobiliária: Lélo Imóveis. Sem elevador (não se aplica). ~4,3 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.000. Tem armários ou móveis planejados (conta como com móveis). Armários/planejados: cozinha, banheiro, área de serviço, sala. A confirmar: condomínio, se a casa é térrea, IPTU.",
+      "tags": [
+        "A 4,6 km da ACIM",
+        "Móveis planejados"
+      ],
+      "fotos": [
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766a.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766b.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766c.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766d.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766e.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766f.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766g.jpg",
+        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766h.jpg"
+      ],
+      "link": "https://sub100.com.br/imoveis/2020007766/locacao/casa-em-maringa-pr/jardim-monte-rei",
+      "portal": "Sub100 (Lélo Imóveis)",
+      "encontrado_em": "2026-11-23",
+      "terreno_m2": 158.4,
+      "moveis": true,
+      "lat": -23.381976,
+      "lng": -51.951871,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 4350
+        }
+      ]
+    },
+    {
       "id": "sub100-3420002253",
       "titulo": "Casa na Rua Vereador José Mário Hauari, 794, 794 — Jardim Monte Rei",
       "finalidade": "aluguel",
@@ -3757,53 +3801,6 @@
       "encontrado_em": "2026-12-11",
       "terreno_m2": 150,
       "moveis": false,
-      "lat": -23.381976,
-      "lng": -51.951871,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 4350
-        }
-      ]
-    },
-    {
-      "id": "sub100-2020007766",
-      "titulo": "Casa na Rua Esmeralda, 2600, a — Jardim Monte Rei",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 2300,
-      "condominio": null,
-      "iptu": null,
-      "bairro": "Jardim Monte Rei",
-      "endereco": "Rua Esmeralda, 2600, a",
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 2,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Esmeralda, 2600, a. 1 suíte. Anúncio aberto em 23/11/2026 (Sub100), sem aviso de indisponível.",
-      "nota_grokbot": "Imobiliária: Lélo Imóveis. Sem elevador (não se aplica). ~4,3 km da ciclovia da Av. Brasil (linha reta, aproximado). A 4,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). Armários/planejados: cozinha, banheiro, área de serviço, sala. A confirmar: se a casa é térrea.",
-      "tags": [
-        "A 4,6 km da ACIM",
-        "Acima de R$ 2.200",
-        "Móveis planejados"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/20/2020007766/2020007766h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/2020007766/locacao/casa-em-maringa-pr/jardim-monte-rei",
-      "portal": "Sub100 (Lélo Imóveis)",
-      "encontrado_em": "2026-11-23",
-      "moveis": true,
       "lat": -23.381976,
       "lng": -51.951871,
       "proximidades": [
@@ -4490,50 +4487,6 @@
       ]
     },
     {
-      "id": "sub100-56220000160",
-      "titulo": "Casa no Contorno Major Abelardo José da Cruz, 7311 — Jardim Andrade",
-      "finalidade": "aluguel",
-      "tipo": "Casa",
-      "casa": true,
-      "preco": 1550,
-      "condominio": 0,
-      "iptu": null,
-      "bairro": "Jardim Andrade",
-      "endereco": "Contorno Major Abelardo José da Cruz, 7311",
-      "quartos": 2,
-      "suites": 1,
-      "banheiros": 2,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Contorno Major Abelardo José da Cruz, 7311. 1 suíte. Anúncio SEM descrição: só a ficha do Sub100 (1 suíte + 1 quarto, 2 banheiros). Endereço no Contorno Major Abelardo José da Cruz (via de contorno) — conferir pelas fotos se é casa residencial de frente para o contorno. Condomínio não se aplica (casa); IPTU não informado. Anúncio aberto em 28/11/2026 (Sub100).",
-      "nota_grokbot": "Imobiliária: Nacional. Sem elevador (não se aplica). ~2,5 km da ciclovia da Av. Brasil (linha reta, aproximado). A 5,9 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 1.550. A confirmar: se a casa é térrea, IPTU.",
-      "tags": [
-        "A 5,9 km da ACIM"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/562/56220000160/56220000160a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/562/56220000160/56220000160b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/562/56220000160/56220000160c.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/562/56220000160/56220000160d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/562/56220000160/56220000160e.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/562/56220000160/56220000160f.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/562/56220000160/56220000160g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/562/56220000160/56220000160h.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/56220000160/locacao/casa-em-maringa-pr/jardim-andrade",
-      "portal": "Sub100 (Imobiliária Nacional)",
-      "encontrado_em": "2026-11-28",
-      "lat": -23.4207423,
-      "lng": -51.8832288,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 2550
-        }
-      ]
-    },
-    {
       "id": "sub100-2820007508",
       "titulo": "Casa na Rua Maria Augusta Pereira Vomstein, 527A — Loteamento Sumaré",
       "finalidade": "aluguel",
@@ -4587,7 +4540,7 @@
       "finalidade": "aluguel",
       "tipo": "Casa",
       "casa": true,
-      "preco": 2200,
+      "preco": 2000,
       "condominio": 0,
       "iptu": null,
       "bairro": "Jardim Campos Elísios",
@@ -4599,8 +4552,8 @@
       "area_m2": 72,
       "nova": false,
       "destaque": false,
-      "descricao": "Rua Rio Vermelho, 378, Jardim Campos Elísios. 72 m², 1 suíte. Casa 72 m², 2 dormitórios (1 suíte) + banheiro social, sala em 2 ambientes, cozinha, área de serviço, 2 vagas. Condomínio R$ 0 (OLX); IPTU não informado. Anúncio não cita armários. Não diz se é térrea. Ref. 30074 atualizada em 23/11 no Sub100. Coordenada no trecho da Rua Rio Vermelho (CEP 87043-410; número não geocodificado).",
-      "nota_grokbot": "Imobiliária: Pedro Granado Imóveis, CRECI J03632, ref. L30074. Sem elevador (não se aplica). ~3,7 km da ciclovia da Av. Brasil (linha reta, aproximado). A 6,2 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.200. A confirmar: se a casa é térrea, IPTU.",
+      "descricao": "Rua Rio Vermelho, 378, Jardim Campos Elísios. 72 m², 1 suíte. Casa 72 m², 2 dormitórios (1 suíte) + banheiro social, sala em 2 ambientes, cozinha, área de serviço, 2 vagas. Condomínio R$ 0 (OLX); IPTU não informado. Anúncio não cita armários. Não diz se é térrea. Ref. 30074 atualizada em 23/11 no Sub100. Coordenada no trecho da Rua Rio Vermelho (CEP 87043-410; número não geocodificado). Aluguel baixou de R$ 2.200 para R$ 2.000 (Sub100 e OLX, 15/12/2026; anúncio atualizado em 14/12).",
+      "nota_grokbot": "Imobiliária: Pedro Granado Imóveis, CRECI J03632, ref. L30074. Sem elevador (não se aplica). ~3,7 km da ciclovia da Av. Brasil (linha reta, aproximado). A 6,2 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.000. A confirmar: se a casa é térrea, IPTU.",
       "tags": [
         "A 6,2 km da ACIM"
       ],
