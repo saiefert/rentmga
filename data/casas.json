@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T14:28:05-03:00",
+  "atualizado_em": "2026-12-21T19:55:59-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Filtros de 21/12/2026: somente apartamentos (sem casas térreas ou sobrados) e somente apartamentos com móveis ou armários planejados, principalmente na cozinha e nos quartos. Localização perto da Av. Brasil (por causa das ciclovias) e da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01): até 3 km da ACIM e até 1,5 km da Av. Brasil (prioridade); acima de 3 km da ACIM, só até 1 km da Av. Brasil. Distâncias em linha reta. No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos: Cidade Alta, Conjunto Requião, Jardim Alvorada (Jardim Novo Alvorada é permitido) e sobrelojas. Ordem da lista: primeiro os apartamentos a até 3 km da ACIM; dentro de cada grupo, primeiro os que têm armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”), depois a distância até a ACIM e, por fim, a distância até a Av. Brasil. Apartamentos entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -401,6 +401,57 @@
       ]
     },
     {
+      "id": "lds-290061",
+      "titulo": "Apartamento no Edifício Helena Moser — Rua Bragança, 665 — Zona 07",
+      "finalidade": "aluguel",
+      "tipo": "Apartamento",
+      "casa": false,
+      "preco": 1850,
+      "condominio": 450,
+      "iptu": null,
+      "bairro": "Zona 07",
+      "endereco": "Rua Bragança, 665, 4º andar, ap 406",
+      "quartos": 2,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 45,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Bragança, 665, 4º andar, ap 406. 45 m², 1 suíte. 45 m² privativos, 4º andar. Sala com sacada, cozinha planejada, 1 suíte, 1 quarto, 2 banheiros, 1 vaga coberta. Condomínio: portaria 24h, academia, bicicletário, churrasqueira, playground, salão de festas. Seguro incêndio R$ 35,53/mês (aproximado). Total R$ 2.300 → só no site. Anúncio aberto e disponível no fim da rodada.",
+      "nota_grokbot": "Imobiliária: LDS Imóveis, CRECI 4163 J. Elevador: sim (mesmo prédio do sub100-2020004469, que registra elevadores; a ficha da LDS não cita). ~1,4 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). Descrição: 'Cozinha planejada'. Fotos: cozinha com armários superiores, quarto com guarda-roupa, alguns móveis (semimobiliado).",
+      "tags": [
+        "Armários na cozinha e quartos",
+        "Elevador",
+        "A 1,6 km da ACIM",
+        "Acima de R$ 2.200",
+        "Móveis planejados"
+      ],
+      "fotos": [
+        "https://cdn2.imoblist.com/networks/62/properties/290061/0216448001742313001.jpg",
+        "https://cdn2.imoblist.com/networks/62/properties/290061/0604900001742313001.jpg",
+        "https://cdn.imoblist.com/v2/accounts/62/realestates/290061/0506829001786544130.jpg",
+        "https://cdn.imoblist.com/v2/accounts/62/realestates/290061/0203285001786544123.jpg",
+        "https://cdn.imoblist.com/v2/accounts/62/realestates/290061/0652140001786544133.jpg",
+        "https://cdn.imoblist.com/v2/accounts/62/realestates/290061/0410282001786544128.jpg",
+        "https://cdn.imoblist.com/v2/accounts/62/realestates/290061/0320184001786544127.jpg",
+        "https://cdn.imoblist.com/v2/accounts/62/realestates/290061/0141960001786544126.jpg"
+      ],
+      "link": "https://www.ldsimoveis.com.br/imovel/290061",
+      "portal": "LDS Imóveis (site oficial, ref. 290061)",
+      "encontrado_em": "2026-12-21",
+      "moveis": true,
+      "lat": -23.4079125,
+      "lng": -51.9418629,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 1430
+        }
+      ]
+    },
+    {
       "id": "sub100-2020007977",
       "titulo": "Apartamento no Edifício Amazonas — Avenida Mauá, 1308 — Zona 03",
       "finalidade": "aluguel",
@@ -536,61 +587,12 @@
       "lng": -51.9322757
     },
     {
-      "id": "cnm-47489842",
-      "titulo": "Apartamento no Edifício Helena Moser — Zona 07",
-      "finalidade": "aluguel",
-      "tipo": "Apartamento",
-      "casa": false,
-      "preco": 1650,
-      "condominio": 460,
-      "iptu": 180,
-      "bairro": "Zona 07",
-      "endereco": "Edifício Helena Moser, Zona 07 (número não divulgado no portal; o prédio fica na Rua Bragança, 665)",
-      "quartos": 2,
-      "suites": 1,
-      "banheiros": 2,
-      "vagas": 1,
-      "area_m2": 46,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Edifício Helena Moser, Zona 07 (número não divulgado no portal; o prédio fica na Rua Bragança, 665). 46 m², 1 suíte. 46 m². Suíte + 1 quarto, sala integrada à cozinha com painel de TV e sacada, cozinha com armários planejados, bancada de granito e cooktop, banheiro social, banheiros com box, espelhos e gabinetes, área de serviço com armário, 1 vaga. Condomínio com academia, playground, minimercado, salão de festas e espaço gourmet. IPTU R$ 180/mês. Atualizado em 25/11/2026. Fotos comparadas em 28/11: é outra unidade do mesmo prédio, não o ap 306 da Lélo (sub100-2020004469). Aqui o banheiro tem granito claro com cuba de apoio e a sala tem painel de TV ripado. Anúncio aberto em 28/11/2026.",
-      "nota_grokbot": "Imobiliária: Fortaleza Imóveis, CRECI 3889 J. Elevador: SIM (prédio com elevadores — mesmo condomínio do sub100-2020004469). ~990 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.110. Com móveis, segundo o anúncio. Cozinha com armários planejados, gabinetes nos banheiros e armário na área de serviço (descrição).",
-      "tags": [
-        "Elevador",
-        "A 1,3 km da ACIM",
-        "Móveis planejados"
-      ],
-      "fotos": [
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/645335/47489842/pr-maringa-zona-07-apartamento-para-alugar-2-quartos-6ac643bd-1.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/645335/47489842/pr-maringa-zona-07-apartamento-para-alugar-2-quartos-6ac643bd-2.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/645335/47489842/pr-maringa-zona-07-apartamento-para-alugar-2-quartos-6ac643bd-3.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/645335/47489842/pr-maringa-zona-07-apartamento-para-alugar-2-quartos-6ac643bd-4.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/645335/47489842/pr-maringa-zona-07-apartamento-para-alugar-2-quartos-6ac643bd-5.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/645335/47489842/pr-maringa-zona-07-apartamento-para-alugar-2-quartos-6ac643bd-6.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/645335/47489842/pr-maringa-zona-07-apartamento-para-alugar-2-quartos-6ac643bd-7.jpg",
-        "https://www.chavesnamao.com.br/imn/1200x0800/N/70/imoveis/645335/47489842/pr-maringa-zona-07-apartamento-para-alugar-2-quartos-6ac643bd-8.jpg"
-      ],
-      "link": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-pr-maringa-zona-07-46m2-RS1650/id-47489842/",
-      "portal": "Chaves na Mão (Fortaleza Imóveis, ref. FI-100)",
-      "encontrado_em": "2026-11-28",
-      "moveis": true,
-      "lat": -23.4119896,
-      "lng": -51.9355321,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 990
-        }
-      ]
-    },
-    {
       "id": "olx-1557601975",
       "titulo": "Apartamento no Residencial Perseve — Zona 07",
       "finalidade": "aluguel",
       "tipo": "Apartamento",
       "casa": false,
-      "preco": 2000,
+      "preco": 1900,
       "condominio": 300,
       "iptu": null,
       "bairro": "Zona 07",
@@ -602,12 +604,11 @@
       "area_m2": 59,
       "nova": false,
       "destaque": false,
-      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site). Condomínio atualizado de R$ 308 para R$ 300 (OLX, 11/12/2026). Condomínio atualizado de R$ 300 para R$ 302 (OLX, 14/12/2026 19h). Condomínio atualizado de R$ 302 para R$ 300 (OLX, 15/12/2026).",
-      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados (não diz quais cômodos).",
+      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site). Condomínio atualizado de R$ 308 para R$ 300 (OLX, 11/12/2026). Condomínio atualizado de R$ 300 para R$ 302 (OLX, 14/12/2026 19h). Condomínio atualizado de R$ 302 para R$ 300 (OLX, 15/12/2026). 21/12/2026 19h: aluguel baixou de R$ 2.000 para R$ 1.900 (R$ 1.999 riscado); total R$ 2.200 → entra no e-mail.",
+      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.200. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados; a ficha da OLX marca \"Armários na cozinha\".",
       "tags": [
         "Elevador",
         "A 1,3 km da ACIM",
-        "Acima de R$ 2.200",
         "Móveis planejados"
       ],
       "fotos": [
@@ -716,54 +717,6 @@
           "nome": "Ciclovia da Av. Brasil",
           "categoria": "ciclovia",
           "distancia_m": 1250
-        }
-      ]
-    },
-    {
-      "id": "sub100-40720005228",
-      "titulo": "Apartamento no Edifício Wall Street — Rua Professor Oberon Floriano Dittert, 56 — Zona 07",
-      "finalidade": "aluguel",
-      "tipo": "Apartamento",
-      "casa": false,
-      "preco": 1600,
-      "condominio": 450,
-      "iptu": null,
-      "bairro": "Zona 07",
-      "endereco": "Rua Professor Oberon Floriano Dittert, 56, ap 302",
-      "quartos": 2,
-      "suites": 1,
-      "banheiros": 2,
-      "vagas": 1,
-      "area_m2": 67.88,
-      "nova": false,
-      "destaque": false,
-      "descricao": "Rua Professor Oberon Floriano Dittert, 56, ap 302. 67,88 m², 1 suíte. 67,88 m² privativos, 1 torre, vaga 1; sala, cozinha com armários e granito, área de serviço. Anúncio atualizado em 14/12/2026 (16 fotos; usadas 8). Falta confirmar elevador e o 2º banheiro (a ficha informa 2 banheiros, mas o texto só fala em 1 suíte + 1 quarto).",
-      "nota_grokbot": "Imobiliária: Ideal Maringá Imóveis. Elevador não informado. ~1,5 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,7 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.050. Tem armários ou móveis planejados (conta como com móveis). armários na cozinha (fotos); quartos sem armários nas fotos. A confirmar: elevador.",
-      "tags": [
-        "A 1,7 km da ACIM",
-        "Móveis planejados"
-      ],
-      "fotos": [
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228a.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228b.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228d.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228g.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228h.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228i.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228k.jpg",
-        "https://s3.amazonaws.com/portal-sub100/imoveis/407/40720005228/40720005228m.jpg"
-      ],
-      "link": "https://sub100.com.br/imoveis/40720005228/locacao/apartamento-em-maringa-pr/zona-07",
-      "portal": "Sub100 40720005228 (Ideal Maringá Imóveis, ref. 00001456)",
-      "encontrado_em": "2026-12-14",
-      "moveis": true,
-      "lat": -23.4073951,
-      "lng": -51.9432128,
-      "proximidades": [
-        {
-          "nome": "Ciclovia da Av. Brasil",
-          "categoria": "ciclovia",
-          "distancia_m": 1490
         }
       ]
     },
