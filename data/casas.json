@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T19:55:59-03:00",
+  "atualizado_em": "2026-12-22T14:04:39-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Filtros de 21/12/2026: somente apartamentos (sem casas térreas ou sobrados) e somente apartamentos com móveis ou armários planejados, principalmente na cozinha e nos quartos. Localização perto da Av. Brasil (por causa das ciclovias) e da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01): até 3 km da ACIM e até 1,5 km da Av. Brasil (prioridade); acima de 3 km da ACIM, só até 1 km da Av. Brasil. Distâncias em linha reta. No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos: Cidade Alta, Conjunto Requião, Jardim Alvorada (Jardim Novo Alvorada é permitido) e sobrelojas. Ordem da lista: primeiro os apartamentos a até 3 km da ACIM; dentro de cada grupo, primeiro os que têm armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”), depois a distância até a ACIM e, por fim, a distância até a Av. Brasil. Apartamentos entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -252,6 +252,57 @@
       ]
     },
     {
+      "id": "iwata-00001283",
+      "titulo": "Apartamento no Edifício Narayama — Rua Marechal Deodoro, 489 — Zona 07",
+      "finalidade": "aluguel",
+      "tipo": "Apartamento",
+      "casa": false,
+      "preco": 1750,
+      "condominio": 600,
+      "iptu": null,
+      "bairro": "Zona 07",
+      "endereco": "Rua Marechal Deodoro, 489, Zona 07 (Edifício Narayama)",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 104,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Marechal Deodoro, 489, Zona 07 (Edifício Narayama). 104 m², 1 suíte. 104 m² privativos / 146 m² totais, sacada, despensa. Total R$ 1.750 + 600 = R$ 2.350, no teto do site e acima de R$ 2.200 → so_site=true. IPTU isento. Condomínio aproximado R$ 600 (ref. 11/2026) + despesas variáveis. Anúncio avisa que o imóvel está em reforma (pintura, polimento, box) porém disponível, e que o sofá não ficará. Elevador não citado no anúncio.",
+      "nota_grokbot": "Imobiliária: Silvio Iwata. Elevador não informado. Perto da ciclovia da Av. Brasil (~490 m, linha reta). A 1,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.350. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). Semi-mobiliado. Descrição: 'COZINHA COM ARMÁRIOS E EXAUSTOR'; '03 QUARTOS COM ARMÁRIO SENDO 01 SUÍTE E OUTRO COM CAMA'. Obs.: 'IMÓVEL EM REFORMA, PORÉM DISPONÍVEL: PINTURA, POLIMENTO NOS PISOS, INSTALAÇÃO DE BOX; E NÃO FICARÁ O SOFÁ. - 25/11/2024'. Fotos: cozinha com armários (foto 5) e quarto com guarda-roupa (foto 12).",
+      "tags": [
+        "Armários na cozinha e quartos",
+        "A 1,5 km da ACIM",
+        "Perto da ciclovia",
+        "Acima de R$ 2.200",
+        "Móveis planejados"
+      ],
+      "fotos": [
+        "https://subsee.s3.amazonaws.com/580c9122-788f-4a01-abf1-7da5ece1d912/properties/ea3b2e67-8a7e-4e24-9041-e6f5be681f49/bdfc0b25-4bca-45e4-8838-950959fff8ee.jpg",
+        "https://subsee.s3.amazonaws.com/580c9122-788f-4a01-abf1-7da5ece1d912/properties/ea3b2e67-8a7e-4e24-9041-e6f5be681f49/7a4d073c-3e9a-4a24-aef5-0df3e54d534e.jpg",
+        "https://subsee.s3.amazonaws.com/580c9122-788f-4a01-abf1-7da5ece1d912/properties/ea3b2e67-8a7e-4e24-9041-e6f5be681f49/4ec78674-b01b-4e7c-b99e-884894d1255f.jpg",
+        "https://subsee.s3.amazonaws.com/580c9122-788f-4a01-abf1-7da5ece1d912/properties/ea3b2e67-8a7e-4e24-9041-e6f5be681f49/bfd5910b-31a4-4b71-96e4-e901696898a8.jpg",
+        "https://subsee.s3.amazonaws.com/580c9122-788f-4a01-abf1-7da5ece1d912/properties/ea3b2e67-8a7e-4e24-9041-e6f5be681f49/b9c9bb7f-6419-43e2-94fa-90a3687a9f04.jpg",
+        "https://subsee.s3.amazonaws.com/580c9122-788f-4a01-abf1-7da5ece1d912/properties/ea3b2e67-8a7e-4e24-9041-e6f5be681f49/d1e6807f-2406-46fc-85d3-825ee4f66a8f.jpg",
+        "https://subsee.s3.amazonaws.com/580c9122-788f-4a01-abf1-7da5ece1d912/properties/ea3b2e67-8a7e-4e24-9041-e6f5be681f49/dfb3e876-3bfc-4ddb-b996-b606ceee799f.jpg",
+        "https://subsee.s3.amazonaws.com/580c9122-788f-4a01-abf1-7da5ece1d912/properties/ea3b2e67-8a7e-4e24-9041-e6f5be681f49/2121af09-5333-4163-89cf-14c6e7960c19.jpg"
+      ],
+      "link": "https://www.silvioiwata.com.br/imovel/apartamento-para-alugar-2-quartos-1-suite-2-banheiros-1-vaga-zona-07-maringa-pr-cod-00001283",
+      "portal": "Silvio Iwata (site oficial, cód. 00001283)",
+      "encontrado_em": "2026-12-22",
+      "moveis": true,
+      "lat": -23.4166548,
+      "lng": -51.9282453,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 490
+        }
+      ]
+    },
+    {
       "id": "sub100-70420000066",
       "titulo": "Apartamento na Rua Mandaguari, 354 — Zona 07",
       "finalidade": "aluguel",
@@ -416,7 +467,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 45,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Bragança, 665, 4º andar, ap 406. 45 m², 1 suíte. 45 m² privativos, 4º andar. Sala com sacada, cozinha planejada, 1 suíte, 1 quarto, 2 banheiros, 1 vaga coberta. Condomínio: portaria 24h, academia, bicicletário, churrasqueira, playground, salão de festas. Seguro incêndio R$ 35,53/mês (aproximado). Total R$ 2.300 → só no site. Anúncio aberto e disponível no fim da rodada.",
       "nota_grokbot": "Imobiliária: LDS Imóveis, CRECI 4163 J. Elevador: sim (mesmo prédio do sub100-2020004469, que registra elevadores; a ficha da LDS não cita). ~1,4 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,6 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). Descrição: 'Cozinha planejada'. Fotos: cozinha com armários superiores, quarto com guarda-roupa, alguns móveis (semimobiliado).",
@@ -593,7 +644,7 @@
       "tipo": "Apartamento",
       "casa": false,
       "preco": 1900,
-      "condominio": 300,
+      "condominio": 306,
       "iptu": null,
       "bairro": "Zona 07",
       "endereco": "Residencial Perseve",
@@ -604,11 +655,12 @@
       "area_m2": 59,
       "nova": false,
       "destaque": false,
-      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site). Condomínio atualizado de R$ 308 para R$ 300 (OLX, 11/12/2026). Condomínio atualizado de R$ 300 para R$ 302 (OLX, 14/12/2026 19h). Condomínio atualizado de R$ 302 para R$ 300 (OLX, 15/12/2026). 21/12/2026 19h: aluguel baixou de R$ 2.000 para R$ 1.900 (R$ 1.999 riscado); total R$ 2.200 → entra no e-mail.",
-      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.200. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados; a ficha da OLX marca \"Armários na cozinha\".",
+      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site). Condomínio atualizado de R$ 308 para R$ 300 (OLX, 11/12/2026). Condomínio atualizado de R$ 300 para R$ 302 (OLX, 14/12/2026 19h). Condomínio atualizado de R$ 302 para R$ 300 (OLX, 15/12/2026). 21/12/2026 19h: aluguel baixou de R$ 2.000 para R$ 1.900 (R$ 1.999 riscado); total R$ 2.200 → entra no e-mail. 22/12 13h: condomínio na OLX subiu de R$ 300 para R$ 306; total R$ 2.206, passa a ficar só no site.",
+      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.206. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados; a ficha da OLX marca \"Armários na cozinha\".",
       "tags": [
         "Elevador",
         "A 1,3 km da ACIM",
+        "Acima de R$ 2.200",
         "Móveis planejados"
       ],
       "fotos": [
