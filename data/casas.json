@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T14:04:39-03:00",
+  "atualizado_em": "2026-12-22T19:38:00-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Filtros de 21/12/2026: somente apartamentos (sem casas térreas ou sobrados) e somente apartamentos com móveis ou armários planejados, principalmente na cozinha e nos quartos. Localização perto da Av. Brasil (por causa das ciclovias) e da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01): até 3 km da ACIM e até 1,5 km da Av. Brasil (prioridade); acima de 3 km da ACIM, só até 1 km da Av. Brasil. Distâncias em linha reta. No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos: Cidade Alta, Conjunto Requião, Jardim Alvorada (Jardim Novo Alvorada é permitido) e sobrelojas. Ordem da lista: primeiro os apartamentos a até 3 km da ACIM; dentro de cada grupo, primeiro os que têm armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”), depois a distância até a ACIM e, por fim, a distância até a Av. Brasil. Apartamentos entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -267,7 +267,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 104,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Marechal Deodoro, 489, Zona 07 (Edifício Narayama). 104 m², 1 suíte. 104 m² privativos / 146 m² totais, sacada, despensa. Total R$ 1.750 + 600 = R$ 2.350, no teto do site e acima de R$ 2.200 → so_site=true. IPTU isento. Condomínio aproximado R$ 600 (ref. 11/2026) + despesas variáveis. Anúncio avisa que o imóvel está em reforma (pintura, polimento, box) porém disponível, e que o sofá não ficará. Elevador não citado no anúncio.",
       "nota_grokbot": "Imobiliária: Silvio Iwata. Elevador não informado. Perto da ciclovia da Av. Brasil (~490 m, linha reta). A 1,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.350. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). Semi-mobiliado. Descrição: 'COZINHA COM ARMÁRIOS E EXAUSTOR'; '03 QUARTOS COM ARMÁRIO SENDO 01 SUÍTE E OUTRO COM CAMA'. Obs.: 'IMÓVEL EM REFORMA, PORÉM DISPONÍVEL: PINTURA, POLIMENTO NOS PISOS, INSTALAÇÃO DE BOX; E NÃO FICARÁ O SOFÁ. - 25/11/2024'. Fotos: cozinha com armários (foto 5) e quarto com guarda-roupa (foto 12).",
