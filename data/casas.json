@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T19:38:00-03:00",
+  "atualizado_em": "2026-12-26T14:06:20-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Filtros de 21/12/2026: somente apartamentos (sem casas térreas ou sobrados) e somente apartamentos com móveis ou armários planejados, principalmente na cozinha e nos quartos. Localização perto da Av. Brasil (por causa das ciclovias) e da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01): até 3 km da ACIM e até 1,5 km da Av. Brasil (prioridade); acima de 3 km da ACIM, só até 1 km da Av. Brasil. Distâncias em linha reta. No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos: Cidade Alta, Conjunto Requião, Jardim Alvorada (Jardim Novo Alvorada é permitido) e sobrelojas. Ordem da lista: primeiro os apartamentos a até 3 km da ACIM; dentro de cada grupo, primeiro os que têm armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”), depois a distância até a ACIM e, por fim, a distância até a Av. Brasil. Apartamentos entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -644,7 +644,7 @@
       "tipo": "Apartamento",
       "casa": false,
       "preco": 1900,
-      "condominio": 306,
+      "condominio": 307,
       "iptu": null,
       "bairro": "Zona 07",
       "endereco": "Residencial Perseve",
@@ -655,8 +655,8 @@
       "area_m2": 59,
       "nova": false,
       "destaque": false,
-      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site). Condomínio atualizado de R$ 308 para R$ 300 (OLX, 11/12/2026). Condomínio atualizado de R$ 300 para R$ 302 (OLX, 14/12/2026 19h). Condomínio atualizado de R$ 302 para R$ 300 (OLX, 15/12/2026). 21/12/2026 19h: aluguel baixou de R$ 2.000 para R$ 1.900 (R$ 1.999 riscado); total R$ 2.200 → entra no e-mail. 22/12 13h: condomínio na OLX subiu de R$ 300 para R$ 306; total R$ 2.206, passa a ficar só no site.",
-      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.206. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados; a ficha da OLX marca \"Armários na cozinha\".",
+      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site). Condomínio atualizado de R$ 308 para R$ 300 (OLX, 11/12/2026). Condomínio atualizado de R$ 300 para R$ 302 (OLX, 14/12/2026 19h). Condomínio atualizado de R$ 302 para R$ 300 (OLX, 15/12/2026). 21/12/2026 19h: aluguel baixou de R$ 2.000 para R$ 1.900 (R$ 1.999 riscado); total R$ 2.200 → entra no e-mail. 22/12 13h: condomínio na OLX subiu de R$ 300 para R$ 306; total R$ 2.206, passa a ficar só no site. 26/12/2026 13h: condomínio passou de R$ 306 para R$ 307; total R$ 2.207. Continua só no site.",
+      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.207. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados; a ficha da OLX marca \"Armários na cozinha\".",
       "tags": [
         "Elevador",
         "A 1,3 km da ACIM",
@@ -769,6 +769,55 @@
           "nome": "Ciclovia da Av. Brasil",
           "categoria": "ciclovia",
           "distancia_m": 1250
+        }
+      ]
+    },
+    {
+      "id": "ideal-40720005209",
+      "titulo": "Apartamento no Residencial Ouro Verde — Rua Bernardino de Campos, 631 — Zona 07",
+      "finalidade": "aluguel",
+      "tipo": "Apartamento",
+      "casa": false,
+      "preco": 1650,
+      "condominio": 650,
+      "iptu": null,
+      "bairro": "Zona 07",
+      "endereco": "Rua Bernardino de Campos, 631, apto 104",
+      "quartos": 3,
+      "suites": 1,
+      "banheiros": 2,
+      "vagas": 1,
+      "area_m2": 81.0,
+      "nova": true,
+      "destaque": false,
+      "descricao": "Rua Bernardino de Campos, 631, apto 104. 81,0 m², 1 suíte. Já aparecia no Sub100 em rodadas anteriores com aluguel R$ 1.750 + 650 = 2.400 (acima do teto). Agora R$ 1.650 + 650 = 2.300 (entre 2.200 e 2.350: só site). Anúncio Ideal aberto hoje (curl HTTP 200), \"atualizado hoje\". IPTU não informado.",
+      "nota_grokbot": "Imobiliária: Ideal Maringá Imóveis. Elevador não informado. ~1,0 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,7 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). Texto não cita móveis/armários; fotos mostram armários na cozinha (aéreos e balcão) e na lavanderia. Quartos aparecem sem armários. A confirmar: IPTU.",
+      "tags": [
+        "A 1,7 km da ACIM",
+        "Acima de R$ 2.200",
+        "Móveis planejados"
+      ],
+      "fotos": [
+        "https://cdn.sub100.com.br/imoveis/407/40720005209/40720005209a.jpg",
+        "https://cdn.sub100.com.br/imoveis/407/40720005209/40720005209b.jpg",
+        "https://cdn.sub100.com.br/imoveis/407/40720005209/40720005209c.jpg",
+        "https://cdn.sub100.com.br/imoveis/407/40720005209/40720005209d.jpg",
+        "https://cdn.sub100.com.br/imoveis/407/40720005209/40720005209e.jpg",
+        "https://cdn.sub100.com.br/imoveis/407/40720005209/40720005209f.jpg",
+        "https://cdn.sub100.com.br/imoveis/407/40720005209/40720005209g.jpg",
+        "https://cdn.sub100.com.br/imoveis/407/40720005209/40720005209h.jpg"
+      ],
+      "link": "https://idealimoveismga.com.br/imovel/40720005209/locacao/apartamento-em-maringa-pr/zona-07",
+      "portal": "Ideal Maringá Imóveis (site oficial, ref. do anunciante 00001440) / Sub100 40720005209",
+      "encontrado_em": "2026-12-26",
+      "moveis": true,
+      "lat": -23.4118191,
+      "lng": -51.9287104,
+      "proximidades": [
+        {
+          "nome": "Ciclovia da Av. Brasil",
+          "categoria": "ciclovia",
+          "distancia_m": 1020
         }
       ]
     },
