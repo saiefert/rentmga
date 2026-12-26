@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T14:06:20-03:00",
+  "atualizado_em": "2026-12-26T19:59:26-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Filtros de 21/12/2026: somente apartamentos (sem casas térreas ou sobrados) e somente apartamentos com móveis ou armários planejados, principalmente na cozinha e nos quartos. Localização perto da Av. Brasil (por causa das ciclovias) e da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01): até 3 km da ACIM e até 1,5 km da Av. Brasil (prioridade); acima de 3 km da ACIM, só até 1 km da Av. Brasil. Distâncias em linha reta. No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos: Cidade Alta, Conjunto Requião, Jardim Alvorada (Jardim Novo Alvorada é permitido) e sobrelojas. Ordem da lista: primeiro os apartamentos a até 3 km da ACIM; dentro de cada grupo, primeiro os que têm armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”), depois a distância até a ACIM e, por fim, a distância até a Av. Brasil. Apartamentos entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -788,7 +788,7 @@
       "banheiros": 2,
       "vagas": 1,
       "area_m2": 81.0,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "descricao": "Rua Bernardino de Campos, 631, apto 104. 81,0 m², 1 suíte. Já aparecia no Sub100 em rodadas anteriores com aluguel R$ 1.750 + 650 = 2.400 (acima do teto). Agora R$ 1.650 + 650 = 2.300 (entre 2.200 e 2.350: só site). Anúncio Ideal aberto hoje (curl HTTP 200), \"atualizado hoje\". IPTU não informado.",
       "nota_grokbot": "Imobiliária: Ideal Maringá Imóveis. Elevador não informado. ~1,0 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,7 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.300. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). Texto não cita móveis/armários; fotos mostram armários na cozinha (aéreos e balcão) e na lavanderia. Quartos aparecem sem armários. A confirmar: IPTU.",
