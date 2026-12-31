@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T19:44:58-03:00",
+  "atualizado_em": "2026-12-31T13:55:58-03:00",
   "fonte": "Grokbot",
   "cidade": "Maringá - PR",
   "observacao": "Filtros de 21/12/2026: somente apartamentos (sem casas térreas ou sobrados) e somente apartamentos com móveis ou armários planejados, principalmente na cozinha e nos quartos. Localização perto da Av. Brasil (por causa das ciclovias) e da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01): até 3 km da ACIM e até 1,5 km da Av. Brasil (prioridade); acima de 3 km da ACIM, só até 1 km da Av. Brasil. Distâncias em linha reta. No mínimo 2 quartos e 2 banheiros (suíte conta como banheiro; lavabo não). Teto do site: aluguel + condomínio até R$ 2.350 (IPTU à parte). Teto do e-mail para Dionizia permanece R$ 2.200. Excluídos: Cidade Alta, Conjunto Requião, Jardim Alvorada (Jardim Novo Alvorada é permitido) e sobrelojas. Ordem da lista: primeiro os apartamentos a até 3 km da ACIM; dentro de cada grupo, primeiro os que têm armários na cozinha e nos quartos (etiqueta “Armários na cozinha e quartos”), depois a distância até a ACIM e, por fim, a distância até a Av. Brasil. Apartamentos entre R$ 2.200 e R$ 2.350 entram só no site, com a etiqueta “Acima de R$ 2.200”.",
@@ -595,7 +595,7 @@
       "tipo": "Apartamento",
       "casa": false,
       "preco": 1900,
-      "condominio": 304,
+      "condominio": 303,
       "iptu": null,
       "bairro": "Zona 07",
       "endereco": "Residencial Perseve",
@@ -606,8 +606,8 @@
       "area_m2": 59,
       "nova": false,
       "destaque": false,
-      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site). Condomínio atualizado de R$ 308 para R$ 300 (OLX, 11/12/2026). Condomínio atualizado de R$ 300 para R$ 302 (OLX, 14/12/2026 19h). Condomínio atualizado de R$ 302 para R$ 300 (OLX, 15/12/2026). 21/12/2026 19h: aluguel baixou de R$ 2.000 para R$ 1.900 (R$ 1.999 riscado); total R$ 2.200 → entra no e-mail. 22/12 13h: condomínio na OLX subiu de R$ 300 para R$ 306; total R$ 2.206, passa a ficar só no site. 26/12/2026 13h: condomínio passou de R$ 306 para R$ 307; total R$ 2.207. Continua só no site. 29/12/2026 13h: condomínio na OLX passou de R$ 307 para R$ 305; total R$ 2.205. Continua só no site. 30/12 13h: condomínio no anúncio OLX passou de R$ 305 para R$ 304; total R$ 2.204, continua só no site.",
-      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.204. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados; a ficha da OLX marca \"Armários na cozinha\".",
+      "descricao": "Residencial Perseve. 59 m², 1 suíte. Novo, nunca habitado, semi-mobiliado, 59 m²: 2 dormitórios (1 suíte com sacada), sala integrada, cozinha, banheiro social, lavanderia, 1 vaga coberta. Condomínio com academia, salão de festas, espaço gourmet, coworking, playground, bicicletário e elevador. Total R$ 2.300 (acima do teto do e-mail; só no site). Republicado em 01/12 às 16h28. Localização aproximada (centro da Zona 07). A galeria do OLX não abre sem navegador: só a foto de capa. 02/12: condomínio R$ 304 (OLX/Viva Real; antes R$ 300): total R$ 2.304 (só site). 08/12 19h: condomínio R$ 308 no anúncio do OLX (antes R$ 304): total R$ 2.308 (só site). Condomínio atualizado de R$ 308 para R$ 300 (OLX, 11/12/2026). Condomínio atualizado de R$ 300 para R$ 302 (OLX, 14/12/2026 19h). Condomínio atualizado de R$ 302 para R$ 300 (OLX, 15/12/2026). 21/12/2026 19h: aluguel baixou de R$ 2.000 para R$ 1.900 (R$ 1.999 riscado); total R$ 2.200 → entra no e-mail. 22/12 13h: condomínio na OLX subiu de R$ 300 para R$ 306; total R$ 2.206, passa a ficar só no site. 26/12/2026 13h: condomínio passou de R$ 306 para R$ 307; total R$ 2.207. Continua só no site. 29/12/2026 13h: condomínio na OLX passou de R$ 307 para R$ 305; total R$ 2.205. Continua só no site. 30/12 13h: condomínio no anúncio OLX passou de R$ 305 para R$ 304; total R$ 2.204, continua só no site. 31/12 13h: condomínio no anúncio OLX passou de R$ 304 para R$ 303; total R$ 2.203, continua só no site.",
+      "nota_grokbot": "Imobiliária: OLX, cód. AP3482. Elevador: sim (anúncio lista elevador no condomínio). ~940 m da ciclovia da Av. Brasil (linha reta, aproximado). A 1,3 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.203. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Tem armários ou móveis planejados (conta como com móveis). semi-mobiliado com móveis planejados; a ficha da OLX marca \"Armários na cozinha\".",
       "tags": [
         "Elevador",
         "A 1,3 km da ACIM",
@@ -691,7 +691,7 @@
       "area_m2": 66,
       "nova": false,
       "destaque": false,
-      "descricao": "Rua Mandaguari, 668, ap 604. 66 m², 1 suíte. 66 m² úteis, 6º andar, 1 suíte + 1 quarto, cozinha com armários, área de serviço, 1 vaga coberta, piso cerâmico; condomínio com elevador, interfone e portão eletrônico. Condomínio R$ 516 (Sub100/CNM; OLX R$ 517) → total R$ 2.216-2.217: entre R$ 2.200 e R$ 2.350, só no site. Anúncio aberto em 11/12/2026 (Sub100, OLX, CNM; atualizado 10/12).",
+      "descricao": "Rua Mandaguari, 668, ap 604. 66 m², 1 suíte. 66 m² úteis, 6º andar, 1 suíte + 1 quarto, cozinha com armários, área de serviço, 1 vaga coberta, piso cerâmico; condomínio com elevador, interfone e portão eletrônico. Condomínio R$ 516 (Sub100/CNM; OLX R$ 517) → total R$ 2.216-2.217: entre R$ 2.200 e R$ 2.350, só no site. Anúncio aberto em 11/12/2026 (Sub100, OLX, CNM; atualizado 10/12). 31/12 13h: link extra OLX 1559795978 condomínio de R$ 525 para R$ 524; link principal Sub100 continua R$ 516, total R$ 2.216.",
       "nota_grokbot": "Imobiliária: Opção Imóveis, CRECI J3273. Com elevador. ~1,2 km da ciclovia da Av. Brasil (linha reta, aproximado). A 1,5 km da ACIM (Rua Vereador Basílio Sautchuk, 388, Zona 01, linha reta). Total aluguel + condomínio: R$ 2.216. Acima do teto do e-mail (R$ 2.200); entra no site até R$ 2.350. Com móveis, segundo o anúncio. cozinha com armários (texto); quartos não informados.",
       "tags": [
         "Elevador",
